@@ -4410,6 +4410,24 @@
       "prs_item": null
      },
      {
+      "label": "FIR registered against Kangana Ranaut for ‘highly inflammatory’ social media posts on Gandhi family",
+      "url": "https://hindustantimes.com/india-news/fir-registered-against-kangana-ranaut-for-highly-inflammatory-social-media-posts-on-gandhi-family-101794626028599.html",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Economic Times",
+       "Hindustan Times",
+       "NDTV"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-15",
+      "prs_item": null
+     },
+     {
       "label": "Bombay High Court quashes Customs order flagged for citing non-existent AI-generated judgments",
       "url": "https://barandbench.com/news/bombay-high-court-quashes-customs-order-flagged-for-citing-non-existent-ai-generated-judgments",
       "credibility": "confirmed",
@@ -4425,39 +4443,23 @@
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-11",
       "prs_item": null
-     },
-     {
-      "label": "SecureDApp Unveils SecureCMS to Help Indian Banks and NBFCs Meet DPDP and RBI Consent Rules Before May 2027",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVWlkblhRUElQeGtmOEM2RVRQU2hVTlRWOWpQSk5DNUFhM2E3Y1gxb0lQX0pxcnl4cEIzMHhQcklHSVU5cWVNMDJTUXRPVGMtcGlzSWwxbU9iTEYyM2lobjRCcmRTcEN4dXdTUVZZOGFGWGRhbVdpTndQWlhOU2xzU1c1S3ZOR3ZBN1BDUnVQSDk3WXAxOE1GM09aMUdIN2k1dDcwbkVsN3RycUVqQ0toQ0lwODV0V21Ta1lBVFZEY0lwS29LaGRRYmpybmFuc2hLX2JUSlZwQWdFeFMxZS01b2xoa0VrQQ?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "ANI",
-       "The Tribune"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "prs_item": null
      }
     ]
    },
    "work": {
     "counts": {
-     "confirmed": 20,
+     "confirmed": 22,
      "reported": 13,
      "community": 0
     },
-    "running_ahead_of_prs": 33,
-    "hidden": 155,
+    "running_ahead_of_prs": 35,
+    "hidden": 154,
     "conversations": [
      {
       "label": "Shram Samvad: Indore & Dhar Region Level Capacity-Building and Awareness Programme on Labour Codes",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZThZMVRMTHNISmx0ZE1HcnhGVTQwa0JVa1I3V3JKV0ZVR2ZWSjNaenpKTGNjMHY1NXRHbXhUMERDRmxIN0V6NDFqLXR0dXg4eXVuY1R3ODI3dTRNeXJVRE13NWhJYThI?oc=5",
       "credibility": "confirmed",
-      "posts": 11,
+      "posts": 12,
       "outlets": [
        "Economic Times",
        "PIB"
@@ -4604,11 +4606,11 @@
    },
    "money": {
     "counts": {
-     "confirmed": 32,
+     "confirmed": 34,
      "reported": 29,
      "community": 0
     },
-    "running_ahead_of_prs": 46,
+    "running_ahead_of_prs": 47,
     "hidden": 514,
     "conversations": [
      {
@@ -4724,6 +4726,23 @@
       "prs_item": "2026-10:3"
      },
      {
+      "label": "GST registration cancellation to go automatic from Dec 1, refund streamlined",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/automatic-gst-registration-cancellations-and-streamlined-refunds-to-launch-december-1/articleshow/136290172.cms",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Business Standard",
+       "Economic Times"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "prs_item": "2026-10:3"
+     },
+     {
       "label": "DGTS Ahmedabad Zonal Unit Successfully Organizes Special Outreach Webinar on 57th GST Council Decisions",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5adlZaOFdzb0pjMkgzazJjXy1Nc2VMd1BJSXhPczFuQmZLRldLX0hTTGFfLTlKM1NvWDJhTWNrUmZsMkRNMjZ1bVdETUJRTmN3eks2bngyR1hlSlJscjNRa3A2dkdhSXFr?oc=5",
       "credibility": "confirmed",
@@ -4737,34 +4756,17 @@
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-26",
       "prs_item": "2026-10:3"
-     },
-     {
-      "label": "Capital gains on mutual fund units not taxable in India under Mauritius treaty, rules Delhi HC",
-      "url": "https://livemint.com/news/india/delhi-high-court-mauritius-investor-mutual-fund-gains-tax-india-mauritius-treaty-11795072545439.html",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Economic Times",
-       "Mint",
-       "Taxscan"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-24",
-      "prs_item": null
      }
     ]
    },
    "education": {
     "counts": {
-     "confirmed": 28,
+     "confirmed": 29,
      "reported": 16,
      "community": 0
     },
-    "running_ahead_of_prs": 44,
-    "hidden": 360,
+    "running_ahead_of_prs": 45,
+    "hidden": 362,
     "conversations": [
      {
       "label": "WB NEET PG Counselling 2026: Round 1 Merit List and Seat Matrix Out; Choice-Filling Begins",
@@ -4846,6 +4848,23 @@
       "prs_item": null
      },
      {
+      "label": "India's Higher Education Sector",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pbWxPUWtrRDI5Zk9ua0pwcWh4OFZOY2lOczFqUmtJR251Rk45VWlNd2xRRGo5TGR6SE5veldJNDBacmg1ZnJOWV8tTVFPbnFjWjZ1eDltZkxBY0xvdE9ZVDNvQU5haFBtWUxydnE3T0k1d3FLNWxV?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "PIB",
+       "The Hindu"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-30",
+      "prs_item": null
+     },
+     {
       "label": "CPI(M)-led group holds march to Sanskrit university’s Kalady campus demanding permission for suspended SFI activists to write exams as per HC order",
       "url": "https://thehindu.com/news/national/kerala/cpim-led-group-holds-march-to-sanskrit-universitys-kalady-campus-demanding-permission-for-suspended-sfi-activists-to-write-exams-as-per-hc-order/article71655632.ece",
       "credibility": "confirmed",
@@ -4894,32 +4913,17 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-18",
       "prs_item": null
-     },
-     {
-      "label": "India's Higher Education Sector",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pbWxPUWtrRDI5Zk9ua0pwcWh4OFZOY2lOczFqUmtJR251Rk45VWlNd2xRRGo5TGR6SE5veldJNDBacmg1ZnJOWV8tTVFPbnFjWjZ1eDltZkxBY0xvdE9ZVDNvQU5haFBtWUxydnE3T0k1d3FLNWxV?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-21",
-      "prs_item": null
      }
     ]
    },
    "justice": {
     "counts": {
-     "confirmed": 58,
-     "reported": 22,
+     "confirmed": 59,
+     "reported": 23,
      "community": 0
     },
-    "running_ahead_of_prs": 61,
-    "hidden": 532,
+    "running_ahead_of_prs": 64,
+    "hidden": 537,
     "conversations": [
      {
       "label": "2020 Delhi Riots: Umar Khalid Moves Supreme Court For Bail, Says Witness Examination Can’t End Before Jan ...",
@@ -4937,6 +4941,26 @@
       ],
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-28",
+      "prs_item": "2026-07:4"
+     },
+     {
+      "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
+      "url": "https://barandbench.com/news/litigation/pmla-adjudicating-authority-cannot-confirm-eds-property-attachment-without-judicial-member-supreme-court",
+      "credibility": "confirmed",
+      "posts": 7,
+      "outlets": [
+       "Bar & Bench",
+       "Law Beat",
+       "Taxscan",
+       "ThePrint"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "prs_item": "2026-07:4"
      },
      {
@@ -4960,26 +4984,6 @@
       "prs_item": "2026-07:4"
      },
      {
-      "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
-      "url": "https://barandbench.com/news/litigation/pmla-adjudicating-authority-cannot-confirm-eds-property-attachment-without-judicial-member-supreme-court",
-      "credibility": "confirmed",
-      "posts": 6,
-      "outlets": [
-       "Bar & Bench",
-       "Law Beat",
-       "Taxscan",
-       "ThePrint"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
-      "prs_item": "2026-07:4"
-     },
-     {
       "label": "Allahabad High Court grants interim bail to Azam Khan, calls ED arrest motivated",
       "url": "https://barandbench.com/news/litigation/allahabad-high-court-grants-interim-bail-to-azam-khan-calls-ed-arrest-motivated",
       "credibility": "confirmed",
@@ -4998,22 +5002,6 @@
       "prs_item": "2026-07:4"
      },
      {
-      "label": "Delhi High Court grants bail to 2 doctors in ₹842 crore DGHS procurement case",
-      "url": "https://barandbench.com/news/delhi-high-court-grants-bail-to-2-doctors-in-842-crore-dghs-procurement-case",
-      "credibility": "confirmed",
-      "posts": 5,
-      "outlets": [
-       "Bar & Bench",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-30",
-      "prs_item": "2026-07:4"
-     },
-     {
       "label": "Outraging modesty provision under BNS applies to transgender women: Bombay High Court",
       "url": "https://barandbench.com/news/outraging-modesty-provision-under-bns-applies-to-transgender-women-bombay-high-court",
       "credibility": "confirmed",
@@ -5029,6 +5017,22 @@
       ],
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-08",
+      "prs_item": null
+     },
+     {
+      "label": "Delhi High Court grants bail to 2 doctors in ₹842 crore DGHS procurement case",
+      "url": "https://barandbench.com/news/delhi-high-court-grants-bail-to-2-doctors-in-842-crore-dghs-procurement-case",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Bar & Bench",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-11-30",
       "prs_item": null
      },
      {
@@ -5216,7 +5220,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 10,
-    "hidden": 190,
+    "hidden": 191,
     "conversations": [
      {
       "label": "GST decriminalisation decisions mark shift to trust-based governance: CII",
@@ -5358,12 +5362,12 @@
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 21,
+     "confirmed": 22,
      "reported": 12,
      "community": 0
     },
-    "running_ahead_of_prs": 29,
-    "hidden": 362,
+    "running_ahead_of_prs": 30,
+    "hidden": 363,
     "conversations": [
      {
       "label": "Centre allows states to clear non-coal mining projects up to 500 hectares",
