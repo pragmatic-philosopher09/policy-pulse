@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:58:55.082149+00:00",
+ "generated_at": "2026-12-01T22:19:19.727116+00:00",
  "sources": [
   {
    "source": "prs",
@@ -31,8 +31,8 @@
   {
    "source": "announcements",
    "status": "ok",
-   "checked_at": "2026-11-30T14:56:19.915037+00:00",
-   "successful_at": "2026-11-30T14:56:19.915037+00:00",
+   "checked_at": "2026-12-01T22:16:46.434418+00:00",
+   "successful_at": "2026-12-01T22:16:46.434418+00:00",
    "detail": "Collection finished; see source coverage for sample limits",
    "stale": false,
    "stale_after_days": 2
@@ -40,16 +40,16 @@
   {
    "source": "chatter",
    "status": "ok",
-   "checked_at": "2026-11-30T14:58:53.874170+00:00",
-   "successful_at": "2026-11-30T14:58:53.874170+00:00",
-   "detail": "1952 documents from 15/23 hosts; 329 conversations shown; government feeds direct: 0/2 (PIB also arrives via crosscheck); skipped this run: api.gdeltproject.org, indianexpress.com, pib.gov.in, scroll.in, theprint.in, thewire.in, www.business-standard.com, www.newsonair.gov.in",
+   "checked_at": "2026-12-01T22:19:18.553417+00:00",
+   "successful_at": "2026-12-01T22:19:18.553417+00:00",
+   "detail": "1956 documents from 15/23 hosts; 338 conversations shown; government feeds direct: 0/2 (PIB also arrives via crosscheck); skipped this run: api.gdeltproject.org, indianexpress.com, pib.gov.in, scroll.in, theprint.in, thewire.in, www.business-standard.com, www.newsonair.gov.in",
    "stale": false,
    "stale_after_days": 2
   },
   {
    "source": "citizens",
    "status": "not_configured",
-   "checked_at": "2026-11-30T14:58:53.894973+00:00",
+   "checked_at": "2026-12-01T22:19:18.573790+00:00",
    "successful_at": null,
    "detail": "X/Reddit not configured; no requests made",
    "stale": true,
