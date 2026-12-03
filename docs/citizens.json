@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "measure": "newly_observed_deduplicated_posts",
  "policies": [
   {
@@ -10,28 +10,6 @@
    "total": 0,
    "themes": [],
    "days": [
-    {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
     {
      "day": "2026-11-04",
      "reddit": {
@@ -331,6 +309,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -355,28 +355,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -675,6 +653,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -699,28 +699,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -1019,6 +997,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -1043,28 +1043,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -1363,6 +1341,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -1387,28 +1387,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -1707,6 +1685,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -1731,28 +1731,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -2051,6 +2029,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -2075,28 +2075,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -2395,6 +2373,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -2419,28 +2419,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -2739,6 +2717,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -2763,28 +2763,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -3083,6 +3061,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -3107,28 +3107,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -3427,6 +3405,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -3451,28 +3451,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -3771,6 +3749,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -3795,28 +3795,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -4115,6 +4093,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -4139,28 +4139,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -4459,6 +4437,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -4483,28 +4483,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -4803,6 +4781,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -4827,28 +4827,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -5147,6 +5125,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -5171,28 +5171,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -5491,6 +5469,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -5515,28 +5515,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -5835,6 +5813,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -5859,28 +5859,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -6179,6 +6157,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -6203,28 +6203,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -6523,6 +6501,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -6547,28 +6547,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -6867,6 +6845,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -6891,28 +6891,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -7211,6 +7189,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -7235,28 +7235,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -7555,6 +7533,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -7579,28 +7579,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -7899,6 +7877,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -7923,28 +7923,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -8243,6 +8221,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -8267,28 +8267,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -8587,6 +8565,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -8611,28 +8611,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -8931,6 +8909,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -8955,28 +8955,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -9275,6 +9253,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -9299,28 +9299,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -9619,6 +9597,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -9643,28 +9643,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -9963,6 +9941,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -9987,28 +9987,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -10307,6 +10285,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -10331,28 +10331,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -10651,6 +10629,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -10675,28 +10675,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -10995,6 +10973,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -11019,28 +11019,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -11339,6 +11317,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -11363,28 +11363,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -11683,6 +11661,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -11707,28 +11707,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -12027,6 +12005,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -12051,28 +12051,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -12371,6 +12349,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -12395,28 +12395,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -12715,6 +12693,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -12739,28 +12739,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -13059,6 +13037,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -13083,28 +13083,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -13403,6 +13381,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -13427,28 +13427,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -13747,6 +13725,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -13771,28 +13771,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -14091,6 +14069,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -14115,28 +14115,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -14435,6 +14413,28 @@
     },
     {
      "day": "2026-12-01",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
      "reddit": {
       "status": "not_configured",
       "count": null
@@ -14459,28 +14459,6 @@
    "themes": [],
    "days": [
     {
-     "day": "2026-11-02",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
-     "day": "2026-11-03",
-     "reddit": {
-      "status": "not_configured",
-      "count": null
-     },
-     "x": {
-      "status": "not_configured",
-      "count": null
-     }
-    },
-    {
      "day": "2026-11-04",
      "reddit": {
       "status": "not_configured",
@@ -14787,6 +14765,28 @@
       "status": "not_configured",
       "count": null
      }
+    },
+    {
+     "day": "2026-12-02",
+     "reddit": {
+      "status": "not_collected",
+      "count": null
+     },
+     "x": {
+      "status": "not_collected",
+      "count": null
+     }
+    },
+    {
+     "day": "2026-12-03",
+     "reddit": {
+      "status": "not_configured",
+      "count": null
+     },
+     "x": {
+      "status": "not_configured",
+      "count": null
+     }
     }
    ],
    "peak": 1,
@@ -14803,22 +14803,22 @@
    "name_hi": "डिजिटल और AI",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "digital-and-ai",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.555269+00:00"
+     "checked_at": "2026-12-03T03:31:36.441443+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "digital-and-ai",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.562968+00:00"
+     "checked_at": "2026-12-03T03:31:36.450118+00:00"
     }
    }
   },
@@ -14828,22 +14828,22 @@
    "name_hi": "काम, मज़दूरी और कौशल",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "work",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.556317+00:00"
+     "checked_at": "2026-12-03T03:31:36.442582+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "work",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.563905+00:00"
+     "checked_at": "2026-12-03T03:31:36.450975+00:00"
     }
    }
   },
@@ -14853,22 +14853,22 @@
    "name_hi": "पैसा, बाज़ार और टैक्स",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "money",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.557143+00:00"
+     "checked_at": "2026-12-03T03:31:36.443529+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "money",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.564721+00:00"
+     "checked_at": "2026-12-03T03:31:36.451871+00:00"
     }
    }
   },
@@ -14878,22 +14878,22 @@
    "name_hi": "शिक्षा और परीक्षाएँ",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "education",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.557956+00:00"
+     "checked_at": "2026-12-03T03:31:36.444798+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "education",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.565533+00:00"
+     "checked_at": "2026-12-03T03:31:36.452900+00:00"
     }
    }
   },
@@ -14903,22 +14903,22 @@
    "name_hi": "क़ानून, अदालत और पुलिस",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "justice",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.558737+00:00"
+     "checked_at": "2026-12-03T03:31:36.445963+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "justice",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.566399+00:00"
+     "checked_at": "2026-12-03T03:31:36.453770+00:00"
     }
    }
   },
@@ -14928,22 +14928,22 @@
    "name_hi": "स्वास्थ्य और चिकित्सा",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "health",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.560272+00:00"
+     "checked_at": "2026-12-03T03:31:36.447029+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "health",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.567326+00:00"
+     "checked_at": "2026-12-03T03:31:36.454563+00:00"
     }
    }
   },
@@ -14953,22 +14953,22 @@
    "name_hi": "व्यवसाय और स्टार्टअप",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "business",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.561156+00:00"
+     "checked_at": "2026-12-03T03:31:36.448112+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "business",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.568158+00:00"
+     "checked_at": "2026-12-03T03:31:36.455705+00:00"
     }
    }
   },
@@ -14978,22 +14978,22 @@
    "name_hi": "ऊर्जा और पर्यावरण",
    "sources": {
     "reddit": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "reddit",
      "domain": "energy-environment",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.562093+00:00"
+     "checked_at": "2026-12-03T03:31:36.449238+00:00"
     },
     "x": {
-     "day": "2026-12-01",
+     "day": "2026-12-03",
      "platform": "x",
      "domain": "energy-environment",
      "status": "not_configured",
      "fetched": 0,
      "accepted": 0,
-     "checked_at": "2026-12-01T22:19:18.569034+00:00"
+     "checked_at": "2026-12-03T03:31:36.456500+00:00"
     }
    }
   }
