@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "topics": [
   {
    "slug": "energy-environment",
@@ -761,11 +761,24 @@
  ],
  "consultations": [
   {
+   "title": "Draft Child (Care, Protection Rehabilitation) Bill, 2026",
+   "sector": "Parliament",
+   "deadline": "2026-12-21",
+   "status": "open",
+   "days_left": 17,
+   "source": "https://prsindia.org/announcements",
+   "links": [
+    "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
+    "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf"
+   ],
+   "respond_via": null
+  },
+  {
    "title": "TRAI releases draft guidelines on responsible use of AI in telecom",
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -6,
+   "days_left": -7,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -775,7 +788,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -21,
+   "days_left": -22,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -785,7 +798,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -22,
+   "days_left": -23,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -795,7 +808,7 @@
    "sector": "Environment",
    "deadline": "2026-11-07",
    "status": "closed",
-   "days_left": -26,
+   "days_left": -27,
    "source": "https://prsindia.org/policy/monthly-policy-review/september-2026",
    "links": [],
    "respond_via": "Ministry of Environment"
@@ -805,7 +818,7 @@
    "sector": "Energy",
    "deadline": "2026-10-30",
    "status": "closed",
-   "days_left": -34,
+   "days_left": -35,
    "source": "https://prsindia.org/policy/monthly-policy-review/september-2026",
    "links": [],
    "respond_via": "Ministry of Petroleum and Natural Gas"
@@ -815,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -59,
+   "days_left": -60,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -828,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -66,
+   "days_left": -67,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -841,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -69,
+   "days_left": -70,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -854,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -90,
+   "days_left": -91,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4285,31 +4298,30 @@
      "community": 0
     },
     "running_ahead_of_prs": 42,
-    "hidden": 397,
+    "hidden": 403,
     "conversations": [
      {
-      "label": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55UDJHZDJkNnRudDB1VndSZXVqQlJqTzVLbFlkZWVIanJfYVJHZUo4VzlyNVdsNllPSFlBRlFiY254WTBTT0Y3UTU0TTRKZWFqRjZwMkRtc3BWNXRwanNJQXZ1SWNVdG9U?oc=5",
+      "label": "Govt launches 3 new indigenous AI foundation models under IndiaAI Mission to strengthen homegrown AI capabilities",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUlpsS1Fnc2tCYzNnNFl1R1MyMGs2V2JOX0h5MUZEcXpibVM5NzFMWWJmVjlaeGpHaVNZelBPUWNQTWpuV3hDY1R3dnltN01hQV9QR2FaaDFjdV9yZzVGckpCSG5DRkdsajI2VmhsQWVGem1OTlJ6MElDU0ZZcWVLSEs4Q0haZU5YM0hEaUJkb0F4bHh2amxMLVV0Vzl4ZmpWR1V5akVkUWkwTkxGYXQzTFdtX2g0dGxqYUpJaC1BdG5heXp5XzFKUHpYUWRzNWlPcFc2N0F3?oc=5",
       "credibility": "confirmed",
-      "posts": 24,
+      "posts": 23,
       "outlets": [
-       "ANI",
        "BusinessLine",
+       "DD News",
        "Economic Times",
-       "Goodreturns",
-       "Mint",
-       "Moneycontrol",
+       "Inc42",
        "News On AIR",
        "PIB",
-       "The Hindu"
+       "The Hindu",
+       "Zee Business"
       ],
       "platforms": [
        "bluesky",
        "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-05",
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-11-28",
       "prs_item": null
      },
      {
@@ -4332,27 +4344,6 @@
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-27",
-      "prs_item": null
-     },
-     {
-      "label": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
-      "credibility": "confirmed",
-      "posts": 9,
-      "outlets": [
-       "DD News",
-       "Economic Times",
-       "Inc42",
-       "News18",
-       "PIB",
-       "Zee Business"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
       "prs_item": null
      },
      {
@@ -4394,7 +4385,7 @@
       "label": "IndiaAI Missions three indigenous AI models target offline mobile access, secure use in critical sectors",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRkYwd2hxRkZITTNRRElOMjl3d214WDdPdExheHNRV1U0dEdkYW5oRDNVZmxPS21VaGMyMGRJbnpZeGpjQnRRVlF4VmlZenVPQXNsVGFtVmw2bHZramV6RTVGNVBMVzJIalhueFpGSnFiSHdPTjBMRWl4TUNwSUtwU3IyM1Zhd0htSklqVGVGYWhONWRaMUFlTkJ1OFFSNmFBcXpPb201SkVXdENScUMyMXBzQlpmX2taeXJUX1BQazJYemtMNFlwNWRyQlluN0RXcXZoR3ZQTVRQVmFRZGs2MWpxYlDSAeQBQVVfeXFMTUZGMHdocUZGSE0zUURJTjI5d3dteFg3T3RMYXhzUVdVNHRHZGFuaEQzVWZsT0ttVWhjMjBkSW56WXhqY0J0UVZReFZpWXp1T0FzbFRhbVZsNmx2a2plekU1RjVQTFcySGpYbnhaRkpxYkh3T04wTEVpeE1DcElLcFNyMjNWYXdIbUpJalRlRmFoTjVkWjFBZU5CdThRUjZhQXF6T29tNUpFV3RDUnFDMjFwc0JaZl9rWnlyVF9QUGsyWHprTDRZcDVkckJZbjdEV3F2aEd2UE1UUFZhUWRrNjFqcWJQ?oc=5",
       "credibility": "confirmed",
-      "posts": 6,
+      "posts": 5,
       "outlets": [
        "ANI",
        "Business Standard",
@@ -4405,7 +4396,7 @@
        "bluesky",
        "gnews"
       ],
-      "first_seen": "2026-11-03",
+      "first_seen": "2026-11-04",
       "last_seen": "2026-11-09",
       "prs_item": "2026-10:25"
      },
@@ -4425,6 +4416,24 @@
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
+      "prs_item": null
+     },
+     {
+      "label": "India unveils 3 indigenous AI models: EKA-1, Dhīr 2B and 5B bring offline AI and Indian language support",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNG1xNmpTN1lweDMtcjVRWUUwT1VTa09RRzBYaHZSNU5MeWFCTXV4Rkx6SlZlTjBWQmVHazRZQTZWTTZFYlRrNnhWMHR5UjRkMVh4UmI0RFVwZnhKSUhzTXlQVE15Z2VONGttWGd2cjVQQ1pjak02LUZBdWdIbjZmT3Bra092UmdWYXREYm5tQmFnQ1lmNmF0SDhpWG9hUXlBMmxGTkZMT1h3RVpIby1talJnQU5LTDJwZ0ZSS09jSms4eVZEMERNZ09NWlZVOE53djIxUTZLdEl1TDk4X1UwMVhR?oc=5",
+      "credibility": "confirmed",
+      "posts": 5,
+      "outlets": [
+       "BusinessLine",
+       "Economic Times",
+       "Zee Business"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-11-06",
       "prs_item": null
      },
      {
@@ -4609,12 +4618,12 @@
    },
    "money": {
     "counts": {
-     "confirmed": 29,
-     "reported": 30,
+     "confirmed": 28,
+     "reported": 31,
      "community": 0
     },
-    "running_ahead_of_prs": 44,
-    "hidden": 510,
+    "running_ahead_of_prs": 42,
+    "hidden": 499,
     "conversations": [
      {
       "label": "Rahul Gandhi's Big Announcement For Telangana Gig Workers: 1% Of Each Transaction Value, Rs 15 Lakh Insurance",
@@ -4757,44 +4766,23 @@
    },
    "education": {
     "counts": {
-     "confirmed": 28,
-     "reported": 15,
+     "confirmed": 23,
+     "reported": 14,
      "community": 0
     },
-    "running_ahead_of_prs": 43,
-    "hidden": 332,
+    "running_ahead_of_prs": 37,
+    "hidden": 327,
     "conversations": [
      {
-      "label": "WB NEET PG counselling 2026 round 1 seat allotment result released; reporting begins today",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZkluVld3QmJXNmJrb25tWkE5SE1ZME5aTlVCRzJEUjN5cVRGOGtQbVN6Y2p2LW51VGJ3UmYzZFRHU0NPTG9HcGNRUXZnR2JJOWtNQmwzZUh3VS12QkNxN3JGcEM3TEdxZ3Z1LXhQcloyTHlyUDR0UER6UGVmeUFBbWxnUFlDVVdQaFhkQnRVRC1BS1Ntby11ZWY5NW0xWVFpVTh1Um5DeXhXU2FfdVh2LTg1ZmVsRFFQcWE5eTFDZlFzNGI2NHBRVmR6ME5fOEtlSWpQQ3JCaW5HalM2eVpQTTFVNlpLemd3SFhpc05hV3d4bWlWcWhTY0hB0gH_AUFVX3lxTE5DTElvUmpwTmE4ZTVtUnZrNERPVkJWR2JZTHhDUkRnRWZ0MEc4cXk5aWtORlhOQ1dfUTU0cVRKRi1pMi1CNEtMV3N2MnNuVGNnMFlDYlRDbnFqTWRWVXRWZEhpWTBtNWUxc1B4OXYxbm9RX0FFN0llYVVPN1JycmZlUngzWXE5S09iTW5QU3JmVHRoMEt3YVVhamR4MV96M19WQlVORWJuUE9lSElCYzVzOXRrd1NQSmdMWDJMcWdEdldqSUw1Z3hqZjlaTTBzZlpuMWNiZTF4T2Exd0VRTFI3SjQwRXZWWFYyMm1MaVU1NVZaalJKQ1A0ZWkxQkVDaw?oc=5",
+      "label": "UP NEET PG 2026 Round 1 Seat Allotment Out",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb2lVZWxqZWI2Sk1jaG5aUkZNOTdHWHQtM2g0MENyN3QyYmlUNTItRzYwQUw2bmx6ek1UUUFrZUpWaE9GMVJ4YS1fandZNVRnLVNPRlBVQmVnWmNoR0JyeExVMzI4Mk5JMlUzd3NCWW9EN1hPR1d0a3k5a1gteXFORnl5Y0gtak9iODhUQUpvVDlEN2FsdldkUmVtc0EtS1FkdkNNa2tlLV9ZNUhfTjJFenNtQmxCWlo0RjBIVXVLaUhIQjBkRy1pMkRUemJrWDTSAdQBQVVfeXFMT3RxTlFOdHk0MHdaOTVncFNqRVJvbEZVNXBEVHA4OVhWUGpnSG9tSk9OSllGN3JuMnhxbExQeXRxZzdrVklmbmRYTWN0X084SFBtdXFRSUVqT2ZfN2xrdk9TLUs4bm1LZXM3Q3RQS3pmbDE5SlBEMlExbXdVQS0wZnVOMlNvZTZjMG1sSWt4Mk5LTVM1TTFhdnBqWXZEX0g0VU9FNjlvcE4xUEZqUGJkSmtfVTlYZFBlaVhQaHF2RU96N2FTS3RIVWVvVGV5aTlGT1JDX28?oc=5",
       "credibility": "confirmed",
-      "posts": 37,
-      "outlets": [
-       "Business Standard",
-       "India Today",
-       "Indian Express",
-       "Moneycontrol",
-       "NDTV",
-       "The Telegraph",
-       "Times of India"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-02",
-      "prs_item": null
-     },
-     {
-      "label": "NEET PG Counselling 2026: MCC Postpones Round 2 Registration To November 7, Check Revised Dates",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaXJDOFJqcTdkdThhMWhFVUloZC1ROVV6WDlKOUJzY1JMYmRfZ25IUlBfSVIwT0J2Wmthekluck45X3VHSEo4UlY2RkpZR1otYWhNSlJlZlZZYUJBVjRWSlVUSUJULXBtTDcxQmNrSEY0Z2ZCcVZmbUY0SWpDUzZ1dG53TktmaTJDc1kxQ3ZxRnRCbmpYZFJQM3F6SE5HLXdwbi1sUUpGZmdSamJldWZlVXM5bEFLU2FNRWZFN2w3OEhZY0J4alBmV0l2Q0FrT3JUbmhoTmtMQnZNVEk4bEZsOdIB5gFBVV95cUxPMzRJUVQ2MnZEUmJvLTIyT0w5Unc2a3FkdzE4Ylp3ZW9nM09kbHJxbjBVNXRBZlVoNTNtQmVTYTZockNzY0VPVDhUdE5MZ0RwdTlZZGZ2S0Z5VDNjYjNGRlkzRDhzZVJzRmpubmx6QXBGd2F0S05UOG5idFpuZUV6RngwSjVaa3d0Q083Z2puZkNUWWNyN05mUnZTampCNXdZcTg3b1ZZc1lYb1FiUkRCXzhBbUU2c25yTmhvYjZfTGNPODQza2EyZnI3ZzhBeHlZbkpMZXJSUVdMMTF1MUs2ZUtubFh1Zw?oc=5",
-      "credibility": "confirmed",
-      "posts": 24,
+      "posts": 62,
       "outlets": [
        "Business Standard",
        "Hindustan Times",
        "India Today",
+       "Indian Express",
        "Moneycontrol",
        "NDTV",
        "News18",
@@ -4806,7 +4794,7 @@
        "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-06",
+      "first_seen": "2026-11-04",
       "last_seen": "2026-12-02",
       "prs_item": null
      },
@@ -4826,23 +4814,6 @@
       ],
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-22",
-      "prs_item": null
-     },
-     {
-      "label": "KEA Extends Karnataka NEET PG Counselling 2026 Option Entry Deadline to November 3; Details Here",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNmt0RHQxdXUtUzZ6X2tmNzU2aDVlM3BTZW1BTlk1WTlYZVZBc3RqR0REOTJMb2dSZWZTaE5LcXh6SnlqQU04SzRySmpaalVCZ0Q1YkxDb2FiUk1zejRvSExLbmtFZXIyMThRVlJzVGluVFVxZWNQaFdQdzlpQngtNzI2aGotcTBuY2lKZ2RwOU8yb1VWYVd5T0wxaGJSQ0JoTElLRzhuaWdNMXBOZzN2WGFRdnBWek1hdDQ3NkRqYXJJcHF3SmxfcmQ5Q0c1SDhjM0lSbXRQYzFodi1GUFlJOUVWRTNGRFHSAewBQVVfeXFMTXhfOXhJRklPTnZyT29BTnZfcWVqeXB2cUJjWTBiZG5QMzgxQzB1QXl5VEhoOVBfU3NjSVlsUWN6OXJNTjRKUVRsQmNTMEZCNFB0dnRhV1N4bUNZckcxSEpjaVcxZEpPbnM3dzhVOVJXNmNtaEVNNFB6aE5sZzNwWUdRRmlRbkRKajdrSFJ3UWNaSkY2R2NtbXNJb3BOU1E2WFhtUU80MUtDZHdvTEN3cEhaejBIUjNpX1N2RExJMjZyUllwbUxFREdvMi0yWGdNS3JRRUdUeVJ4Uk9FT01uM2FoaDFoeFlicThQbGI?oc=5",
-      "credibility": "confirmed",
-      "posts": 5,
-      "outlets": [
-       "The Telegraph",
-       "Times of India"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-18",
       "prs_item": null
      },
      {
@@ -4911,17 +4882,49 @@
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-30",
       "prs_item": null
+     },
+     {
+      "label": "Oxford University returns remains of 39 Naga people after more than a century",
+      "url": "https://hindustantimes.com/india-news/oxford-university-returns-remains-of-39-naga-people-after-more-than-a-century-101794301277038.html",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Hindustan Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-11",
+      "prs_item": null
+     },
+     {
+      "label": "Keralam’s new private universities’ Bill drops fixed endowment fund norm, replaces 40% domicile quota, includes provision to notify Knowledge Valley zones",
+      "url": "https://thehindu.com/news/national/kerala/keralams-new-private-universities-bill-drops-fixed-endowment-fund-norm-replaces-40-domicile-quota-includes-provision-to-notify-knowledge-valley-zones/article71757403.ece",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Hindustan Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-03",
+      "prs_item": null
      }
     ]
    },
    "justice": {
     "counts": {
-     "confirmed": 57,
+     "confirmed": 55,
      "reported": 21,
      "community": 0
     },
-    "running_ahead_of_prs": 61,
-    "hidden": 506,
+    "running_ahead_of_prs": 59,
+    "hidden": 488,
     "conversations": [
      {
       "label": "2020 Delhi Riots: Umar Khalid Moves Supreme Court For Bail, Says Witness Examination Can’t End Before Jan ...",
@@ -5070,12 +5073,12 @@
    },
    "health": {
     "counts": {
-     "confirmed": 14,
-     "reported": 7,
+     "confirmed": 13,
+     "reported": 6,
      "community": 0
     },
-    "running_ahead_of_prs": 21,
-    "hidden": 213,
+    "running_ahead_of_prs": 19,
+    "hidden": 215,
     "conversations": [
      {
       "label": "Helplines On College IDs, Counselling Rooms In Schools: Delhi Launches Mental Health Policy",
@@ -5145,22 +5148,6 @@
       "prs_item": null
      },
      {
-      "label": "₹438 crore mephedrone seizure case: Gujarat ATS arrests international drug trafficker Salim Dola",
-      "url": "https://hindustantimes.com/india-news/rs-438-crore-mephedrone-seizure-case-gujarat-ats-arrests-international-drug-trafficker-salim-dola-101793699306926.html",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Hindustan Times",
-       "NDTV"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-04",
-      "prs_item": null
-     },
-     {
       "label": "'Drug Addiction A Challenge To Youth Aspirations': PM Modi In Mann Ki Baat",
       "url": "https://ndtv.com/india-news/drug-addiction-a-challenge-to-youth-aspirations-pm-narendra-modi-in-mann-ki-baat-12392140",
       "credibility": "confirmed",
@@ -5207,17 +5194,33 @@
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-22",
       "prs_item": null
+     },
+     {
+      "label": "India’s bird flu fight gets a homegrown weapon: First indigenous vaccine against H5N1 developed",
+      "url": "https://indianexpress.com/article/india/india-first-indigenous-h5n1-bird-flu-vaccine-icar-nihsad-bhopal-shivraj-singh-chouhan-10971805",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Hindustan Times",
+       "Indian Express"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-21",
+      "prs_item": null
      }
     ]
    },
    "business": {
     "counts": {
      "confirmed": 9,
-     "reported": 2,
+     "reported": 1,
      "community": 0
     },
-    "running_ahead_of_prs": 10,
-    "hidden": 182,
+    "running_ahead_of_prs": 9,
+    "hidden": 189,
     "conversations": [
      {
       "label": "Capria Ventures’ ₹800-crore India Fund III gets anchor commitment from Startup India FoF 2.0",
@@ -5288,6 +5291,22 @@
       "prs_item": null
      },
      {
+      "label": "India, US reiterate commitment to a balanced, mutually beneficial trade deal",
+      "url": "https://livemint.com/news/india/india-us-reiterate-commitment-to-a-balanced-mutually-beneficial-trade-deal-11796283411323.html",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Mint",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "prs_item": null
+     },
+     {
       "label": "Canada trade talks include movement of professionals",
       "url": "https://hindustantimes.com/india-news/canada-trade-talks-include-movement-of-professionals-101794526858989.html",
       "credibility": "confirmed",
@@ -5335,33 +5354,17 @@
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-16",
       "prs_item": null
-     },
-     {
-      "label": "Government bans export of lithium-ion battery waste days after new scheme on critical minerals processing",
-      "url": "https://indianexpress.com/article/business/india-bans-lithium-ion-battery-black-mass-exports-10958913",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Hindustan Times",
-       "Indian Express"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-12",
-      "prs_item": null
      }
     ]
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 23,
-     "reported": 9,
+     "confirmed": 22,
+     "reported": 11,
      "community": 0
     },
-    "running_ahead_of_prs": 28,
-    "hidden": 355,
+    "running_ahead_of_prs": 29,
+    "hidden": 345,
     "conversations": [
      {
       "label": "Centre allows states to clear non-coal mining projects up to 500 hectares",
