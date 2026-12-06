@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "topics": [
   {
    "slug": "energy-environment",
@@ -765,7 +765,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "open",
-   "days_left": 16,
+   "days_left": 15,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -778,7 +778,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -8,
+   "days_left": -9,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -788,7 +788,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -23,
+   "days_left": -24,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -798,7 +798,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -24,
+   "days_left": -25,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -808,7 +808,7 @@
    "sector": "Environment",
    "deadline": "2026-11-07",
    "status": "closed",
-   "days_left": -28,
+   "days_left": -29,
    "source": "https://prsindia.org/policy/monthly-policy-review/september-2026",
    "links": [],
    "respond_via": "Ministry of Environment"
@@ -818,7 +818,7 @@
    "sector": "Energy",
    "deadline": "2026-10-30",
    "status": "closed",
-   "days_left": -36,
+   "days_left": -37,
    "source": "https://prsindia.org/policy/monthly-policy-review/september-2026",
    "links": [],
    "respond_via": "Ministry of Petroleum and Natural Gas"
@@ -828,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -61,
+   "days_left": -62,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -841,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -68,
+   "days_left": -69,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -854,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -71,
+   "days_left": -72,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -867,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -92,
+   "days_left": -93,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4293,12 +4293,12 @@
   "topics": {
    "digital-and-ai": {
     "counts": {
-     "confirmed": 22,
-     "reported": 24,
+     "confirmed": 20,
+     "reported": 23,
      "community": 0
     },
-    "running_ahead_of_prs": 42,
-    "hidden": 400,
+    "running_ahead_of_prs": 40,
+    "hidden": 392,
     "conversations": [
      {
       "label": "No Misuse Of IndiaAI Support By Sarvam AI: Top Government Official",
@@ -4420,23 +4420,6 @@
       "prs_item": null
      },
      {
-      "label": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BTFZGVm9qWWU0NXRseE14TFI2N2JLMFpqUDBlT0s5X0xaLVZBV08ybmxHWDFrWUs5NmJpbzFTMThINUg0bHk4aDZwY3U1YzR3WVRTczYzeVNpQXByZXVfX2s2UFFhTHZkOFNDZFpGVXFPZERtNENoa3I2TQ?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Economic Times",
-       "PIB"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-01",
-      "prs_item": null
-     },
-     {
       "label": "IndiaAI Mission and National Cancer Grid Launch CATCH 2.0 to Accelerate AI-Driven Innovation in Cancer Care",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42cVd1aWpjODM5RGhUVTZFLXRoUC1peGo1cEp4RGFkZUZzbzVLdjZ1c08wMXB5UW5hdHU2TmFQTlk5VXFCSDdfSFg5aWxCRkZoWDV1NmsyOUgza2NNQWJDTFdRUDR3ZHB4ZF8xLURJbXpRQ1h5OTg1U3hDeGh1Zw?oc=5",
       "credibility": "confirmed",
@@ -4452,17 +4435,34 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-03",
       "prs_item": null
+     },
+     {
+      "label": "Breaking: IT Ministry asks social media intermediaries to inform users about govt takedown orders",
+      "url": "https://medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Inc42",
+       "Medianama",
+       "NDTV"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
+      "prs_item": null
      }
     ]
    },
    "work": {
     "counts": {
-     "confirmed": 22,
+     "confirmed": 21,
      "reported": 12,
      "community": 0
     },
-    "running_ahead_of_prs": 34,
-    "hidden": 147,
+    "running_ahead_of_prs": 33,
+    "hidden": 149,
     "conversations": [
      {
       "label": "Shram Samvad: Regional Level Capacity-Building and Awareness Programme on Labour Codes held in Ujjain, Madhya Pradesh",
@@ -4624,7 +4624,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 44,
-    "hidden": 502,
+    "hidden": 487,
     "conversations": [
      {
       "label": "Rahul Gandhi's Big Announcement For Telangana Gig Workers: 1% Of Each Transaction Value, Rs 15 Lakh Insurance",
@@ -4767,44 +4767,23 @@
    },
    "education": {
     "counts": {
-     "confirmed": 26,
-     "reported": 14,
+     "confirmed": 25,
+     "reported": 16,
      "community": 0
     },
-    "running_ahead_of_prs": 40,
-    "hidden": 323,
+    "running_ahead_of_prs": 41,
+    "hidden": 322,
     "conversations": [
-     {
-      "label": "WB NEET PG counselling 2026 round 1 seat allotment result released; reporting begins today",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZkluVld3QmJXNmJrb25tWkE5SE1ZME5aTlVCRzJEUjN5cVRGOGtQbVN6Y2p2LW51VGJ3UmYzZFRHU0NPTG9HcGNRUXZnR2JJOWtNQmwzZUh3VS12QkNxN3JGcEM3TEdxZ3Z1LXhQcloyTHlyUDR0UER6UGVmeUFBbWxnUFlDVVdQaFhkQnRVRC1BS1Ntby11ZWY5NW0xWVFpVTh1Um5DeXhXU2FfdVh2LTg1ZmVsRFFQcWE5eTFDZlFzNGI2NHBRVmR6ME5fOEtlSWpQQ3JCaW5HalM2eVpQTTFVNlpLemd3SFhpc05hV3d4bWlWcWhTY0hB0gH_AUFVX3lxTE5DTElvUmpwTmE4ZTVtUnZrNERPVkJWR2JZTHhDUkRnRWZ0MEc4cXk5aWtORlhOQ1dfUTU0cVRKRi1pMi1CNEtMV3N2MnNuVGNnMFlDYlRDbnFqTWRWVXRWZEhpWTBtNWUxc1B4OXYxbm9RX0FFN0llYVVPN1JycmZlUngzWXE5S09iTW5QU3JmVHRoMEt3YVVhamR4MV96M19WQlVORWJuUE9lSElCYzVzOXRrd1NQSmdMWDJMcWdEdldqSUw1Z3hqZjlaTTBzZlpuMWNiZTF4T2Exd0VRTFI3SjQwRXZWWFYyMm1MaVU1NVZaalJKQ1A0ZWkxQkVDaw?oc=5",
-      "credibility": "confirmed",
-      "posts": 42,
-      "outlets": [
-       "Business Standard",
-       "India Today",
-       "Indian Express",
-       "Moneycontrol",
-       "NDTV",
-       "The Telegraph",
-       "Times of India"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-04",
-      "prs_item": null
-     },
      {
       "label": "NEET PG Counselling 2026: MCC Postpones Round 2 Registration To November 7, Check Revised Dates",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaXJDOFJqcTdkdThhMWhFVUloZC1ROVV6WDlKOUJzY1JMYmRfZ25IUlBfSVIwT0J2Wmthekluck45X3VHSEo4UlY2RkpZR1otYWhNSlJlZlZZYUJBVjRWSlVUSUJULXBtTDcxQmNrSEY0Z2ZCcVZmbUY0SWpDUzZ1dG53TktmaTJDc1kxQ3ZxRnRCbmpYZFJQM3F6SE5HLXdwbi1sUUpGZmdSamJldWZlVXM5bEFLU2FNRWZFN2w3OEhZY0J4alBmV0l2Q0FrT3JUbmhoTmtMQnZNVEk4bEZsOdIB5gFBVV95cUxPMzRJUVQ2MnZEUmJvLTIyT0w5Unc2a3FkdzE4Ylp3ZW9nM09kbHJxbjBVNXRBZlVoNTNtQmVTYTZockNzY0VPVDhUdE5MZ0RwdTlZZGZ2S0Z5VDNjYjNGRlkzRDhzZVJzRmpubmx6QXBGd2F0S05UOG5idFpuZUV6RngwSjVaa3d0Q083Z2puZkNUWWNyN05mUnZTampCNXdZcTg3b1ZZc1lYb1FiUkRCXzhBbUU2c25yTmhvYjZfTGNPODQza2EyZnI3ZzhBeHlZbkpMZXJSUVdMMTF1MUs2ZUtubFh1Zw?oc=5",
       "credibility": "confirmed",
-      "posts": 24,
+      "posts": 49,
       "outlets": [
        "Business Standard",
        "Hindustan Times",
        "India Today",
+       "Indian Express",
        "Moneycontrol",
        "NDTV",
        "News18",
@@ -4818,6 +4797,25 @@
       ],
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-02",
+      "prs_item": null
+     },
+     {
+      "label": "NEET PG 2026 round 2 seat allotment on hold after Madras HC order; what’s next?",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTkVVY1AydWVwQTBqd0pjRUVzOW5NREtMaUw5QkxfUFl4cDQ5Wm1RSFpDUnJNV19ZMEw3b3V0djV1VGxnd2UzX1YxeHM1Yldid0htNDlkVXdmc0Z2UFFvQVNMbktzQXVrRWJaUi11d1Bha3haYWpmd3B1X1ZXZXN4RURoLXZVc25EMHRVM3RwZGVacWpSRjI2bTl6czVhSXVzLWpDZ1RWcWVSWDNPMnlRanRoUUtoZmpuOERyYXN1eW5JMTVhRjN0MUtQV19CSGV4ZnBidm9pRU04X1RlSWRFd2FWQjFNbHI3aFZz0gHyAUFVX3lxTE1ST2dieUlvY1hORmVhMXNkT3BKT1E0eGw0TUZoTDNmc2UwX3RoZnNxX0lEZ3JVWVMtWndmc2pQTEFTOVl0MWNnNXpPWGhZcjZmSlRldmhCV0dWb3dpUVh4ZzQ2aUFSVFpXRkVQTFlNZXpxekxDMEVNOFlrMndEa0Q4ZmNTMVc1c3ZjSFhhb1F0NzlpaVNkai1PZGV2NGNWNW9UVHRqYjZBMTdfaUg4R1ZGWmhRRjJad01NNFBVdDR3SUdoNF9qcXdRanl5Z2dTRW1OallwMUp2cHNjVVVCT0xwVWM5X2NHQjlCbXJkNDUtcEVB?oc=5",
+      "credibility": "confirmed",
+      "posts": 9,
+      "outlets": [
+       "Business Standard",
+       "India Today",
+       "Indian Express",
+       "The Telegraph"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-04",
       "prs_item": null
      },
      {
@@ -4889,6 +4887,22 @@
       "prs_item": null
      },
      {
+      "label": "19-year-old B.Tech student found dead at hostel in VIT",
+      "url": "https://thehindu.com/news/national/tamil-nadu/19-year-old-btech-student-found-dead-at-hostel-in-vit/article71721316.ece",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Hindustan Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-06",
+      "prs_item": null
+     },
+     {
       "label": "Students’ mental health takes centre-stage in new policy",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEgxemt2Z0tPdi1wQ0x0TGNtSnZELTJVbkdPX2F5OFZpQ09tczl3RXgyekVQV3BEWjJkZGFGMWRvdUM4WlJDRUc4MFlaY3lYQnF0MFZ1RWY2YnBBZkFSQ3VVS0ZsVGFVOG9HaGhUc2dHSWwwR2dkNHhveGxiVjBuclBnTExmblR1RmNySy1KdmkzUUZPTHYwRndvMXRQZmdOdEhFMUxxdVg5Z9IBtwFBVV95cUxOQXJ3QzNPTFk0YmF1dkNobU1QcV82Sk1sUUZQUmlwOG9WUTBtbVRzOEJrcmRkc1FvQlFxMC1tQnVXck5NXzZFWEd3Q3hNVUw5c0lneXZkOHNmeUFNM29XYkFGaXd1YXNzY3BKeGZ3Z0VjdHljYWVPbzhKdGtLUU5kRWlCZlRJQ2VzYURZVGpVdjBYakZsMm9VTjgwUEozdkRKcXNRTm5wdjFvTWhuRFNfbEc5cjF2QzA?oc=5",
       "credibility": "confirmed",
@@ -4904,51 +4918,53 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-05",
       "prs_item": null
-     },
+     }
+    ]
+   },
+   "justice": {
+    "counts": {
+     "confirmed": 51,
+     "reported": 19,
+     "community": 0
+    },
+    "running_ahead_of_prs": 55,
+    "hidden": 468,
+    "conversations": [
      {
-      "label": "India's Higher Education Sector",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKdG4tcUMyMEk1VzZJY1k5bVFLOUpqdFphMmhNb0xyaUN6TXFkZmQzWTh1Mlk4bHVsZ0JqaGZ0OUpHVzd5eGpqTDhZdmVpR2d4ZkZIaHlUbVgwX2g4LWdINmlReGVsa0lzQnN1LU5JbVZNcUs5bkNJ?oc=5",
+      "label": "Kerala High Court grants bail to 4 accused in Mini Cooper crash case",
+      "url": "https://barandbench.com/news/litigation/kerala-high-court-grants-bail-to-4-accused-in-mini-cooper-crash-case",
       "credibility": "confirmed",
-      "posts": 3,
+      "posts": 14,
       "outlets": [
-       "PIB",
+       "Bar & Bench",
+       "Hindustan Times",
+       "LiveLaw",
        "The Hindu"
       ],
       "platforms": [
        "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-30",
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-12-03",
       "prs_item": null
-     }
-    ]
-   },
-   "justice": {
-    "counts": {
-     "confirmed": 56,
-     "reported": 21,
-     "community": 0
-    },
-    "running_ahead_of_prs": 60,
-    "hidden": 493,
-    "conversations": [
+     },
      {
-      "label": "2020 Delhi Riots: Umar Khalid Moves Supreme Court For Bail, Says Witness Examination Can’t End Before Jan ...",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUGR3NVJZSzMyM1liQVdUU05HRUlidUJqVkJOWHJYcXloYkxuNE5BQzBFRU1ST0VOeTNvdE1JOHRSN3ZGV294SHloa0dtVm1jUzdFSzhoVTFzb2oyVEVzbllMSGpGcUJkRGttQWZRZ1JrMk9rMWdocjRkaHhmektYUXJvYUhrUkhzQ3ZqLXJzb1BVTjg0ZWZuWkZoRng1R2VoTVJYSFNWcC12Nmdtb3VjSlZFT0FldXIzWFlMSVVNT2JCOUpzU3BYRDI0STczSjBzalB2RmdTSzRBSUtkLTFib05R0gHnAUFVX3lxTFBZVVlaZV9RWHhNRlV0NWVsNU0yQzhXMW40S0txSXlLbE9PRWpjS0FqTlFXVVJ1d3RyMWp5WTRWb2xqMXliaW15Ui1YZUxJQ2dTWXRUWWRIanZzdmwyZmxoTjNPQkczNWVoQzl0a25wRFZCZmNsUzcxSEdCMUpaeXUzM1pLT0w4TTd4QzJiemFnMWVZQkFkY21YQzUzUzFvaXZRU211MzBKTDVkMHprLVluMW1CRHlDNm1iQi04ZV9obGxtSDFWZlZ4VWtvUXl5aFFPNWVxNlFVa080UEtuSHdwdEJOdG1OWQ?oc=5",
+      "label": "Allahabad High Court grants interim bail to Azam Khan, calls ED arrest motivated",
+      "url": "https://barandbench.com/news/litigation/allahabad-high-court-grants-interim-bail-to-azam-khan-calls-ed-arrest-motivated",
       "credibility": "confirmed",
-      "posts": 9,
+      "posts": 8,
       "outlets": [
+       "Bar & Bench",
        "Hindustan Times",
-       "Law Beat"
+       "Taxscan",
+       "The Hindu"
       ],
       "platforms": [
-       "bluesky",
-       "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-28",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-19",
       "prs_item": "2026-07:4"
      },
      {
@@ -4972,60 +4988,10 @@
       "prs_item": "2026-07:4"
      },
      {
-      "label": "Delhi High Court grants bail to 2 doctors in ₹842 crore DGHS procurement case",
-      "url": "https://barandbench.com/news/delhi-high-court-grants-bail-to-2-doctors-in-842-crore-dghs-procurement-case",
-      "credibility": "confirmed",
-      "posts": 6,
-      "outlets": [
-       "Bar & Bench",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-12-03",
-      "prs_item": "2026-07:4"
-     },
-     {
-      "label": "Allahabad High Court grants interim bail to Azam Khan, calls ED arrest motivated",
-      "url": "https://barandbench.com/news/litigation/allahabad-high-court-grants-interim-bail-to-azam-khan-calls-ed-arrest-motivated",
-      "credibility": "confirmed",
-      "posts": 6,
-      "outlets": [
-       "Bar & Bench",
-       "Hindustan Times",
-       "Taxscan",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-19",
-      "prs_item": "2026-07:4"
-     },
-     {
-      "label": "Supreme Court refuses to entertain Azam Khan's bail plea in ED case, urges HC to hear matter",
-      "url": "https://hindustantimes.com/india-news/azam-khan-money-laundering-case-ed-arrested-fresh-case-bail-supreme-court-allahabad-high-court-101793874739534.html",
-      "credibility": "confirmed",
-      "posts": 5,
-      "outlets": [
-       "Bar & Bench",
-       "Hindustan Times"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-27",
-      "prs_item": "2026-07:4"
-     },
-     {
       "label": "Reel-makers can't claim benefit of Supreme Court order protecting journalists during protests: Delhi Police",
       "url": "https://barandbench.com/news/litigation/reel-makers-cant-claim-benefit-of-supreme-court-order-protecting-journalists-during-protests-delhi-police",
       "credibility": "confirmed",
-      "posts": 5,
+      "posts": 6,
       "outlets": [
        "Bar & Bench",
        "Medianama",
@@ -5034,10 +5000,29 @@
        "The Quint"
       ],
       "platforms": [
+       "mastodon",
        "rss"
       ],
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-27",
+      "prs_item": "2026-07:4"
+     },
+     {
+      "label": "Umar Khalid, Sharjeel Imam move Supreme Court for bail in 2020 Delhi riots case",
+      "url": "https://hindustantimes.com/india-news/umar-khalid-sharjeel-imam-move-supreme-court-for-bail-in-2020-delhi-riots-case-101793889036866.html",
+      "credibility": "confirmed",
+      "posts": 5,
+      "outlets": [
+       "Hindustan Times",
+       "Law Beat"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-11-25",
       "prs_item": "2026-07:4"
      },
      {
@@ -5077,13 +5062,30 @@
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-08",
       "prs_item": null
+     },
+     {
+      "label": "Bilkis Bano case: SC suspends sentence, grants bail to 2 convicts",
+      "url": "https://hindustantimes.com/india-news/bilkis-bano-case-sc-suspends-sentence-grants-bail-to-2-convicts-101794819237766.html",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Hindustan Times",
+       "NDTV",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-11-28",
+      "prs_item": "2026-07:4"
      }
     ]
    },
    "health": {
     "counts": {
-     "confirmed": 13,
-     "reported": 6,
+     "confirmed": 14,
+     "reported": 5,
      "community": 0
     },
     "running_ahead_of_prs": 19,
@@ -5157,6 +5159,22 @@
       "prs_item": null
      },
      {
+      "label": "Two more drug case accused injured in Gujarat police firing; 13 shot in a week",
+      "url": "https://hindustantimes.com/india-news/two-more-drug-case-accused-injured-in-gujarat-police-firing-13-shot-in-a-week-101796446308722.html",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Hindustan Times",
+       "NDTV"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "prs_item": null
+     },
+     {
       "label": "'Drug Addiction A Challenge To Youth Aspirations': PM Modi In Mann Ki Baat",
       "url": "https://ndtv.com/india-news/drug-addiction-a-challenge-to-youth-aspirations-pm-narendra-modi-in-mann-ki-baat-12392140",
       "credibility": "confirmed",
@@ -5203,22 +5221,6 @@
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-22",
       "prs_item": null
-     },
-     {
-      "label": "India’s bird flu fight gets a homegrown weapon: First indigenous vaccine against H5N1 developed",
-      "url": "https://indianexpress.com/article/india/india-first-indigenous-h5n1-bird-flu-vaccine-icar-nihsad-bhopal-shivraj-singh-chouhan-10971805",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Hindustan Times",
-       "Indian Express"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-21",
-      "prs_item": null
      }
     ]
    },
@@ -5229,7 +5231,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 10,
-    "hidden": 188,
+    "hidden": 184,
     "conversations": [
      {
       "label": "Capria Ventures’ ₹800-crore India Fund III gets anchor commitment from Startup India FoF 2.0",
@@ -5368,11 +5370,11 @@
    "energy-environment": {
     "counts": {
      "confirmed": 22,
-     "reported": 9,
+     "reported": 8,
      "community": 0
     },
-    "running_ahead_of_prs": 28,
-    "hidden": 342,
+    "running_ahead_of_prs": 26,
+    "hidden": 335,
     "conversations": [
      {
       "label": "Centre allows states to clear non-coal mining projects up to 500 hectares",
@@ -5473,6 +5475,22 @@
       "prs_item": null
      },
      {
+      "label": "Supreme Court bars fresh probe into Vantara; refers legal question on wildlife import to larger bench",
+      "url": "https://barandbench.com/news/litigation/supreme-court-bars-fresh-probe-into-vantara-refers-legal-question-on-wildlife-import-to-larger-bench",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Bar & Bench",
+       "Mint"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "prs_item": "2026-07:24"
+     },
+     {
       "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
       "credibility": "confirmed",
@@ -5485,22 +5503,6 @@
       ],
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "prs_item": null
-     },
-     {
-      "label": "Commercial LPG cylinder price hiked by ₹20 in Delhi from 1 December: Here's what 19-kg cylinder costs now",
-      "url": "https://livemint.com/news/india/commercial-lpg-cylinder-price-hiked-by-rs-20-in-delhi-from-1-december-heres-how-much-the-19-kg-cylinder-would-cost-now-11796106045084.html",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Mint",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
       "prs_item": null
      }
     ]
