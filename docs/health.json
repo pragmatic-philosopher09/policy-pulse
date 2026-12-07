@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T12:57:02.385522+00:00",
+ "generated_at": "2026-12-07T14:18:43.833368+00:00",
  "sources": [
   {
    "source": "prs",
    "status": "ok",
-   "checked_at": "2026-11-30T14:11:01.565211+00:00",
-   "successful_at": "2026-11-30T14:11:01.565211+00:00",
+   "checked_at": "2026-12-07T13:58:46.807413+00:00",
+   "successful_at": "2026-12-07T13:58:46.807413+00:00",
    "detail": "Collection finished; see source coverage for sample limits",
    "stale": false,
    "stale_after_days": 8
@@ -13,26 +13,26 @@
   {
    "source": "states",
    "status": "ok",
-   "checked_at": "2026-11-30T14:16:55.449183+00:00",
-   "successful_at": "2026-11-30T14:16:55.449183+00:00",
+   "checked_at": "2026-12-07T14:04:48.497632+00:00",
+   "successful_at": "2026-12-07T14:04:48.497632+00:00",
    "detail": "Collection finished; see source coverage for sample limits",
    "stale": false,
    "stale_after_days": 8
   },
   {
    "source": "crosscheck",
-   "status": "ok",
-   "checked_at": "2026-11-30T14:18:07.985941+00:00",
+   "status": "partial",
+   "checked_at": "2026-12-07T14:15:53.669611+00:00",
    "successful_at": "2026-11-30T14:18:07.985941+00:00",
-   "detail": "Collection finished; see source coverage for sample limits",
+   "detail": "12 cross-checks failed; previous corroborations retained",
    "stale": false,
    "stale_after_days": 8
   },
   {
    "source": "announcements",
    "status": "ok",
-   "checked_at": "2026-12-06T12:55:14.983607+00:00",
-   "successful_at": "2026-12-06T12:55:14.983607+00:00",
+   "checked_at": "2026-12-07T13:58:22.708251+00:00",
+   "successful_at": "2026-12-07T13:58:22.708251+00:00",
    "detail": "Collection finished; see source coverage for sample limits",
    "stale": false,
    "stale_after_days": 2
@@ -40,16 +40,16 @@
   {
    "source": "chatter",
    "status": "ok",
-   "checked_at": "2026-12-06T12:57:01.154946+00:00",
-   "successful_at": "2026-12-06T12:57:01.154946+00:00",
-   "detail": "1596 documents from 12/23 hosts; 307 conversations shown; government feeds direct: 0/2 (PIB also arrives via crosscheck); skipped this run: api.gdeltproject.org, indianexpress.com, news.google.com, pib.gov.in, scroll.in, theprint.in, thewire.in, www.business-standard.com, www.moneycontrol.com, www.newsonair.gov.in, www.taxscan.in",
+   "checked_at": "2026-12-07T14:18:42.615247+00:00",
+   "successful_at": "2026-12-07T14:18:42.615247+00:00",
+   "detail": "1932 documents from 13/23 hosts; 315 conversations shown; government feeds direct: 0/2 (PIB also arrives via crosscheck); skipped this run: api.gdeltproject.org, indianexpress.com, pib.gov.in, scroll.in, theprint.in, thewire.in, www.business-standard.com, www.moneycontrol.com, www.newsonair.gov.in, www.taxscan.in",
    "stale": false,
    "stale_after_days": 2
   },
   {
    "source": "citizens",
    "status": "not_configured",
-   "checked_at": "2026-12-06T12:57:01.177920+00:00",
+   "checked_at": "2026-12-07T14:18:42.635484+00:00",
    "successful_at": null,
    "detail": "X/Reddit not configured; no requests made",
    "stale": true,
