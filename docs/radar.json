@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "topics": [
   {
    "slug": "money",
@@ -755,7 +755,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "open",
-   "days_left": 4,
+   "days_left": 3,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -765,7 +765,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "open",
-   "days_left": 11,
+   "days_left": 10,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -778,7 +778,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -4,
+   "days_left": -5,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -788,7 +788,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -6,
+   "days_left": -7,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -798,7 +798,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -13,
+   "days_left": -14,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -808,7 +808,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -28,
+   "days_left": -29,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -818,7 +818,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -29,
+   "days_left": -30,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -828,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -66,
+   "days_left": -67,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -841,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -73,
+   "days_left": -74,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -854,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -76,
+   "days_left": -77,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -867,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -97,
+   "days_left": -98,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4393,12 +4393,12 @@
   "topics": {
    "digital-and-ai": {
     "counts": {
-     "confirmed": 23,
-     "reported": 25,
+     "confirmed": 25,
+     "reported": 26,
      "community": 0
     },
-    "running_ahead_of_prs": 47,
-    "hidden": 409,
+    "running_ahead_of_prs": 48,
+    "hidden": 408,
     "conversations": [
      {
       "label": "No Misuse Of IndiaAI Support By Sarvam AI: Top Government Official",
@@ -4555,13 +4555,46 @@
    },
    "work": {
     "counts": {
-     "confirmed": 24,
-     "reported": 13,
+     "confirmed": 25,
+     "reported": 14,
      "community": 0
     },
-    "running_ahead_of_prs": 37,
-    "hidden": 158,
+    "running_ahead_of_prs": 39,
+    "hidden": 161,
     "conversations": [
+     {
+      "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
+      "credibility": "confirmed",
+      "posts": 12,
+      "outlets": [
+       "ANI",
+       "Economic Times",
+       "News On AIR",
+       "PIB"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-09",
+      "prs_item": null
+     },
+     {
+      "label": "‘Shram Samvad’: District-Level Capacity-Building and Awareness Programme on Labour Codes organised at Bhavnagar, Gujarat",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2a2tVNm5zQjZYbTVTNlZ5SGsycWVPWXVMNHR3WG8za3M5cmtGQXNxc04yVXdaSW1CX002NzZmVTNyNVItSjE1aWhZTkx0dkZKNWYwaDBjUHNoMDlsZHhmN3l0N3VjT2lj?oc=5",
+      "credibility": "confirmed",
+      "posts": 11,
+      "outlets": [
+       "PIB"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-07",
+      "prs_item": null
+     },
      {
       "label": "Thousands of workers converge at Delhi’s Ramlila Maidan to demand repeal of labour codes, minimum wage",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTGxiMGl6UGtLM1dFUHVWY3gzT3JYN1dvUXkxLU1OVmVJSVg4eG1icEZNV0tVTmxMUEo4a0VFYmJtWVVwSzZ3ZVlxc1FJQjJTenNPQVVPeFZ0U3R6VkliQVRxLWh0ZEJEdTZEenprcmo3Z1VjbVVLNVFlVGtBZTBqcUJMc0RzNkp5Mkk3Z0NnaGkwS1A2dmptYkZpX0pTMnFtU0EwQzRPVDBYS0JyY3Joc014R0t0VGVqQ2M4VEU2ak5HSzJINjR6NGpncVBKMkZX0gHWAUFVX3lxTE50aDZENE9hNHlkblgxSEZfWmFYQW82QmpuakpmTHA1eU4yckNDZzRhdjRFanI2djN1eHB4M0tFdVRnQTlRZkZoSUhOdV9iTnF0ai1Gbm41YzZnR0tiQlZBNnltYmdwYWtqS3Y4aDZpQUxGd0hkYnBCUjhwREJtQ2p4eElVUjQtXzQtUmhJbTRaaF8wTnZMRGg4QnE3S3FkQWR6YjF4czVvUHliMlNXQjI4V3NWSElvVDkyWDBIZ0F5YXY4bEdxWm1kaVRQNEQySWxJR3hMMnc?oc=5",
@@ -4580,39 +4613,6 @@
       ],
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "prs_item": null
-     },
-     {
-      "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
-      "credibility": "confirmed",
-      "posts": 10,
-      "outlets": [
-       "ANI",
-       "Economic Times",
-       "News On AIR",
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
-      "prs_item": null
-     },
-     {
-      "label": "‘Shram Samvad’: District-Level Capacity-Building and Awareness Programme on Labour Codes organised at Bhavnagar, Gujarat",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2a2tVNm5zQjZYbTVTNlZ5SGsycWVPWXVMNHR3WG8za3M5cmtGQXNxc04yVXdaSW1CX002NzZmVTNyNVItSjE1aWhZTkx0dkZKNWYwaDBjUHNoMDlsZHhmN3l0N3VjT2lj?oc=5",
-      "credibility": "confirmed",
-      "posts": 10,
-      "outlets": [
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
       "prs_item": null
      },
      {
@@ -4679,38 +4679,39 @@
       "prs_item": null
      },
      {
-      "label": "Rahul Gandhi likely to address gig workers at Congress' Bharat summit in Hyderabad",
-      "url": "https://hindustantimes.com/india-news/rahul-gandhi-likely-to-address-gig-workers-at-congress-bharat-summit-in-hyderabad-101794312174503.html",
+      "label": "Telangana gig workers' law goes beyond Centre's social security framework",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ25ZSFhEWnVQNU5IdVJfbktzcFFEc0tLMGlDZWFlbF9oZFV6WGNwUVExanFYeFN4LXpOb09SS3pPWHBMNXhpbkoySDJXaXZqajZKYmhDbFdIZk93R1VqekVRNlFsYmFJZ2R1dDJrNVVfVHFxS3FIak1yWkpVSnNoNy1abnh1U0NEVTdVZTE2NTdBMVhGRERiblFTQ3JQSzItNHVoUUo2bm45SmVlSFhEMVJXX2FickRtZFdQODN2Ty16dUt5Ukt3ekZDLWxzM1pLbkp3OUV30gHbAUFVX3lxTE5XZW1LS25yWHJPaVJrcG1RdEJVZFRHX3dtNUpTTzJySXhvN2pHOHl0UWZyX0liWUlPNDFTR2N1VXF5bkFUVFhUUjBzRDhMcTN1RlFpZnhLS2Vsc2dfNUwyM1p3SFh1TU5iNHRHVDE4QUVaVmxmQlZXNHZib1FkSnVVRi11Nmw2VXBVQkZta0V3LTlVU2ttSXZ0aWwtTW9aS2I2STYwd1QwOXk5RVpMaVplTWRJWUdLWnhud2ljY09TNjdQbWxJaXE0UUZwNHR2VzV2aWxnaTY2WklqUQ?oc=5",
       "credibility": "confirmed",
       "posts": 4,
       "outlets": [
-       "Economic Times",
-       "Hindustan Times"
+       "Business Standard",
+       "The Wire"
       ],
       "platforms": [
-       "gnews",
-       "rss"
+       "bluesky",
+       "gnews"
       ],
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-14",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-08",
       "prs_item": null
      },
      {
-      "label": "Rahul Gandhi's Big Announcement For Telangana Gig Workers: 1% Of Each Transaction Value, Rs 15 Lakh Insurance",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWGZ6VGVIQmVEWWI0WmUzNGQ0VlA3WnU3VGd4NUhOZ0h6QTVIZ1BNb2s5OUcyY29tX1pBLVZ5V3V0ekx4dTVFa2JTUjRuelNnX0t2aW5NWTRON2dUUGw5MEk5UFpRa1cybDY3eXhTTzJ6TVRhdDA1NUFuOFQ2ZHktZFppM1l2UFk0M3J4eVpGRHhtZDdEOE1QRWhPTDFlaWlvd09Yb0hzV1VtZDZ6d0l0YW9aVEZTRDBzamxiNVdUXzN2dkRJWXI0eUJSem44TDNPRjRRTG0tWkk1WUdEdTlwVzlOSWlNNFZ3RktDYWJ5ZFkyRUg1dE1ySDZMZ9IBgAJBVV95cUxPakJqbEJEQmN1RGJnQ0hxeTFPUGYtSktOWW9leEh2TmFLVmVGYnVGd0NQcm8zNnZFd0oyQkZMWVowWUlQOW1JYTVwajNlV0hlWU1OWHA2THhYOTZHU2I1STVFUUY1LU5HMFRsWGZ6MkF2SGU3V0FuYXlnd1NwUS1CN0VmS0Z3TXZvUGZNTnNsdlhwdDJza3lQTjBMUWd2Y2VOVVFVN2pxOFFZREhzZmtLcXlWNDJBZ0pHVy1xNUIzTkk1T2xkUm5ZM1paOWZpNm9tNlBHTjZTVEdvREo4ak1HU1dweDNpR18ybUxCLW4tNWxNN0c1aEVJV3FvcDJ3WV9w?oc=5",
+      "label": "One year of Labour Codes: Centre, states discuss implementation, workers' welfare",
+      "url": "https://hindustantimes.com/india-news/one-year-of-labour-codes-centre-states-discuss-implementation-workers-welfare-101795265987865.html",
       "credibility": "confirmed",
       "posts": 4,
       "outlets": [
-       "Economic Times",
-       "The Hindu",
-       "Times Now"
+       "ANI",
+       "BusinessLine",
+       "Hindustan Times",
+       "The Tribune"
       ],
       "platforms": [
        "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-28",
       "prs_item": null
      }
     ]
@@ -4722,7 +4723,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 45,
-    "hidden": 504,
+    "hidden": 497,
     "conversations": [
      {
       "label": "GST Outreach Programme on Decisions of 57th GST Council held at Kolkata Leather Complex",
@@ -4867,11 +4868,11 @@
    "education": {
     "counts": {
      "confirmed": 30,
-     "reported": 17,
+     "reported": 18,
      "community": 0
     },
-    "running_ahead_of_prs": 47,
-    "hidden": 337,
+    "running_ahead_of_prs": 48,
+    "hidden": 336,
     "conversations": [
      {
       "label": "NEET PG 2026 Round 2 Provisional Seat Allotment Result Today; Check Reporting Dates",
@@ -4968,6 +4969,39 @@
       "prs_item": null
      },
      {
+      "label": "Maharashtra passes anti-paper leak law; exam fraud to attract minimum Rs 10 crore fine, up to 10 years in jail",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSEdhVjVjNFBwMnR3UXU2dXd0X0VrQjJfVTdyYUx1U0p2cWkwMWhBdEVNM2pZa3NBeFR0bHlFbW1zX1Npd2FXUWxhU0ZhTWJNdmhVbzhVSGtSZUZkenAycDhNeF96UTFOZFdnczRtcVRMaDVsWFN1azEwU04yQnM1bGd1Ymp5ajBSd0lZVDVrRDFNT0l4VkM4TEhDTWU2UHJ6b2pQcE9LVm1VN3JBekJLcEFjTFktVmhpUlg1WHlZRnZCakNXZ0dLbnlkMlN0aGVjY1QyVVczZmF5c3hCd3F4eVRXODFlNW5Dai1TVnRaUGpjanhRMmphZg?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Mid-day",
+       "NDTV"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-10",
+      "prs_item": null
+     },
+     {
+      "label": "Delhi government regulates private play schools and nursery centres under Delhi School Education Act",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNXRWSGtmMzlRVnl6Q1RyblVVc2FHT2dIOVpsblp6czFuMXJXN254T1hsZHVpa2phVy1aSHZpQ25XWjBSUjBYR0htRDFwZTduNnhYQkVSMHNUcWtfakJsY1c3UW91NWhXWi1RM29yWHR2VlpRZ25vX0pCaDJwRVo4YllMR0FLYjJUR0pQZndpYkFYUWpoRzhaVjA2NVFodXhVYnRfZFg3bkFqTFZJSXB2emdjTFFqaUhHUndicUpOQnhlVFJGaXlSclJlWTRHc0xyQWVPUTdRdFNhc3hLeFpIdzRUR2hvd2xha1V4UzZLZTNaUFJpZUZIONIB_gFBVV95cUxQMkplY2xRay14WjR5MHJ5cG90NXZRay0xcG1xYlVJYTVtRzdiNk9jY2N0aEx3aVRVaWhKR0RzcjhFcDlwQW9yMkNkUGxrSjlVLUk0M2tzNGxCMDVTU194Q2cxekNtNndqQmk2allOaF8yczIwTGdjUkZiLUVRanBNU0VNWWZleENxN0lweUlmbXpTeXNmQzh6Rjd6a04zN0tvZ3QxY2MtOHZvTmMwR042b2RTRlZzYXVSd0h4NzROeFBpdUFURDJCd3M1NThIZWFxLUVWX25IT1pBV19kdjNBaXIxbkVUV0NOSHZyRnpFa2VvT2c1R1E1SzFUVDdrQQ?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "ANI",
+       "Economic Times"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "prs_item": null
+     },
+     {
       "label": "Private universities audit case in Supreme Court shifted from Justice Ahsanuddin Amanullah Bench",
       "url": "https://barandbench.com/news/litigation/private-universities-audit-case-in-supreme-court-shifted-from-justice-ahsanuddin-amanullah-bench",
       "credibility": "confirmed",
@@ -4983,51 +5017,39 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-20",
       "prs_item": null
-     },
-     {
-      "label": "Helplines On College IDs, Counselling Rooms In Schools: Delhi Launches Mental Health Policy",
-      "url": "https://ndtv.com/education/helplines-on-college-ids-counselling-rooms-in-schools-delhi-launches-mental-health-policy-12348815",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Economic Times",
-       "NDTV"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-20",
-      "prs_item": null
-     },
-     {
-      "label": "19-year-old B.Tech student found dead at hostel in VIT",
-      "url": "https://thehindu.com/news/national/tamil-nadu/19-year-old-btech-student-found-dead-at-hostel-in-vit/article71721316.ece",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Hindustan Times",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
-      "prs_item": null
      }
     ]
    },
    "justice": {
     "counts": {
      "confirmed": 54,
-     "reported": 18,
+     "reported": 16,
      "community": 0
     },
-    "running_ahead_of_prs": 72,
-    "hidden": 486,
+    "running_ahead_of_prs": 70,
+    "hidden": 489,
     "conversations": [
+     {
+      "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
+      "url": "https://barandbench.com/news/litigation/pmla-adjudicating-authority-cannot-confirm-eds-property-attachment-without-judicial-member-supreme-court",
+      "credibility": "confirmed",
+      "posts": 9,
+      "outlets": [
+       "Bar & Bench",
+       "Law Beat",
+       "Taxscan",
+       "ThePrint"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews",
+       "mastodon",
+       "rss"
+      ],
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-11",
+      "prs_item": null
+     },
      {
       "label": "Allahabad High Court grants interim bail to Azam Khan, calls ED arrest motivated",
       "url": "https://barandbench.com/news/litigation/allahabad-high-court-grants-interim-bail-to-azam-khan-calls-ed-arrest-motivated",
@@ -5044,26 +5066,6 @@
       ],
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-19",
-      "prs_item": null
-     },
-     {
-      "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
-      "url": "https://barandbench.com/news/litigation/pmla-adjudicating-authority-cannot-confirm-eds-property-attachment-without-judicial-member-supreme-court",
-      "credibility": "confirmed",
-      "posts": 7,
-      "outlets": [
-       "Bar & Bench",
-       "Law Beat",
-       "Taxscan",
-       "ThePrint"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
       "prs_item": null
      },
      {
@@ -5180,12 +5182,12 @@
    },
    "health": {
     "counts": {
-     "confirmed": 16,
-     "reported": 5,
+     "confirmed": 18,
+     "reported": 6,
      "community": 0
     },
-    "running_ahead_of_prs": 21,
-    "hidden": 236,
+    "running_ahead_of_prs": 24,
+    "hidden": 226,
     "conversations": [
      {
       "label": "Helplines On College IDs, Counselling Rooms In Schools: Delhi Launches Mental Health Policy",
@@ -5255,6 +5257,38 @@
       "prs_item": null
      },
      {
+      "label": "CDSCO flagged 324 drugs ‘NSQ’ in October: Report",
+      "url": "https://hindustantimes.com/india-news/cdsco-flagged-324-drugs-nsq-in-october-report-101795637116224.html",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Hindustan Times",
+       "Mint"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-11",
+      "prs_item": null
+     },
+     {
+      "label": "Anti-narcotics agencies busted five international drug networks, says Amit Shah",
+      "url": "https://thehindu.com/news/national/anti-narcotics-agencies-busted-five-international-drug-networks-says-amit-shah/article71801121.ece",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Hindustan Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "prs_item": null
+     },
+     {
       "label": "Keesara police bust illegal Alprazolam manufacturing unit, seize 30 kgs of the drug",
       "url": "https://thehindu.com/news/national/telangana/keesara-police-bust-illegal-alprazolam-manufacturing-unit-seize-30-kgs-of-the-drug/article71761453.ece",
       "credibility": "confirmed",
@@ -5285,38 +5319,6 @@
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "prs_item": null
-     },
-     {
-      "label": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
-      "url": "https://thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Hindustan Times",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
-      "prs_item": null
-     },
-     {
-      "label": "Odisha liquor tragedy toll mounts to 37 as five more die in two hospitals",
-      "url": "https://thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Hindustan Times",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
-      "prs_item": null
      }
     ]
    },
@@ -5327,7 +5329,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 14,
-    "hidden": 214,
+    "hidden": 220,
     "conversations": [
      {
       "label": "Capria Ventures’ ₹800-crore India Fund III gets anchor commitment from Startup India FoF 2.0",
@@ -5467,13 +5469,28 @@
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 21,
+     "confirmed": 19,
      "reported": 6,
      "community": 0
     },
-    "running_ahead_of_prs": 25,
-    "hidden": 322,
+    "running_ahead_of_prs": 24,
+    "hidden": 317,
     "conversations": [
+     {
+      "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "PIB"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
+      "prs_item": null
+     },
      {
       "label": "L&T Energy GreenTech, Torrent Power team up for green hydrogen projects",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWXBCYXZid3E4OHJoXy1tdUVnNHJTeUxKVW9IWHpFTWI1NGNRNm9YT1dJTHpwdUpkTldJbTFBaDBmeDdDc2NtOVJUWlNSZEZwQjVRZTBfNHBYeWVlYTd2YlBSM3J6OXFoOF9RX1ZMdWhqc2VuX0pCc3J5ZTByZzg2elpYZTZla0JoTWNYZzYwV3dVYkRIbklBTWtKV0IzVlBXNkhDZzc3cW8yNWthNzJqakV3eWd1djREUVhKdEFZSTRBaXI1cjFKSXVvT2xfTDVXTVI1NEJn0gHbAUFVX3lxTFBtTjg0QmUzYnB0WFA1aUhvWHlEVmcyZ0VtTVpuNzhJSWRwbUZtdTdNMTlmZnRjbEotZGxwUG54Y0hqbUUtbGdQZ2EzUm1scGVjOEI2QTA3U3lQMW1TbmdPYU5wekpQdnBCanBZbGpWQ21KNF9jTFphcHNGY25yczFvOUdzblVUYTZ2YWFRZXZtUEFOdll3MWJLam1peDFDZFdNZzU1cE5PZkJQSkNiYVFMQWtyZkUyZXJZR1pCQWp6Wk5WRU4zOEZYaFhvVEJIRktLc1FCc3VxLU9DOA?oc=5",
@@ -5525,21 +5542,6 @@
       ],
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-22",
-      "prs_item": null
-     },
-     {
-      "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-08",
       "prs_item": null
      },
      {
