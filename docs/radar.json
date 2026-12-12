@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "topics": [
   {
    "slug": "money",
@@ -755,7 +755,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "open",
-   "days_left": 3,
+   "days_left": 2,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -765,7 +765,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "open",
-   "days_left": 10,
+   "days_left": 9,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -778,7 +778,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -5,
+   "days_left": -6,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -788,7 +788,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -7,
+   "days_left": -8,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -798,7 +798,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -14,
+   "days_left": -15,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -808,7 +808,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -29,
+   "days_left": -30,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -818,7 +818,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -30,
+   "days_left": -31,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -828,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -67,
+   "days_left": -68,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -841,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -74,
+   "days_left": -75,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -854,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -77,
+   "days_left": -78,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -867,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -98,
+   "days_left": -99,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4393,12 +4393,12 @@
   "topics": {
    "digital-and-ai": {
     "counts": {
-     "confirmed": 25,
-     "reported": 26,
+     "confirmed": 26,
+     "reported": 24,
      "community": 0
     },
-    "running_ahead_of_prs": 48,
-    "hidden": 408,
+    "running_ahead_of_prs": 47,
+    "hidden": 415,
     "conversations": [
      {
       "label": "No Misuse Of IndiaAI Support By Sarvam AI: Top Government Official",
@@ -4555,18 +4555,18 @@
    },
    "work": {
     "counts": {
-     "confirmed": 25,
+     "confirmed": 24,
      "reported": 14,
      "community": 0
     },
-    "running_ahead_of_prs": 39,
-    "hidden": 161,
+    "running_ahead_of_prs": 38,
+    "hidden": 162,
     "conversations": [
      {
       "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
       "credibility": "confirmed",
-      "posts": 12,
+      "posts": 16,
       "outlets": [
        "ANI",
        "Economic Times",
@@ -4578,6 +4578,29 @@
       ],
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-09",
+      "prs_item": null
+     },
+     {
+      "label": "Rahul Gandhi joins gig workers' bike rally in Hyderabad, launches welfare scheme",
+      "url": "https://hindustantimes.com/india-news/rahul-gandhi-revnath-reddy-joins-gig-workers-bike-rally-in-hyderabad-launches-telangana-gig-workers-social-security-and-welfare-scheme-101794643662646.html",
+      "credibility": "confirmed",
+      "posts": 13,
+      "outlets": [
+       "ABP",
+       "BusinessLine",
+       "Economic Times",
+       "Hindustan Times",
+       "Mid-day",
+       "Moneycontrol",
+       "New Indian Express",
+       "Times of India"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
       "prs_item": null
      },
      {
@@ -4613,28 +4636,6 @@
       ],
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "prs_item": null
-     },
-     {
-      "label": "Rahul Gandhi joins gig workers' bike rally in Hyderabad, launches welfare scheme",
-      "url": "https://hindustantimes.com/india-news/rahul-gandhi-revnath-reddy-joins-gig-workers-bike-rally-in-hyderabad-launches-telangana-gig-workers-social-security-and-welfare-scheme-101794643662646.html",
-      "credibility": "confirmed",
-      "posts": 10,
-      "outlets": [
-       "ABP",
-       "BusinessLine",
-       "Hindustan Times",
-       "Mid-day",
-       "Moneycontrol",
-       "New Indian Express",
-       "Times of India"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
       "prs_item": null
      },
      {
@@ -4719,11 +4720,11 @@
    "money": {
     "counts": {
      "confirmed": 32,
-     "reported": 32,
+     "reported": 30,
      "community": 0
     },
-    "running_ahead_of_prs": 45,
-    "hidden": 497,
+    "running_ahead_of_prs": 43,
+    "hidden": 485,
     "conversations": [
      {
       "label": "GST Outreach Programme on Decisions of 57th GST Council held at Kolkata Leather Complex",
@@ -4868,11 +4869,11 @@
    "education": {
     "counts": {
      "confirmed": 30,
-     "reported": 18,
+     "reported": 17,
      "community": 0
     },
-    "running_ahead_of_prs": 48,
-    "hidden": 336,
+    "running_ahead_of_prs": 47,
+    "hidden": 335,
     "conversations": [
      {
       "label": "NEET PG 2026 Round 2 Provisional Seat Allotment Result Today; Check Reporting Dates",
@@ -4953,6 +4954,24 @@
       "prs_item": null
      },
      {
+      "label": "Maharashtra passes anti-paper leak law; exam fraud to attract minimum Rs 10 crore fine, up to 10 years in jail",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSEdhVjVjNFBwMnR3UXU2dXd0X0VrQjJfVTdyYUx1U0p2cWkwMWhBdEVNM2pZa3NBeFR0bHlFbW1zX1Npd2FXUWxhU0ZhTWJNdmhVbzhVSGtSZUZkenAycDhNeF96UTFOZFdnczRtcVRMaDVsWFN1azEwU04yQnM1bGd1Ymp5ajBSd0lZVDVrRDFNT0l4VkM4TEhDTWU2UHJ6b2pQcE9LVm1VN3JBekJLcEFjTFktVmhpUlg1WHlZRnZCakNXZ0dLbnlkMlN0aGVjY1QyVVczZmF5c3hCd3F4eVRXODFlNW5Dai1TVnRaUGpjanhRMmphZg?oc=5",
+      "credibility": "confirmed",
+      "posts": 5,
+      "outlets": [
+       "Indian Express",
+       "Mid-day",
+       "NDTV"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-12",
+      "prs_item": null
+     },
+     {
       "label": "Maharashtra cabinet clears university law amendments, textile policy changes",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV1ZxM2w2V0R5c3hIdVRFZXhjTDNEYXhhR2Z1dUpEeTFzcXQ5SXI4NFliYlBnUFdZMjF0RGFaem8xd2J5N0tvTzd3Q1dMblBrUXFLS0xuZDRjdHY5N0hsMjJLVE1aeWNCbVJONEs3enRiRm0yMDdmVTM1RDlENlJWVUFqSktoUTBMOFQ0UWxHY0U1QnRCZzg2NUVDTmRUSEZfeFAtWHZvaThKaTlyaFhIekY2SnBYMEVpOC1hSU94SkI2ekY1RDd0WkJCMlNWbGxBS09iUEZDUFBNUkszaGotei1xUdIB5wFBVV95cUxNTktrZVpnU2J0U1oxUWtfeFhYM2l4LXBlcXB0U1Y3em9KOTkzTEhhWHBvVlJiLVV0eWJZUWtRNGNfRl80VHJxcmVnRDF2ZjB2NjBESHcxLUtWRFF5R1dfSkdxcGtOWVI1bndoWlEzSTVvZWNJY25YT19DVkZSUGx6Qm91Z0toUHQ4TXk4X2l2SjZwZHY5ZDVjRTRVcEExZ3VjUkNKcFlhRUxsc0tnQ3EtLXZrci1SaXV5dVc1OXhUMkR6TVB6OUx6SGpIYllxOHF0VmkwaWZwcEMwT2V5RmM1VVRweWNCNUE?oc=5",
       "credibility": "confirmed",
@@ -4966,23 +4985,6 @@
       ],
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-18",
-      "prs_item": null
-     },
-     {
-      "label": "Maharashtra passes anti-paper leak law; exam fraud to attract minimum Rs 10 crore fine, up to 10 years in jail",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSEdhVjVjNFBwMnR3UXU2dXd0X0VrQjJfVTdyYUx1U0p2cWkwMWhBdEVNM2pZa3NBeFR0bHlFbW1zX1Npd2FXUWxhU0ZhTWJNdmhVbzhVSGtSZUZkenAycDhNeF96UTFOZFdnczRtcVRMaDVsWFN1azEwU04yQnM1bGd1Ymp5ajBSd0lZVDVrRDFNT0l4VkM4TEhDTWU2UHJ6b2pQcE9LVm1VN3JBekJLcEFjTFktVmhpUlg1WHlZRnZCakNXZ0dLbnlkMlN0aGVjY1QyVVczZmF5c3hCd3F4eVRXODFlNW5Dai1TVnRaUGpjanhRMmphZg?oc=5",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Mid-day",
-       "NDTV"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-12-10",
       "prs_item": null
      },
      {
@@ -5022,12 +5024,12 @@
    },
    "justice": {
     "counts": {
-     "confirmed": 54,
-     "reported": 16,
+     "confirmed": 53,
+     "reported": 19,
      "community": 0
     },
-    "running_ahead_of_prs": 70,
-    "hidden": 489,
+    "running_ahead_of_prs": 72,
+    "hidden": 488,
     "conversations": [
      {
       "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
@@ -5089,6 +5091,25 @@
       "prs_item": null
      },
      {
+      "label": "SC grants bail to former AAP MLA Naresh Balyan in MCOCA case",
+      "url": "https://hindustantimes.com/india-news/sc-grants-bail-to-former-aap-mla-naresh-balyan-in-mcoca-case-101795759460241.html",
+      "credibility": "confirmed",
+      "posts": 5,
+      "outlets": [
+       "Hindustan Times",
+       "Law Beat",
+       "The Hindu"
+      ],
+      "platforms": [
+       "gnews",
+       "mastodon",
+       "rss"
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-12",
+      "prs_item": null
+     },
+     {
       "label": "Himachal Police register FIR against Kangana Ranaut over posts targeting Gandhi family",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOREJvRjFrZUVlUTBFTDMzRXRrSTlvOURVeWRHUmktalQtcE1hejE3dThHdllFc3hJZXptWGZ6SWdUelc5LWliZHdjdVNzYUJFR1F6WmEwYkdKNDV4TUtidmtubVU5a1RGWjYwRmNzU1hnRWwwNktVLU9VSnpxRjhSVDhseGpCbjlfNl9ycTd6VmhIOUdJZHc1RnprT3ZCeGdaRTlleFdTVlVDdVI0djVLSjBiRWJfMTBUcHI1RnhyeWpTRHRlNWhzcVNsX1YxekJHSmVZ0gHgAUFVX3lxTE1zdll0bFJNRlJiMGhNVlRoaE1HeHp6TGdIbkVnSF85WkgweEVIaVJjcndWYTJyS0l3WWxaTTNzbTVrXy1pZ3VNaW1kYUVMeTQ4dTh2N1ZsSUZOUDltVGJwOVpmWUktT29YbUdXUUlZdi1KbWJHTWZOSFdOQUZVb1pydDFFd0w0TWt5Si1TamNWb193UWhwNk91N2Jla0xGc0FGMnQ1WkZYdnQydmhUZERCczFfYkxJZ2gwLTcySWpTWVB3SjBhcV9MWDlWZ1JIVENBLTdHdXl3MVd3X0Y0RldT?oc=5",
       "credibility": "confirmed",
@@ -5106,6 +5127,23 @@
       ],
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-15",
+      "prs_item": null
+     },
+     {
+      "label": "Maharashtra passes anti-paper leak law; exam fraud to attract minimum Rs 10 crore fine, up to 10 years in jail",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSEdhVjVjNFBwMnR3UXU2dXd0X0VrQjJfVTdyYUx1U0p2cWkwMWhBdEVNM2pZa3NBeFR0bHlFbW1zX1Npd2FXUWxhU0ZhTWJNdmhVbzhVSGtSZUZkenAycDhNeF96UTFOZFdnczRtcVRMaDVsWFN1azEwU04yQnM1bGd1Ymp5ajBSd0lZVDVrRDFNT0l4VkM4TEhDTWU2UHJ6b2pQcE9LVm1VN3JBekJLcEFjTFktVmhpUlg1WHlZRnZCakNXZ0dLbnlkMlN0aGVjY1QyVVczZmF5c3hCd3F4eVRXODFlNW5Dai1TVnRaUGpjanhRMmphZg?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Indian Express",
+       "Mid-day"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-12",
       "prs_item": null
      },
      {
@@ -5141,52 +5179,16 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-28",
       "prs_item": null
-     },
-     {
-      "label": "SC grants bail to former AAP MLA Naresh Balyan in MCOCA case",
-      "url": "https://hindustantimes.com/india-news/sc-grants-bail-to-former-aap-mla-naresh-balyan-in-mcoca-case-101795759460241.html",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Hindustan Times",
-       "Law Beat",
-       "The Hindu"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "prs_item": null
-     },
-     {
-      "label": "Delhi riots: SC to take up Sharjeel Imam, Umar Khalid's bail pleas in UAPA case on Wednesday",
-      "url": "https://hindustantimes.com/india-news/delhi-riots-sc-to-take-up-sharjeel-imam-umar-khalids-bail-pleas-in-uapa-case-on-wednesday-101795520233869.html",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Hindustan Times",
-       "Law Beat"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "prs_item": null
      }
     ]
    },
    "health": {
     "counts": {
      "confirmed": 18,
-     "reported": 6,
+     "reported": 7,
      "community": 0
     },
-    "running_ahead_of_prs": 24,
+    "running_ahead_of_prs": 25,
     "hidden": 226,
     "conversations": [
      {
@@ -5324,12 +5326,12 @@
    },
    "business": {
     "counts": {
-     "confirmed": 11,
+     "confirmed": 10,
      "reported": 4,
      "community": 0
     },
-    "running_ahead_of_prs": 14,
-    "hidden": 220,
+    "running_ahead_of_prs": 13,
+    "hidden": 225,
     "conversations": [
      {
       "label": "Capria Ventures’ ₹800-crore India Fund III gets anchor commitment from Startup India FoF 2.0",
@@ -5469,18 +5471,18 @@
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 19,
-     "reported": 6,
+     "confirmed": 17,
+     "reported": 8,
      "community": 0
     },
     "running_ahead_of_prs": 24,
-    "hidden": 317,
+    "hidden": 311,
     "conversations": [
      {
       "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
       "credibility": "confirmed",
-      "posts": 4,
+      "posts": 6,
       "outlets": [
        "PIB"
       ],
