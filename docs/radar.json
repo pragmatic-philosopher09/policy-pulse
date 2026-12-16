@@ -4488,11 +4488,11 @@
    "digital-and-ai": {
     "counts": {
      "confirmed": 29,
-     "reported": 19,
+     "reported": 20,
      "community": 0
     },
-    "running_ahead_of_prs": 45,
-    "hidden": 396,
+    "running_ahead_of_prs": 46,
+    "hidden": 418,
     "conversations": [
      {
       "label": "Government okay with Sarvam’s Chinese AI model offerings, sees no misuse of IndiaAI support",
@@ -4653,7 +4653,7 @@
      "community": 1
     },
     "running_ahead_of_prs": 37,
-    "hidden": 173,
+    "hidden": 179,
     "conversations": [
      {
       "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
@@ -4806,7 +4806,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 38,
-    "hidden": 493,
+    "hidden": 499,
     "conversations": [
      {
       "label": "GST Outreach Programme on Decisions of 57th GST Council held at Kolkata Leather Complex",
@@ -4951,11 +4951,11 @@
    "education": {
     "counts": {
      "confirmed": 33,
-     "reported": 17,
+     "reported": 18,
      "community": 0
     },
-    "running_ahead_of_prs": 48,
-    "hidden": 335,
+    "running_ahead_of_prs": 49,
+    "hidden": 345,
     "conversations": [
      {
       "label": "NEET PG 2026 Round 2 Provisional Seat Allotment Result Today; Check Reporting Dates",
@@ -5105,12 +5105,12 @@
    },
    "justice": {
     "counts": {
-     "confirmed": 49,
+     "confirmed": 51,
      "reported": 10,
      "community": 0
     },
-    "running_ahead_of_prs": 59,
-    "hidden": 473,
+    "running_ahead_of_prs": 61,
+    "hidden": 493,
     "conversations": [
      {
       "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
@@ -5265,11 +5265,11 @@
    "health": {
     "counts": {
      "confirmed": 20,
-     "reported": 5,
+     "reported": 6,
      "community": 0
     },
-    "running_ahead_of_prs": 25,
-    "hidden": 225,
+    "running_ahead_of_prs": 26,
+    "hidden": 227,
     "conversations": [
      {
       "label": "Helplines On College IDs, Counselling Rooms In Schools: Delhi Launches Mental Health Policy",
@@ -5407,12 +5407,29 @@
    "business": {
     "counts": {
      "confirmed": 20,
-     "reported": 5,
+     "reported": 6,
      "community": 0
     },
-    "running_ahead_of_prs": 19,
-    "hidden": 260,
+    "running_ahead_of_prs": 20,
+    "hidden": 273,
     "conversations": [
+     {
+      "label": "Very close to a trade deal between India and US, but no signing in Miami G20 summit, says Rubio",
+      "url": "https://indianexpress.com/article/india/india-us-eu-canada-trade-deals-narendra-modi-tour-marco-rubio-11000383",
+      "credibility": "confirmed",
+      "posts": 6,
+      "outlets": [
+       "Hindustan Times",
+       "Indian Express",
+       "Mint"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
+      "prs_item": "2026-08:10"
+     },
      {
       "label": "India, Canada conclude sixth round of talks for proposed trade pact",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFFOd1NSaVdtNV9KWUxfa2hydjg2TlJaQXB5WlBUMnVWb2ZLMWZYYTNueUY4TmVZWDdyX0ZCbkJyS19wUWFObDJWR19yRXg3ZnNRbjNqa1ZqWUtyLXljTnR2MkJLZTZuZ05LWFUtV1RjUmpOZjlNa0tQQ3ltbkg5bVZTeDVWSFU2Tk9yZ3hFZmRfcktQTmJxZlhpQXFsNFY3bUE4UGZNN0JoempySHdya2tlSFkzUHFBZnFhM1d5aU9ucUhiNTA3Si1GUXlWUdIB0wFBVV95cUxPTVQ0QjhteHVtb0lROTJsdVJCdmRNb3F6S2FMcVJlaDJvUkcydnlRRWxkMGZ4ODRYb1ZDMFJyOHJMV3d2clFNc1V1Z290LXhueXRWSW5mQWZmUmdMakdaNUowS1FMUjZqMVpaQ1ljRm9CTm9hZk5UV2lpc2MwTWV3a1dGdmR3azByaUVfaFZPdE5Xc04zQ1NxOTRxZjNkdE14TUR1OVhBcnl2aG1vTUdObFc5ZnhmUG5sYjkxYXpCMWtadGcwUUh2U0YzQVBuVmlJb1Nn?oc=5",
@@ -5430,23 +5447,6 @@
       ],
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-13",
-      "prs_item": "2026-08:10"
-     },
-     {
-      "label": "Very close to a trade deal between India and US, but no signing in Miami G20 summit, says Rubio",
-      "url": "https://indianexpress.com/article/india/india-us-eu-canada-trade-deals-narendra-modi-tour-marco-rubio-11000383",
-      "credibility": "confirmed",
-      "posts": 5,
-      "outlets": [
-       "Hindustan Times",
-       "Indian Express",
-       "Mint"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-14",
       "prs_item": "2026-08:10"
      },
      {
@@ -5560,7 +5560,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 19,
-    "hidden": 322,
+    "hidden": 331,
     "conversations": [
      {
       "label": "L&T Energy GreenTech, Torrent Power team up for green hydrogen projects",
