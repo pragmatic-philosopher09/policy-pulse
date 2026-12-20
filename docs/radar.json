@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "topics": [
   {
    "slug": "money",
@@ -757,7 +757,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "open",
-   "days_left": 2,
+   "days_left": 1,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -770,7 +770,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "closed",
-   "days_left": -5,
+   "days_left": -6,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -780,7 +780,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -13,
+   "days_left": -14,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -790,7 +790,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -15,
+   "days_left": -16,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -800,7 +800,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -22,
+   "days_left": -23,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -810,7 +810,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -37,
+   "days_left": -38,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -820,7 +820,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -38,
+   "days_left": -39,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -830,7 +830,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -75,
+   "days_left": -76,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -843,7 +843,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -82,
+   "days_left": -83,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -856,7 +856,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -85,
+   "days_left": -86,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -869,7 +869,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -106,
+   "days_left": -107,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4487,12 +4487,12 @@
   "topics": {
    "digital-and-ai": {
     "counts": {
-     "confirmed": 27,
+     "confirmed": 28,
      "reported": 21,
      "community": 0
     },
-    "running_ahead_of_prs": 45,
-    "hidden": 399,
+    "running_ahead_of_prs": 46,
+    "hidden": 389,
     "conversations": [
      {
       "label": "Government okay with Sarvam’s Chinese AI model offerings, sees no misuse of IndiaAI support",
@@ -4609,7 +4609,7 @@
        "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-19",
+      "first_seen": "2026-11-26",
       "last_seen": "2026-12-19",
       "prs_item": null
      },
@@ -4629,37 +4629,38 @@
       "prs_item": null
      },
      {
-      "label": "Social media handle not licence to post anything: Karnataka High Court",
-      "url": "https://barandbench.com/news/litigation/social-media-handle-not-licence-to-post-anything-karnataka-high-court",
+      "label": "Delhi High Court bars Bajaj Finance from using AI-facial recognition cameras to profile visitors without consent",
+      "url": "https://barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent",
       "credibility": "confirmed",
-      "posts": 4,
+      "posts": 3,
       "outlets": [
        "Bar & Bench",
-       "Medianama"
+       "Hindustan Times"
       ],
       "platforms": [
+       "mastodon",
        "rss"
       ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-04",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-10",
       "prs_item": null
      }
     ]
    },
    "work": {
     "counts": {
-     "confirmed": 19,
-     "reported": 15,
+     "confirmed": 15,
+     "reported": 14,
      "community": 1
     },
-    "running_ahead_of_prs": 35,
-    "hidden": 185,
+    "running_ahead_of_prs": 30,
+    "hidden": 175,
     "conversations": [
      {
       "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
       "credibility": "confirmed",
-      "posts": 17,
+      "posts": 18,
       "outlets": [
        "ANI",
        "Economic Times",
@@ -4674,17 +4675,17 @@
       "prs_item": null
      },
      {
-      "label": "‘Shram Samvad’: District-Level Capacity-Building and Awareness Programme on Labour Codes organised at Bhavnagar, Gujarat",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2a2tVNm5zQjZYbTVTNlZ5SGsycWVPWXVMNHR3WG8za3M5cmtGQXNxc04yVXdaSW1CX002NzZmVTNyNVItSjE1aWhZTkx0dkZKNWYwaDBjUHNoMDlsZHhmN3l0N3VjT2lj?oc=5",
+      "label": "Shram Samvad: Bhandara District Level Capacity-Building and Awareness Programme on Labour Codes",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5raXJjWWhhQ01qaTdnb0k0MTZRWEpOYVJkOFVFQ1UtN1JGdW16Z2lHYXpwNXRKYTZpajBHNkVkWXVaQ3BVa01vR3liRXRUQVgxQ09SVHpNSzk2SmlxbDk0SFhXRUswX1RoSVBZ?oc=5",
       "credibility": "confirmed",
-      "posts": 13,
+      "posts": 14,
       "outlets": [
        "PIB"
       ],
       "platforms": [
        "gnews"
       ],
-      "first_seen": "2026-11-19",
+      "first_seen": "2026-12-01",
       "last_seen": "2026-12-07",
       "prs_item": null
      },
@@ -4706,27 +4707,6 @@
       ],
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "prs_item": null
-     },
-     {
-      "label": "EPFO eases withdrawal rules, clears systematic payouts after retirement",
-      "url": "https://indianexpress.com/article/business/epfo-board-cuts-wait-withdraw-full-provident-fund-job-loss-2-months-from-12-10969766",
-      "credibility": "confirmed",
-      "posts": 8,
-      "outlets": [
-       "Economic Times",
-       "Financial Express",
-       "Hindustan Times",
-       "Indian Express",
-       "The Hindu"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-21",
       "prs_item": null
      },
      {
@@ -4784,6 +4764,23 @@
       "prs_item": null
      },
      {
+      "label": "What does EPFO’s Systematic Withdrawal Plan entail for retirees | Explained",
+      "url": "https://thehindu.com/business/Economy/what-does-epfos-systematic-withdrawal-plan-for-entail-for-retirees-explained/article71727225.ece",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Indian Express",
+       "The Hindu"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-24",
+      "prs_item": null
+     },
+     {
       "label": "EPFO plans AIF investment to lift subscriber returns, 5 key things you need to know",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnFROHRfRnFDd2dkRXRJOFZ4elFpdjhoYXlBd0k3dGhFaXFZd0xmQnFLcU1uc0YzVWwweUtuaXliMWVpeDlWM0RYblZuX3hqeEc1SzMwVkdqZklKak1Oa3dlMVBRdUZ1X2N2MF9uUjdGbmRPd0FSSHV0bDdiUVh0RWJUcXBQRHE2b01EOVAxNmdYa1lFeG1UYnVlV2t6NmtIdHBQelVJdHFGaXRhNE1IUTBVeG13RGFLb1dPMFRvSEFseTRrSnZ1cGZ6aU5rbEQySnViQw?oc=5",
       "credibility": "confirmed",
@@ -4804,12 +4801,12 @@
    },
    "money": {
     "counts": {
-     "confirmed": 31,
+     "confirmed": 33,
      "reported": 24,
      "community": 0
     },
-    "running_ahead_of_prs": 31,
-    "hidden": 469,
+    "running_ahead_of_prs": 32,
+    "hidden": 454,
     "conversations": [
      {
       "label": "GST Taxpayer Outreach held on 25.11.2026 to disseminate the Decisions of the 57th GST Council Meeting",
@@ -4958,12 +4955,12 @@
    },
    "education": {
     "counts": {
-     "confirmed": 31,
+     "confirmed": 27,
      "reported": 18,
      "community": 0
     },
-    "running_ahead_of_prs": 47,
-    "hidden": 357,
+    "running_ahead_of_prs": 43,
+    "hidden": 352,
     "conversations": [
      {
       "label": "NEET PG 2026 Round 2 Seat Allotment Result Out! Counselling Resumed After Madras HC Clarification",
@@ -5111,12 +5108,12 @@
    },
    "justice": {
     "counts": {
-     "confirmed": 43,
-     "reported": 9,
+     "confirmed": 42,
+     "reported": 11,
      "community": 0
     },
-    "running_ahead_of_prs": 52,
-    "hidden": 500,
+    "running_ahead_of_prs": 53,
+    "hidden": 493,
     "conversations": [
      {
       "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
@@ -5140,21 +5137,20 @@
       "prs_item": null
      },
      {
-      "label": "Supreme Court upholds interim bail to Azam Khan in ED case",
-      "url": "https://barandbench.com/news/litigation/supreme-court-upholds-interim-bail-to-azam-khan-in-ed-case",
+      "label": "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi Police tells Delhi court",
+      "url": "https://barandbench.com/news/sonia-gandhis-name-was-included-in-voters-list-before-she-became-indian-citizen-delhi-police-tells-delhi-court",
       "credibility": "confirmed",
-      "posts": 7,
+      "posts": 5,
       "outlets": [
        "Bar & Bench",
-       "Hindustan Times"
+       "Hindustan Times",
+       "The Hindu"
       ],
       "platforms": [
-       "bluesky",
-       "mastodon",
        "rss"
       ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-20",
       "prs_item": null
      },
      {
@@ -5193,23 +5189,6 @@
       ],
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-12",
-      "prs_item": null
-     },
-     {
-      "label": "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi Police tells Delhi court",
-      "url": "https://barandbench.com/news/sonia-gandhis-name-was-included-in-voters-list-before-she-became-indian-citizen-delhi-police-tells-delhi-court",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Bar & Bench",
-       "Hindustan Times",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-19",
       "prs_item": null
      },
      {
@@ -5262,35 +5241,37 @@
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-08",
       "prs_item": null
-     }
-    ]
-   },
-   "health": {
-    "counts": {
-     "confirmed": 20,
-     "reported": 8,
-     "community": 0
-    },
-    "running_ahead_of_prs": 28,
-    "hidden": 224,
-    "conversations": [
+     },
      {
-      "label": "Helplines On College IDs, Counselling Rooms In Schools: Delhi Launches Mental Health Policy",
-      "url": "https://ndtv.com/education/helplines-on-college-ids-counselling-rooms-in-schools-delhi-launches-mental-health-policy-12348815",
+      "label": "FIR filed after comedian Yash Maheshwari's ‘derogatory’ remarks on Bihar women, Chhath Puja",
+      "url": "https://hindustantimes.com/india-news/fir-filed-after-comedian-yash-maheshwaris-derogatory-remarks-on-bihar-women-chhath-puja-101795600154274.html",
       "credibility": "confirmed",
       "posts": 4,
       "outlets": [
-       "Economic Times",
-       "NDTV"
+       "Hindustan Times",
+       "New Indian Express",
+       "Outlook",
+       "The Hindu"
       ],
       "platforms": [
        "gnews",
        "rss"
       ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-20",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-27",
       "prs_item": null
-     },
+     }
+    ]
+   },
+   "health": {
+    "counts": {
+     "confirmed": 18,
+     "reported": 7,
+     "community": 0
+    },
+    "running_ahead_of_prs": 25,
+    "hidden": 214,
+    "conversations": [
      {
       "label": "Suspected liquor poisoning kills 11 in Manipur, over 300 hospitalised",
       "url": "https://indianexpress.com/article/india/manipur-liquor-death-methanol-poisoning-hospitalised-10972293",
@@ -5306,6 +5287,22 @@
       ],
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-03",
+      "prs_item": null
+     },
+     {
+      "label": "Delhi mental health policy unveiled: Schools to have one counsellor for every 500 students",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYzlpblJNeDh1UnhIWFBZd09xZF92dWxWTUl6ZkxDd0dJMHJKeU1wTnotb1lMSThKTlg2aGRFVDJEUmpxRTBTUDNOVXF6c18wZkVCN01TU0dHNWNOai1zTk9VcGtJR3ZuUnM4MG03c0puRkJRaUVnQ2tkcFY3M25zZ3E3TnI3MlRMQmdlZVNRbzNwQkFURUtqbGJJcnVtOU5jQ1lKcjRiS2VDNU4yaW0tallPR04tUm9qMTZ5SXhjRGc3cGtBQnMwLUJTanNMVlVkOU5tVVBhSGJvNEVIVFJwcEw2QnRQNDgwNkZsdG9udW9ad1FnMzJ0Znh2b1JBbl9u0gGGAkFVX3lxTE1jbnlkWVQ0MzNCakZKUDBucG4wVG5uR0UzeEFNb2xaTUVXNmdmYXdNNHBRcG9BLUtITEpQaE1fWU1VLWh1Qkp0OFhKaDlHeG5nSlFqRnVOMDMzTzZxRGJkX1JKdE5IUXdmUk5ia1hValRWSnB1SUhNVWVpWE5yLVVhRDljZkxqUjdjaS1qbFlmb2gyWjBuRjQtUV9XTkFId3JPT01mYjZyZWJ4RTBDNGhEOGQ3MVZRbE01NTZUODVvMzJsYmZiZ05sMUFmWEwzZVZ2R0R1OUNIU0YwT2xrUzM3cTUxLVJINVViWmpkRXZLcGhzY0p2UmtxMERiTUY3ZjJlRkVUS3c?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Economic Times",
+       "New Indian Express"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
       "prs_item": null
      },
      {
@@ -5414,7 +5411,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 23,
-    "hidden": 300,
+    "hidden": 298,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
@@ -5563,12 +5560,12 @@
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 18,
-     "reported": 6,
+     "confirmed": 17,
+     "reported": 7,
      "community": 0
     },
     "running_ahead_of_prs": 18,
-    "hidden": 326,
+    "hidden": 325,
     "conversations": [
      {
       "label": "L&T Energy GreenTech, Torrent Power team up for green hydrogen projects",
@@ -5641,6 +5638,23 @@
       "prs_item": null
      },
      {
+      "label": "Kakinda will be ‘Green Hydrogen Valley of India’, says Andhra Pradesh Chief Minister Chandrababu Naidu",
+      "url": "https://thehindu.com/news/national/andhra-pradesh/kakinda-will-be-green-hydrogen-valley-of-india-says-andhra-pradesh-chief-minister-chandrababu-naidu/article70518668.ece",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Economic Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-18",
+      "prs_item": null
+     },
+     {
       "label": "Bengal mine explosion LIVE updates: Centre forms high-level panel to probe Chinakuri coal mine blast, toll hits 42",
       "url": "https://thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
       "credibility": "confirmed",
@@ -5655,23 +5669,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "prs_item": "2026-11:17"
-     },
-     {
-      "label": "Kakinda will be ‘Green Hydrogen Valley of India’, says Andhra Pradesh Chief Minister Chandrababu Naidu",
-      "url": "https://thehindu.com/news/national/andhra-pradesh/kakinda-will-be-green-hydrogen-valley-of-india-says-andhra-pradesh-chief-minister-chandrababu-naidu/article70518668.ece",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Economic Times",
-       "The Hindu"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17",
-      "prs_item": null
      },
      {
       "label": "Naidu and Pralhad Joshi to open Green Hydrogen Summit on December 17",
