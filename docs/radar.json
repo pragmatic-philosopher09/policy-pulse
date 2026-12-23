@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "topics": [
   {
    "slug": "money",
@@ -754,7 +754,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "closed",
-   "days_left": -1,
+   "days_left": -2,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -767,7 +767,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "closed",
-   "days_left": -8,
+   "days_left": -9,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -777,7 +777,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -16,
+   "days_left": -17,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -787,7 +787,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -18,
+   "days_left": -19,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -797,7 +797,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -25,
+   "days_left": -26,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -807,7 +807,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -40,
+   "days_left": -41,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -817,7 +817,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -41,
+   "days_left": -42,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -827,7 +827,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -78,
+   "days_left": -79,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -840,7 +840,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -85,
+   "days_left": -86,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -853,7 +853,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -88,
+   "days_left": -89,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -866,7 +866,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -109,
+   "days_left": -110,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4484,12 +4484,12 @@
   "topics": {
    "digital-and-ai": {
     "counts": {
-     "confirmed": 30,
-     "reported": 20,
+     "confirmed": 31,
+     "reported": 22,
      "community": 0
     },
-    "running_ahead_of_prs": 46,
-    "hidden": 396,
+    "running_ahead_of_prs": 49,
+    "hidden": 403,
     "conversations": [
      {
       "label": "Government okay with Sarvam’s Chinese AI model offerings, sees no misuse of IndiaAI support",
@@ -4626,56 +4626,58 @@
       "prs_item": null
      },
      {
-      "label": "Delhi High Court bars Bajaj Finance from using AI-facial recognition cameras to profile visitors without consent",
-      "url": "https://barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent",
+      "label": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
+      "url": "https://barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
       "credibility": "confirmed",
       "posts": 3,
       "outlets": [
        "Bar & Bench",
-       "Hindustan Times"
+       "Hindustan Times",
+       "Medianama"
       ],
       "platforms": [
-       "mastodon",
        "rss"
       ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
-      "prs_item": null
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
+      "prs_item": "2026-10:25"
      }
     ]
    },
    "work": {
     "counts": {
-     "confirmed": 12,
-     "reported": 10,
+     "confirmed": 11,
+     "reported": 9,
      "community": 1
     },
-    "running_ahead_of_prs": 23,
-    "hidden": 177,
+    "running_ahead_of_prs": 21,
+    "hidden": 176,
     "conversations": [
      {
       "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
       "credibility": "confirmed",
-      "posts": 18,
+      "posts": 23,
       "outlets": [
        "ANI",
+       "BusinessLine",
        "Economic Times",
        "News On AIR",
-       "PIB"
+       "PIB",
+       "The Tribune"
       ],
       "platforms": [
        "gnews"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "prs_item": null
      },
      {
       "label": "Shram Samvad: Bhandara District Level Capacity-Building and Awareness Programme on Labour Codes",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5raXJjWWhhQ01qaTdnb0k0MTZRWEpOYVJkOFVFQ1UtN1JGdW16Z2lHYXpwNXRKYTZpajBHNkVkWXVaQ3BVa01vR3liRXRUQVgxQ09SVHpNSzk2SmlxbDk0SFhXRUswX1RoSVBZ?oc=5",
       "credibility": "confirmed",
-      "posts": 14,
+      "posts": 15,
       "outlets": [
        "PIB"
       ],
@@ -4683,7 +4685,7 @@
        "gnews"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-23",
       "prs_item": null
      },
      {
@@ -4743,25 +4745,6 @@
       "prs_item": null
      },
      {
-      "label": "One year of Labour Codes: Centre, states discuss implementation, workers' welfare",
-      "url": "https://hindustantimes.com/india-news/one-year-of-labour-codes-centre-states-discuss-implementation-workers-welfare-101795265987865.html",
-      "credibility": "confirmed",
-      "posts": 5,
-      "outlets": [
-       "ANI",
-       "BusinessLine",
-       "Hindustan Times",
-       "The Tribune"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-28",
-      "prs_item": null
-     },
-     {
       "label": "Piyush Goyal says India’s trade pacts with US, EU, Canada will benefit labour-intensive sectors",
       "url": "https://hindustantimes.com/india-news/piyush-goyal-says-india-s-trade-pacts-with-us-eu-canada-will-benefit-labour-intensive-sectors-101797583348788.html",
       "credibility": "confirmed",
@@ -4793,6 +4776,23 @@
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "prs_item": null
+     },
+     {
+      "label": "1 year on, firms struggle to fully implement 4 labour codes, finds survey",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZlBZMHZTRlJiNkhHa2N5SnJPUDZMeXNGOHQxYmI3dG4yc0dkVjk2NWlyREtPaEdIbkRUU1hMaEJhZVducXVGWVJUbWdERUZELUxyY0RCdlFEMjdjbzNaQnlTM3BNTEtONVZ0SHdoOVNSZnlZX0lSRE14bHZMZ0lRcmZrdHhJd1diaHhVVThWdm5NemR2VkgyTkxvaElQQk9BQkVyNXZZYWRpZ3JoUzVveElBZ2QyVHc4Y3FaSHZDazhFMTNaNW1XUHRnOGpETWR1bENWTkpINNIB3AFBVV95cUxQb0QzZEVuQXZaMnNybEE1M0NiRWhSYWQtYW9DSURjc3NzVFR5RzN6Z0dzOERMV2IwRGVZQ0NOZGxRSVUydjBYX0o5eWItNm9SSjlNSDRrV1pWOUFwa0g5WFRjblhDZEZiNnN5YjJWcG9QY2J3WDE0bTdKMU9VZzlBaUVlTjQ5MmtSYWdZTVV1UElfRTJYcjFfVXA5d1NIdVlvNGwxNjl3dHRZdWVHYkcyLUhKWFdDX1JiUFl3SkxpLUVkdnNmZnBFTm8tdkQ3ZjllM3Uyel9yOW56SjYx?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Business Standard",
+       "Financial Express"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "prs_item": null
      }
     ]
    },
@@ -4803,36 +4803,21 @@
      "community": 0
     },
     "running_ahead_of_prs": 39,
-    "hidden": 448,
+    "hidden": 462,
     "conversations": [
-     {
-      "label": "GST Taxpayer Outreach held on 25.11.2026 to disseminate the Decisions of the 57th GST Council Meeting",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53ZzJOME9ZTzBBS1YyWFI0T1lOTWpMdy1XS1hudW5uenFJMHd6U09QZ1hOeHlhMHlRZ190aVRlYlIyVmJVWmFKUDd1T0N1X1ppeDBWdmh0bURTbGJOY1Z3Z0JuQQ?oc=5",
-      "credibility": "confirmed",
-      "posts": 8,
-      "outlets": [
-       "Business Standard",
-       "PIB",
-       "TaxGuru"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-18",
-      "prs_item": "2026-10:3"
-     },
      {
       "label": "End of GST arrest powers? Sitharaman to introduce 3 amendment bills in Lok Sabha on Dec 21",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVVQWFZFNW5jN2JCWmZVOGJNbmlQMlEtZ2xoQWZhVnQxWF9FeVVQcWcwd2lwaTRFNXJucEZkeV8yMzluS0RkVVowdnpEUG9jYlpSWXpoRldkdndESkdSWk00N2NXU1ZoVzA4WGRENDRpZl9lQTBsQ1o0OGc2ZWJmYWc3UDVuMjVFVE1IWkZvNjJweGNPR0toLThiSmdtdXhUSHZidG5zMk1TQ1U4REp0RzFiVlJMVTFPRUQ0dnRqekI5MnRVT1RaSjlIODlCc01DYVZab0hOcXE0T3VGN0HSAeMBQVVfeXFMTWFHV2hNSEdTejJTaW5YbWpmNHRBREJ0dlA2S3E1aGhoaWdTZENCdTVNQ3c0YWdTWi1lWHVYXy1ac2JWVWlBQ0RCM0J4YmRKaXJBbWZZQmV0N1pBREtoNkk0WmFzbmZwYXRva3UtUzQ3ODhkSWNwOHRJQ19MUUlqckdkOHBMWW8zbVZ1WU9YWldKZDQ5el9ud183RnlQUTFoQVBwdkZvckl4WF9uUjg0LUJMQ2tsdGVpWXQ2clRXUGFncW5UeHhSdUJ6Qkt4OG1vR2V3Rno1alRpV1JsbzlRNlc2aXc?oc=5",
       "credibility": "confirmed",
-      "posts": 7,
+      "posts": 11,
       "outlets": [
+       "Business Standard",
        "Business Today",
        "Economic Times",
        "Mint",
        "Moneycontrol",
-       "News18"
+       "News18",
+       "ThePrint"
       ],
       "platforms": [
        "bluesky",
@@ -4842,6 +4827,44 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-22",
       "prs_item": "2026-10:3"
+     },
+     {
+      "label": "GST Taxpayer Outreach held on 25.11.2026 to disseminate the Decisions of the 57th GST Council Meeting",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53ZzJOME9ZTzBBS1YyWFI0T1lOTWpMdy1XS1hudW5uenFJMHd6U09QZ1hOeHlhMHlRZ190aVRlYlIyVmJVWmFKUDd1T0N1X1ppeDBWdmh0bURTbGJOY1Z3Z0JuQQ?oc=5",
+      "credibility": "confirmed",
+      "posts": 9,
+      "outlets": [
+       "Business Standard",
+       "PIB",
+       "TaxGuru"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-21",
+      "prs_item": "2026-10:3"
+     },
+     {
+      "label": "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMDBKYWdaeUZKU3RjTmJMYkN0c3RIYklDTEFmMVdoc2N1RlZLeGt0ZW1pdW1RWnhTQ0VRX1Vsa2Zudzc1dG16ZW9DUDllVU94aVo0ZDVSRDM1RTdYOHJTYlFaY1FRclFDWlRWS25oRWZGeUlqQWFOYlZtTjctWDF4eEQzYkVPUWJqLVFEak5QX2c5cF9WMVBQbzN1VHpSaDgtQ2dJZ3I0QUYyY1U2WHJzYTJWQUNxVlHSAbwBQVVfeXFMUGhOYUM0a1NDLURxTW9vbXZkTmgwbkYzRHgtdnVhM0QwSWpPVjRXY2dDTEl5YTB5OU9leHdCMFZseEoxdlk4cHFHQmVmNWN0cUZaYUxKeVR0bGhyQk00UGwweFEzOWhnLUhhUVF1eUQyMXlSSFNPa2ZmdzUtS1FNWUVSQ0hEaThZYWVZeTBXM05KOC1zS0M0eFNsUkJ4dUdRNHJQRG50WjJNYnVRTWdURTVBajF6SktEb1dwdWk?oc=5",
+      "credibility": "confirmed",
+      "posts": 8,
+      "outlets": [
+       "Economic Times",
+       "Free Press Journal",
+       "Mint",
+       "News18",
+       "Republic",
+       "The Hindu"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "prs_item": null
      },
      {
       "label": "Winter Session: Banking reforms, anti-doping framework among six Bills listed by government",
@@ -4883,22 +4906,20 @@
       "prs_item": "2026-10:3"
      },
      {
-      "label": "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMDBKYWdaeUZKU3RjTmJMYkN0c3RIYklDTEFmMVdoc2N1RlZLeGt0ZW1pdW1RWnhTQ0VRX1Vsa2Zudzc1dG16ZW9DUDllVU94aVo0ZDVSRDM1RTdYOHJTYlFaY1FRclFDWlRWS25oRWZGeUlqQWFOYlZtTjctWDF4eEQzYkVPUWJqLVFEak5QX2c5cF9WMVBQbzN1VHpSaDgtQ2dJZ3I0QUYyY1U2WHJzYTJWQUNxVlHSAbwBQVVfeXFMUGhOYUM0a1NDLURxTW9vbXZkTmgwbkYzRHgtdnVhM0QwSWpPVjRXY2dDTEl5YTB5OU9leHdCMFZseEoxdlk4cHFHQmVmNWN0cUZaYUxKeVR0bGhyQk00UGwweFEzOWhnLUhhUVF1eUQyMXlSSFNPa2ZmdzUtS1FNWUVSQ0hEaThZYWVZeTBXM05KOC1zS0M0eFNsUkJ4dUdRNHJQRG50WjJNYnVRTWdURTVBajF6SktEb1dwdWk?oc=5",
+      "label": "Union Budget 2027 GST expectations: Reforms have eased compliance. What more can Nirmala Sitharaman do to",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNzZWczJrUnMwSHNXbDdWSElaTVFkdWYwd3dibWdERjVXbWpBUUNObWF6eV9QR2l2TS1CLXNsNGJtU1FIcnRNZWU3eEI2a01Rd2VnVjE5eTdDWTZ4eGdDNXlwSFZOaVdBUmtEd051RV8xM0N3NjRaME1Ca3pkTTlVTG55cTNJX1Q4aGtBSGxTajJXVHhJaTIyN3NVc3lJdG81WWtBLUw5N2FJSjJ6ekEtOGRKVHFkcFNEU1pMWWVRQWxSNmtTdUVLM3V0Uk1XT1RhTDUtYXY2WWRKU2I1NlZ4ZmV1TTNiUGJwc3RHYWJ1SGNWNU15TFptSWZxbFJQYVoyODA2cGtpYmVTVnhsbEYwd0Y4MGI5LU1lZDFJQjlESG9kZE5xNFZLUkdxZVlCdTZaTXNLLTV3YzVZRnN4dm5lVm9R0gHHAkFVX3lxTE9ZLWhfOW4xaDE4Y0FCNmJwUUczblRsb09kRUF2T1hLX3FVVjRlUnc5OFZ1bU5fa1JkSzhVOXg1RHBOdm5VZDVDQVJVSnZCMWhZM0lUV1NrNlhFak5nTTlZSnJ5djNsRWVMZWRhVXpYUTY4U1dnd3QwVWpWb21fZV93TUdESDBRVXlCbTZ3ZEZ4cVJHU05DYmtjU0tIcDQ1TXdkbDRkTEVqVGFucWNmd214WmZFb1Q2TXBpT3pLOVB0WmlCSmgxNDE0UEpvdjRmRnVVWVpybUU3bVlid1ZnYWZGVzhjZENlc2pkSjF1aW1zb1dfdzctNUYzNmJ6SXhaOHdPR0dMZnY3SnRyRUtKYlZDaUFocTFhYXhDMmR3MHZHWDBlLVVsZXpReEMyUHdvZWg3ZnNXRXZPTF9Eb2FZYmViOU9KcHBmZw?oc=5",
       "credibility": "confirmed",
       "posts": 5,
       "outlets": [
+       "BusinessLine",
        "Economic Times",
-       "Free Press Journal",
-       "News18",
-       "Republic",
-       "The Hindu"
+       "India Today",
+       "Times of India"
       ],
       "platforms": [
-       "gnews",
-       "rss"
+       "gnews"
       ],
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-21",
       "prs_item": null
      },
@@ -4919,24 +4940,6 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-26",
       "prs_item": "2026-11:8"
-     },
-     {
-      "label": "Union Budget 2027 GST expectations: Reforms have eased compliance. What more can Nirmala Sitharaman do to",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNzZWczJrUnMwSHNXbDdWSElaTVFkdWYwd3dibWdERjVXbWpBUUNObWF6eV9QR2l2TS1CLXNsNGJtU1FIcnRNZWU3eEI2a01Rd2VnVjE5eTdDWTZ4eGdDNXlwSFZOaVdBUmtEd051RV8xM0N3NjRaME1Ca3pkTTlVTG55cTNJX1Q4aGtBSGxTajJXVHhJaTIyN3NVc3lJdG81WWtBLUw5N2FJSjJ6ekEtOGRKVHFkcFNEU1pMWWVRQWxSNmtTdUVLM3V0Uk1XT1RhTDUtYXY2WWRKU2I1NlZ4ZmV1TTNiUGJwc3RHYWJ1SGNWNU15TFptSWZxbFJQYVoyODA2cGtpYmVTVnhsbEYwd0Y4MGI5LU1lZDFJQjlESG9kZE5xNFZLUkdxZVlCdTZaTXNLLTV3YzVZRnN4dm5lVm9R0gHHAkFVX3lxTE9ZLWhfOW4xaDE4Y0FCNmJwUUczblRsb09kRUF2T1hLX3FVVjRlUnc5OFZ1bU5fa1JkSzhVOXg1RHBOdm5VZDVDQVJVSnZCMWhZM0lUV1NrNlhFak5nTTlZSnJ5djNsRWVMZWRhVXpYUTY4U1dnd3QwVWpWb21fZV93TUdESDBRVXlCbTZ3ZEZ4cVJHU05DYmtjU0tIcDQ1TXdkbDRkTEVqVGFucWNmd214WmZFb1Q2TXBpT3pLOVB0WmlCSmgxNDE0UEpvdjRmRnVVWVpybUU3bVlid1ZnYWZGVzhjZENlc2pkSjF1aW1zb1dfdzctNUYzNmJ6SXhaOHdPR0dMZnY3SnRyRUtKYlZDaUFocTFhYXhDMmR3MHZHWDBlLVVsZXpReEMyUHdvZWg3ZnNXRXZPTF9Eb2FZYmViOU9KcHBmZw?oc=5",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "BusinessLine",
-       "Economic Times",
-       "India Today",
-       "Times of India"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-21",
-      "prs_item": null
      },
      {
       "label": "Parliament Winter Session: 3 GST bills and Corporate Laws Bill set for Lok Sabha on December 21",
@@ -4961,12 +4964,12 @@
    },
    "education": {
     "counts": {
-     "confirmed": 26,
-     "reported": 18,
+     "confirmed": 24,
+     "reported": 17,
      "community": 0
     },
-    "running_ahead_of_prs": 42,
-    "hidden": 355,
+    "running_ahead_of_prs": 39,
+    "hidden": 364,
     "conversations": [
      {
       "label": "NEET PG counselling 2026: MCC opens resignation facility for Round 1 and Round 2 allotted seats",
@@ -4991,8 +4994,9 @@
       "label": "UP NEET PG counselling 2026 round 2 seat allotment result out on Nov 26; college reporting from Nov 27",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaTFsWWY2TDJxODBMUDZGRnZ2WFplZ1g3R0VvSWlUb0ZLYks3eDhoNm9vRlNoUE5VMkdlY3ZPSWY0eDJDQlQ0eWZIMlVfbjJsQ1M4R1RDd1RlRFlBM1RGZlphbzNDSnJ4UWN1alZyRkRESDRCQ1ZVMnUwZld5YkkxcE4xUFFiTTg0LVF1eVNIaUdpc0pkeldOSWlsaVdISjh5U3EtUS1XTGk2enJUSHRka2g0VXNGWkZ2OFJTM1lLUktNV1JNZ2xvcFdTM2RiRXZPYUhwVE5SVmtqWnY0Z2gwa0o3SzVoSFVib2c?oc=5",
       "credibility": "confirmed",
-      "posts": 9,
+      "posts": 10,
       "outlets": [
+       "Economic Times",
        "India Today",
        "Moneycontrol",
        "The Telegraph",
@@ -5119,7 +5123,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 49,
-    "hidden": 509,
+    "hidden": 513,
     "conversations": [
      {
       "label": "PMLA Adjudicating Authority cannot confirm ED's property attachment without judicial member: Supreme Court",
@@ -5146,18 +5150,19 @@
       "label": "Delhi court orders FIR against Sonia Gandhi over alleged inclusion in voter list 3 years before citizenship",
       "url": "https://hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html",
       "credibility": "confirmed",
-      "posts": 6,
+      "posts": 7,
       "outlets": [
        "Hindustan Times",
        "Indian Express",
        "NDTV",
-       "The Hindu"
+       "The Hindu",
+       "The Quint"
       ],
       "platforms": [
        "rss"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "prs_item": null
      },
      {
@@ -5271,12 +5276,12 @@
    },
    "health": {
     "counts": {
-     "confirmed": 15,
+     "confirmed": 13,
      "reported": 7,
      "community": 0
     },
-    "running_ahead_of_prs": 22,
-    "hidden": 216,
+    "running_ahead_of_prs": 20,
+    "hidden": 214,
     "conversations": [
      {
       "label": "Day after anti-ragging Bill, 7 held over alleged ragging at Kochi medical college",
@@ -5344,22 +5349,6 @@
       "prs_item": null
      },
      {
-      "label": "Over 100 children, 12 adults hospitalised after eating ‘chowmein’ at village fair in Madhya Pradesh",
-      "url": "https://thehindu.com/news/national/madhya-pradesh/over-100-children-12-adults-hospitalised-after-eating-chowmein-at-village-fair-in-madhya-pradesh/article71730680.ece",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Indian Express",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-11",
-      "prs_item": null
-     },
-     {
       "label": "CDSCO flagged 324 drugs ‘NSQ’ in October: Report",
       "url": "https://hindustantimes.com/india-news/cdsco-flagged-324-drugs-nsq-in-october-report-101795637116224.html",
       "credibility": "confirmed",
@@ -5406,17 +5395,33 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-09",
       "prs_item": null
+     },
+     {
+      "label": "Notice issued for registration of autism patients who received stem cell therapy before Jan 30",
+      "url": "https://hindustantimes.com/india-news/notice-issued-for-registration-of-autism-patients-who-received-stem-cell-therapy-before-jan-30-101796813016112.html",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Hindustan Times",
+       "Mint"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "prs_item": null
      }
     ]
    },
    "business": {
     "counts": {
-     "confirmed": 25,
-     "reported": 9,
+     "confirmed": 26,
+     "reported": 10,
      "community": 0
     },
-    "running_ahead_of_prs": 26,
-    "hidden": 313,
+    "running_ahead_of_prs": 28,
+    "hidden": 321,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
@@ -5510,6 +5515,24 @@
       "prs_item": "2026-08:10"
      },
      {
+      "label": "Over 2.65 lakh startups recognised under Startup India initiative: Government",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGJCQWxhTFQyM0ZzU19tX2hvUVFmX1RwVjZwWmtmY0otQzJtRFBjT19iZDNSaVZlV3pCWWpkbmg5S2NqWEg1N0doUVhXSXBnVE1ZSDZJdG1uRmpRYmN5b2JwZVVSUVdHdlFvSG1MLVJ1bHJVWWx4OWljVjMwbnVsRllfVjZ5TVpYN0JZS09LaFp5OUJ5RmxQNEdMYkU5eThSeF9Ueg?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "BusinessLine",
+       "DD News",
+       "Mint"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "prs_item": null
+     },
+     {
       "label": "OPINION | India’s Trade Deals: Can The Country Put Its House In Order?",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdG5sQ3R6cDhmX2dvREdFZ2tzb3Z0RkQycUVwTkVJWTZsamc5VkUwZmZNekFjbTI5ak1ZRjc0UjZaYXJlSXhDYzcyUVAxaVlqbjVHYzlmaDNTSjFTc0gzQklRTC1yR1V5NXNmVlB6MTNqbUxOdjVmTFNhbXo5Z3J2bHdfXy1mZ080RC0zRDFqNWFvS3huMzRpYnhoRHhwX0FZTzNTQXNyTdIBrAFBVV95cUxOd3JDZ282QkZQVzlCcEg3M3U2VjJKSUlDRnpUcTU5b0xhNGFOT21Xc1QtZERaVGw0empFTExLSTFTdXZvTFVlWkZUSXJxenZrSEQ2dTVyQ0dkOFlPdGE0OGhURlZ5LWtsclgwem1Mck1lbGdkdEVoUVVHZUNUNUc3VV9lQ3VORXU5ejdwVGQwRno2bDY2eUVIa1RhLVg3ZVhRbTVPRlZQaUI5RXNM?oc=5",
       "credibility": "confirmed",
@@ -5544,33 +5567,17 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
       "prs_item": "2026-08:7"
-     },
-     {
-      "label": "Parliament winter session LIVE updates: Three trade deals to open access to $60 trillion market, says Piyush Goyal in RS",
-      "url": "https://hindustantimes.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-gst-corporate-laws-bill-sir-rahul-pm-modi-sitharaman-101797819077514.html",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Hindustan Times",
-       "Indian Express"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "prs_item": null
      }
     ]
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 21,
-     "reported": 9,
+     "confirmed": 20,
+     "reported": 5,
      "community": 0
     },
-    "running_ahead_of_prs": 23,
-    "hidden": 326,
+    "running_ahead_of_prs": 18,
+    "hidden": 328,
     "conversations": [
      {
       "label": "L&T Energy GreenTech, Torrent Power team up for green hydrogen projects",
@@ -5643,20 +5650,20 @@
       "prs_item": null
      },
      {
-      "label": "Centre allows states to clear non-coal mining projects up to 500 hectares",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0hZU0JpRDZ5czhZNGNYNWJPRGQ0akZ3elVGSGtJMEtXb29LNUNoMDFlOTBoWF9nbGxPZm9qZWduQ2R4ekd6aVRvcWFLMkxfdG81YUxsUXlFN0xxdkJEVXB0NHpJNnFSY3ZKTWhGTnh6M0xKRDQ2UkdxekJCTUcxODNLSVFTNFVHdE05Vzc0OW50MmhWdE5Pck1XX2psb1ltNy15dHFCcWdWU0dZekI2ZUFuVlZkU2pIUHJxdEQ4cEVkUFFnWVdDRmdBclN4enVQS0HSAd8BQVVfeXFMTUtWUFVZcDZZTzZQWm0ycWwtWWdKN0hDUjNRU29YVmxoRUdOLXVoRm95eVQzSGJMYVRQV0pzdWYySFJlb3lwc05JNHh0cDNaMnBoTmpNcVQ3aGpIejhRYm1xUFk5Mk15OUZkbHVFdzhLMng5aGFJLURvX05QWm1NMll0dnpPNWFROVpfQ3IwYlJDdUdSSG0tcGZFUXM2U0xBREtJakpMRVU0enNtV0IyZlAyTjJfRWlvVEllNk44M0RwaTlVdXd3VjRqRUY2ZDQ4akZ4ci10STRkaEJDN0lNdw?oc=5",
+      "label": "280 mobile towers get wildlife panel’s nod in India’s protected areas",
+      "url": "https://indianexpress.com/article/india/wildlife-board-panel-mobile-towers-11015887",
       "credibility": "confirmed",
-      "posts": 4,
+      "posts": 3,
       "outlets": [
-       "BusinessLine",
-       "Economic Times",
-       "New Indian Express"
+       "Hindustan Times",
+       "Indian Express"
       ],
       "platforms": [
-       "gnews"
+       "mastodon",
+       "rss"
       ],
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-23",
       "prs_item": null
      },
      {
