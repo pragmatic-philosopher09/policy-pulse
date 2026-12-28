@@ -4975,13 +4975,13 @@
      "community": 0
     },
     "running_ahead_of_prs": 36,
-    "hidden": 419,
+    "hidden": 420,
     "conversations": [
      {
       "label": "End of GST arrest powers? Sitharaman to introduce 3 amendment bills in Lok Sabha on Dec 21",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVVQWFZFNW5jN2JCWmZVOGJNbmlQMlEtZ2xoQWZhVnQxWF9FeVVQcWcwd2lwaTRFNXJucEZkeV8yMzluS0RkVVowdnpEUG9jYlpSWXpoRldkdndESkdSWk00N2NXU1ZoVzA4WGRENDRpZl9lQTBsQ1o0OGc2ZWJmYWc3UDVuMjVFVE1IWkZvNjJweGNPR0toLThiSmdtdXhUSHZidG5zMk1TQ1U4REp0RzFiVlJMVTFPRUQ0dnRqekI5MnRVT1RaSjlIODlCc01DYVZab0hOcXE0T3VGN0HSAeMBQVVfeXFMTWFHV2hNSEdTejJTaW5YbWpmNHRBREJ0dlA2S3E1aGhoaWdTZENCdTVNQ3c0YWdTWi1lWHVYXy1ac2JWVWlBQ0RCM0J4YmRKaXJBbWZZQmV0N1pBREtoNkk0WmFzbmZwYXRva3UtUzQ3ODhkSWNwOHRJQ19MUUlqckdkOHBMWW8zbVZ1WU9YWldKZDQ5el9ud183RnlQUTFoQVBwdkZvckl4WF9uUjg0LUJMQ2tsdGVpWXQ2clRXUGFncW5UeHhSdUJ6Qkt4OG1vR2V3Rno1alRpV1JsbzlRNlc2aXc?oc=5",
       "credibility": "confirmed",
-      "posts": 19,
+      "posts": 20,
       "outlets": [
        "Business Standard",
        "Business Today",
@@ -5000,7 +5000,7 @@
        "rss"
       ],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "prs_item": "2026-10:3"
      },
      {
@@ -5105,6 +5105,24 @@
       "prs_item": "2026-09:1"
      },
      {
+      "label": "India's November GST collections jump 27.2% to Rs 2.16 lakh crore",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-november-gst-collections-jump-27-2-to-rs-2-16-lakh-crore/articleshow/136314181.cms",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Economic Times",
+       "Hindustan Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-28",
+      "prs_item": null
+     },
+     {
       "label": "RBI Ombudsman report flags rising customer complaints",
       "url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849",
       "credibility": "confirmed",
@@ -5121,25 +5139,6 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-28",
       "prs_item": null
-     },
-     {
-      "label": "Parliament Winter Session: 3 GST bills and Corporate Laws Bill set for Lok Sabha on December 21",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcjhmbWdMMHFjbW9BcDJSRWhxYy1hdHFkOXV6UDhaeXhyZzkwdVJWMkdRbVQ4eWt6MHlJWEJzMDJ4cGY0Qm5xa21TTW13aEdFYmgyNnVjUTlsNkZDcS1kQ3pkTTZtLXNTV1g4cXpKZzdrTzlDQUhuWTlpQjRNclMtSFlXbWRzbG93TF9IQ3FlZDNxNzlZSG82ZjV4ZUUwTnhaNkRZX25BV3p3bVphalpvRVdoYTNOcm1WRUVTa25xaHlRMXJuWDNoQ0duek5WSzZnZEhEaFVJZXlKTnNPZURnUTA0RjJyNjNwcDVDZW8zLWthR1hMdi1wT044NElzdlNNcXdhWGdzXzQ0aTg10gGSAkFVX3lxTE9MNjJacEhQNTF6YmZ0Y05jSE9Bekd3cEdiSWxRNnhvaU5xTjhLelBuU0VLdTBZVUplWnkyQ3pSSGluNmRnd1BpUE5wOVlid21ZanN2cTZBWkRDdE1MWFVFakRGMmdUWnpPczd4NWVQLWhKRWZJTVJfUXdhVTd1QWxZbFdSdEJDbkVuYjVKMGQxS2RFTXZlRXJycTZudUFseFcxbUZTMjJYVUg2UC15Y1BlMDRLd0tZNzV6ZERuRkhNSVhDRHB2bGFmQWJMamplOElINERYRVMzQXNFVzZVVEJaQVgzaXJLNFhYTGVHa2l3SFpZMlc0bUpCbl9RSWdHdm5JVkhZd3REbF9kekQ3VERsQmc?oc=5",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Economic Times",
-       "Mint",
-       "Times of India"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "prs_item": "2026-10:3"
      }
     ]
    },
@@ -5150,7 +5149,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 40,
-    "hidden": 369,
+    "hidden": 370,
     "conversations": [
      {
       "label": "MCC NEET PG counselling 2026: 11 new MD, MS seats added to round 3 seat matrix; check details",
@@ -5592,7 +5591,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 28,
-    "hidden": 333,
+    "hidden": 334,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
