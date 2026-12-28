@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "topics": [
   {
    "slug": "money",
@@ -22,16 +22,16 @@
     "News On AIR",
     "ANI",
     "Financial Express",
-    "India Today",
-    "Indian Express",
     "Economic Times",
     "BusinessLine",
     "The Hindu",
-    "SCC Online",
     "pmindia.gov.in",
     "DD News",
     "NDTV",
+    "India Today",
+    "SCC Online",
     "Bloomberg",
+    "Indian Express",
     "Times of India"
    ],
    "impacts": {
@@ -125,14 +125,14 @@
    "recent_outlets": [
     "Business Standard",
     "BusinessLine",
-    "Economic Times",
     "pmindia.gov.in",
-    "PIB",
+    "DD News",
     "Indian Express",
     "Business Today",
     "New Indian Express",
     "Firstpost",
     "Times of India",
+    "Economic Times",
     "News On AIR"
    ],
    "impacts": {
@@ -223,8 +223,8 @@
    "breadth": 2,
    "recent_corroborated": 3,
    "recent_outlets": [
-    "BusinessLine",
     "Mint",
+    "BusinessLine",
     "Economic Times",
     "News On AIR",
     "Business Standard"
@@ -499,7 +499,8 @@
    "breadth": 1,
    "recent_corroborated": 1,
    "recent_outlets": [
-    "DD News"
+    "DD News",
+    "The Tribune"
    ],
    "impacts": {
     "business": 2,
@@ -754,7 +755,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "closed",
-   "days_left": -6,
+   "days_left": -7,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -767,7 +768,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "closed",
-   "days_left": -13,
+   "days_left": -14,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -777,7 +778,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -21,
+   "days_left": -22,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -787,7 +788,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -23,
+   "days_left": -24,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -797,7 +798,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -30,
+   "days_left": -31,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -807,7 +808,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -45,
+   "days_left": -46,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -817,7 +818,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -46,
+   "days_left": -47,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -827,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -83,
+   "days_left": -84,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -840,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -90,
+   "days_left": -91,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -853,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -93,
+   "days_left": -94,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -866,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -114,
+   "days_left": -115,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -923,7 +924,7 @@
   },
   "work": {
    "by_year": {
-    "2026": 17,
+    "2026": 19,
     "2025": 20
    },
    "states": {
@@ -931,11 +932,12 @@
     "Karnataka": 6,
     "Mizoram": 4,
     "Bihar": 4,
+    "Telangana": 3,
     "Odisha": 2,
     "Gujarat": 2,
     "Manipur": 2,
-    "Telangana": 2,
     "Goa": 2,
+    "Assam": 1,
     "Madhya Pradesh": 1,
     "Chhattisgarh": 1,
     "Jharkhand": 1,
@@ -943,6 +945,20 @@
     "Uttarakhand": 1
    },
    "bills": [
+    {
+     "title": "The Assam Investment Protection and Employment Promotion Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Investment_Protection_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Telangana Public Employment (Regulation of Age of Superannuation) (Amendment) Ordinance, 2026",
+     "state": "Telangana",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/telangana/2026/Ord1of2026TG.pdf",
+     "brief": null
+    },
     {
      "title": "The Maharashtra Mathadi, Hamal and other Manual Workers (Regulation of Employment and Welfare) (Amendment) Bill, 2026",
      "state": "Maharashtra",
@@ -1206,7 +1222,7 @@
   },
   "money": {
    "by_year": {
-    "2026": 50,
+    "2026": 51,
     "2025": 60
    },
    "states": {
@@ -1214,13 +1230,13 @@
     "Karnataka": 7,
     "Uttar Pradesh": 6,
     "Chhattisgarh": 6,
+    "Assam": 5,
     "West Bengal": 5,
     "Kerala": 4,
     "Meghalaya": 4,
     "Tamil Nadu": 4,
     "Gujarat": 4,
     "Andhra Pradesh": 4,
-    "Assam": 4,
     "Nagaland": 4,
     "Puducherry": 4,
     "Telangana": 4,
@@ -1243,6 +1259,13 @@
     "Delhi": 1
    },
    "bills": [
+    {
+     "title": "The Assam Motor Vehicles Taxation (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Motor_Vehicles_Taxation_Bill_2026.pdf",
+     "brief": null
+    },
     {
      "title": "The West Bengal Legislature (Members’ Pension) (Amendment) Bill, 2026",
      "state": "West Bengal",
@@ -2017,21 +2040,21 @@
   },
   "education": {
    "by_year": {
-    "2026": 112,
+    "2026": 129,
     "2025": 109
    },
    "states": {
+    "Assam": 31,
+    "Maharashtra": 31,
     "Uttar Pradesh": 27,
-    "Maharashtra": 24,
-    "Assam": 23,
     "Andhra Pradesh": 15,
     "Kerala": 14,
     "Meghalaya": 13,
     "Sikkim": 13,
     "Tripura": 10,
-    "Bihar": 8,
+    "Bihar": 9,
+    "West Bengal": 8,
     "Tamil Nadu": 8,
-    "West Bengal": 7,
     "Chhattisgarh": 7,
     "Rajasthan": 7,
     "Madhya Pradesh": 6,
@@ -2051,6 +2074,125 @@
     "Puducherry": 1
    },
    "bills": [
+    {
+     "title": "The Assam Private Universities (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Private_Universities_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Sibsagar University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Sibsagar_University_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The North Lakhimpur University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_North_Lakhimpur_University_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Nagaon University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Nagaon_University_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Kokrajhar University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Kokrajhar_University_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Jagannath Barooah University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Jagannath_Barooah_University_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Gurucharan University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Gurucharan_University_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Bongaigaon University (Amendment) Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Bongaigaon_University_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Bihar Private Universities (Amendment) Ordinance, 2026",
+     "state": "Bihar",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/bihar/2026/Ord7of2026BR.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Maharashtra Private Skills Universities (Establishment and Regulation) (Fifth Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill37of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Yashwantrao Chavan Maharashtra Open University (Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill31of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Kavi Kulaguru Kalidas Sanskrit Vishvavidyalaya (University) (Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill30of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Maharashtra Public Universities (Fifth Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill29of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Dr. Babasaheb Ambedkar Technological University (Second Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill28of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Maharashtra Private Universities (Establishment and Regulation) (Fourth Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill26of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Maharashtra Private Aided Schools Regulation Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill100of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The West Bengal State Higher Educational Institutions (Reservation in Admission) (Amendment) Bill, 2026",
+     "state": "West Bengal",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill42of2026WB.pdf",
+     "brief": null
+    },
     {
      "title": "The Madhya Pradesh Technology and Skills University Bill, 2026",
      "state": "Madhya Pradesh",
@@ -3602,27 +3744,49 @@
   },
   "justice": {
    "by_year": {
-    "2026": 17,
+    "2026": 20,
     "2025": 9
    },
    "states": {
-    "Maharashtra": 5,
+    "Maharashtra": 6,
     "Uttar Pradesh": 3,
     "Meghalaya": 3,
+    "Assam": 2,
     "Madhya Pradesh": 2,
     "Bihar": 2,
     "Andhra Pradesh": 2,
+    "West Bengal": 1,
     "Goa": 1,
     "Haryana": 1,
     "Karnataka": 1,
     "Punjab": 1,
-    "Assam": 1,
     "Jharkhand": 1,
     "Nagaland": 1,
     "Tamil Nadu": 1,
     "Uttarakhand": 1
    },
    "bills": [
+    {
+     "title": "The Assam Prisons and Correctional Services Bill, 2026",
+     "state": "Assam",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/assam/2026/AS_Prisons_&_Correctional_Services_Bill_2026.pdf",
+     "brief": null
+    },
+    {
+     "title": "The Maharashtra Prisons and Correctional Services (Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill27of2026MH.pdf",
+     "brief": null
+    },
+    {
+     "title": "The West Bengal Prisons and Correctional Services Bill, 2026",
+     "state": "West Bengal",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill43of2026WB.pdf",
+     "brief": null
+    },
     {
      "title": "The Madhya Pradesh Correctional Services and Prisons (Amendment) Bill, 2026",
      "state": "Madhya Pradesh",
@@ -3809,16 +3973,16 @@
   },
   "health": {
    "by_year": {
-    "2026": 9,
+    "2026": 10,
     "2025": 12
    },
    "states": {
     "Gujarat": 4,
     "Meghalaya": 3,
+    "Maharashtra": 2,
     "Nagaland": 2,
     "Rajasthan": 2,
     "Madhya Pradesh": 1,
-    "Maharashtra": 1,
     "Manipur": 1,
     "Sikkim": 1,
     "Tripura": 1,
@@ -3829,6 +3993,13 @@
     "West Bengal": 1
    },
    "bills": [
+    {
+     "title": "The Maharashtra Medical Council (Amendment) Bill, 2026",
+     "state": "Maharashtra",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/LCBill32of2026MH.pdf",
+     "brief": null
+    },
     {
      "title": "The Gujarat Clinical Establishments (Registration and Regulation) (Amendment) Bill, 2026",
      "state": "Gujarat",
@@ -3980,7 +4151,7 @@
   },
   "business": {
    "by_year": {
-    "2026": 31,
+    "2026": 32,
     "2025": 22
    },
    "states": {
@@ -3992,6 +4163,7 @@
     "Chhattisgarh": 3,
     "Maharashtra": 3,
     "Puducherry": 3,
+    "West Bengal": 2,
     "Arunachal Pradesh": 2,
     "Gujarat": 2,
     "Bihar": 2,
@@ -4000,7 +4172,6 @@
     "Haryana": 2,
     "Karnataka": 2,
     "Uttar Pradesh": 2,
-    "West Bengal": 1,
     "Himachal Pradesh": 1,
     "Andhra Pradesh": 1,
     "Delhi": 1,
@@ -4011,6 +4182,13 @@
     "Uttarakhand": 1
    },
    "bills": [
+    {
+     "title": "The West Bengal Jan Vishwas (Amendment of Provisions) Bill, 2026",
+     "state": "West Bengal",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill34of2026WB.pdf",
+     "brief": null
+    },
     {
      "title": "The West Bengal Ease of Doing Business Bill, 2026",
      "state": "West Bengal",
@@ -4386,7 +4564,7 @@
   },
   "energy-environment": {
    "by_year": {
-    "2026": 4,
+    "2026": 5,
     "2025": 7
    },
    "states": {
@@ -4394,11 +4572,19 @@
     "Andhra Pradesh": 2,
     "Maharashtra": 2,
     "Tamil Nadu": 2,
+    "West Bengal": 1,
     "Meghalaya": 1,
     "Gujarat": 1,
     "Kerala": 1
    },
    "bills": [
+    {
+     "title": "The Bengal Electricity Duty (Amendment) Bill, 2026",
+     "state": "West Bengal",
+     "year": 2026,
+     "pdf": "https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill44of2026WB.pdf",
+     "brief": null
+    },
     {
      "title": "The Karnataka Appointment of Recovery Commissioner for Seizure and Attachment of Property of Illegal Mining and Proceeds of Crime (Amendment) Bill, 2026",
      "state": "Karnataka",
@@ -4485,11 +4671,11 @@
    "digital-and-ai": {
     "counts": {
      "confirmed": 26,
-     "reported": 24,
+     "reported": 23,
      "community": 0
     },
-    "running_ahead_of_prs": 46,
-    "hidden": 400,
+    "running_ahead_of_prs": 45,
+    "hidden": 398,
     "conversations": [
      {
       "label": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI",
@@ -4514,6 +4700,23 @@
       "prs_item": null
      },
      {
+      "label": "IndiaAI Mission Organised AIKosh University Engagement Programme at National Institute of Technology, Andhra Pradesh to Strengthen India's AI Talent Ecosystem",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5WUJfRFktbVVxU2oydWN1bklMUGUzd3lSV3dZdTBlakxzS21qVFd4ZEJPTUY1TC1xZWFscUZGN2ZmYnljUm9USHpXMnJvNHBnbGJrSmxuUUZEUXh3TEZKU2owOVhPWklQUDdJ?oc=5",
+      "credibility": "confirmed",
+      "posts": 7,
+      "outlets": [
+       "DD News",
+       "India Today",
+       "PIB"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-25",
+      "prs_item": null
+     },
+     {
       "label": "Digital Personal Data Protection Act 2023 FAQs",
       "url": "https://barandbench.com/law-firms/view-point/digital-personal-data-protection-act-2023-faqs",
       "credibility": "confirmed",
@@ -4529,23 +4732,6 @@
       ],
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-19",
-      "prs_item": null
-     },
-     {
-      "label": "IndiaAI Mission Organised AIKosh University Engagement Programme at National Institute of Technology, Andhra Pradesh to Strengthen India's AI Talent Ecosystem",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5WUJfRFktbVVxU2oydWN1bklMUGUzd3lSV3dZdTBlakxzS21qVFd4ZEJPTUY1TC1xZWFscUZGN2ZmYnljUm9USHpXMnJvNHBnbGJrSmxuUUZEUXh3TEZKU2owOVhPWklQUDdJ?oc=5",
-      "credibility": "confirmed",
-      "posts": 6,
-      "outlets": [
-       "DD News",
-       "India Today",
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-25",
       "prs_item": null
      },
      {
@@ -4635,18 +4821,18 @@
    },
    "work": {
     "counts": {
-     "confirmed": 10,
-     "reported": 5,
+     "confirmed": 9,
+     "reported": 6,
      "community": 1
     },
     "running_ahead_of_prs": 16,
-    "hidden": 175,
+    "hidden": 170,
     "conversations": [
      {
       "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
       "credibility": "confirmed",
-      "posts": 25,
+      "posts": 26,
       "outlets": [
        "ANI",
        "BusinessLine",
@@ -4749,23 +4935,6 @@
       "prs_item": null
      },
      {
-      "label": "EPFO plans AIF investment to lift subscriber returns, 5 key things you need to know",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnFROHRfRnFDd2dkRXRJOFZ4elFpdjhoYXlBd0k3dGhFaXFZd0xmQnFLcU1uc0YzVWwweUtuaXliMWVpeDlWM0RYblZuX3hqeEc1SzMwVkdqZklKak1Oa3dlMVBRdUZ1X2N2MF9uUjdGbmRPd0FSSHV0bDdiUVh0RWJUcXBQRHE2b01EOVAxNmdYa1lFeG1UYnVlV2t6NmtIdHBQelVJdHFGaXRhNE1IUTBVeG13RGFLb1dPMFRvSEFseTRrSnZ1cGZ6aU5rbEQySnViQw?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "ANI",
-       "The Tribune",
-       "Zee Business"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "prs_item": null
-     },
-     {
       "label": "Trump’s new job order: Is India’s IT sector at risk?",
       "url": "https://thehindu.com/videos/trumps-new-job-order-is-indias-it-sector-at-risk/article71856183.ece",
       "credibility": "confirmed",
@@ -4780,17 +4949,33 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-26",
       "prs_item": null
+     },
+     {
+      "label": "Bengal govt to notify rules for 3 remaining labour codes after cabinet nod: Minister",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTkRDaktjWUNVS0VydFZ3Nk5VSEgxMDJrNXh0TDN0TTRkdHoxbWRMaGxGZlo1TGVsUEZrT3pNeEtZUUlQblZVRzVuSjItWXI3T0JfSjVNTmdrSHhkSm90UlJrRDlxRVpUZGctanlIclJSeVI5ZUtEemJwV2c3SDBJaVVwdlRDaERSTlZGeW9rRlR2OG9aM0FONTJsNXBocjU3V3FoYUdzMDhXdnNnemVpekw3M3RHNFdkUkVOenZydTRreE9sZ2QySVZCRTFxam52SzF6OUVET19DYktRblBxcEZQYnFCdnRz0gHuAUFVX3lxTE03RElNSXZydkk4ZVgxcGFZY2FqYWlwb2ZNRmtLUXNUcEFuVmFCcUJNUFNkWVpSSWF5NjYtRndrVFpIMTU2dVdzb1IxS25XU2EtYlp6eld3bWZEd2tTNjRPZmh3YURVM0VmRnVldS1vOHdfdF9rdlg0ZjNFSlk0dThnTG1xVGJpRFN6UjVKLUlNWVFSMEJSaWFSekR6OEE2TWp1WWhrU0RGTGpPUTRNdVpSYVBNNXVsTEpvcEREcENxV2xlT3h2WHZzakNNeTBJTlJBSS1IMmNFeUplV1JBMFpTUnVieGYtdHRhMm43SXc?oc=5",
+      "credibility": "confirmed",
+      "posts": 2,
+      "outlets": [
+       "Economic Times",
+       "ThePrint"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "prs_item": null
      }
     ]
    },
    "money": {
     "counts": {
-     "confirmed": 38,
-     "reported": 25,
+     "confirmed": 39,
+     "reported": 23,
      "community": 0
     },
-    "running_ahead_of_prs": 37,
-    "hidden": 437,
+    "running_ahead_of_prs": 36,
+    "hidden": 419,
     "conversations": [
      {
       "label": "End of GST arrest powers? Sitharaman to introduce 3 amendment bills in Lok Sabha on Dec 21",
@@ -4822,8 +5007,9 @@
       "label": "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMDBKYWdaeUZKU3RjTmJMYkN0c3RIYklDTEFmMVdoc2N1RlZLeGt0ZW1pdW1RWnhTQ0VRX1Vsa2Zudzc1dG16ZW9DUDllVU94aVo0ZDVSRDM1RTdYOHJTYlFaY1FRclFDWlRWS25oRWZGeUlqQWFOYlZtTjctWDF4eEQzYkVPUWJqLVFEak5QX2c5cF9WMVBQbzN1VHpSaDgtQ2dJZ3I0QUYyY1U2WHJzYTJWQUNxVlHSAbwBQVVfeXFMUGhOYUM0a1NDLURxTW9vbXZkTmgwbkYzRHgtdnVhM0QwSWpPVjRXY2dDTEl5YTB5OU9leHdCMFZseEoxdlk4cHFHQmVmNWN0cUZaYUxKeVR0bGhyQk00UGwweFEzOWhnLUhhUVF1eUQyMXlSSFNPa2ZmdzUtS1FNWUVSQ0hEaThZYWVZeTBXM05KOC1zS0M0eFNsUkJ4dUdRNHJQRG50WjJNYnVRTWdURTVBajF6SktEb1dwdWk?oc=5",
       "credibility": "confirmed",
-      "posts": 12,
+      "posts": 14,
       "outlets": [
+       "ANI",
        "Economic Times",
        "Free Press Journal",
        "Mint",
@@ -4837,7 +5023,7 @@
        "rss"
       ],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "prs_item": null
      },
      {
@@ -4901,6 +5087,42 @@
       "prs_item": "2026-10:3"
      },
      {
+      "label": "UPI Transactions Fall 2.9% MoM To 24.72 Bn In November",
+      "url": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november",
+      "credibility": "confirmed",
+      "posts": 5,
+      "outlets": [
+       "Inc42",
+       "Medianama",
+       "The Hindu"
+      ],
+      "platforms": [
+       "mastodon",
+       "rss"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-28",
+      "prs_item": "2026-09:1"
+     },
+     {
+      "label": "RBI Ombudsman report flags rising customer complaints",
+      "url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "Economic Times",
+       "Hindustan Times",
+       "Inc42",
+       "Indian Express"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-28",
+      "prs_item": null
+     },
+     {
       "label": "Parliament Winter Session: 3 GST bills and Corporate Laws Bill set for Lok Sabha on December 21",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcjhmbWdMMHFjbW9BcDJSRWhxYy1hdHFkOXV6UDhaeXhyZzkwdVJWMkdRbVQ4eWt6MHlJWEJzMDJ4cGY0Qm5xa21TTW13aEdFYmgyNnVjUTlsNkZDcS1kQ3pkTTZtLXNTV1g4cXpKZzdrTzlDQUhuWTlpQjRNclMtSFlXbWRzbG93TF9IQ3FlZDNxNzlZSG82ZjV4ZUUwTnhaNkRZX25BV3p3bVphalpvRVdoYTNOcm1WRUVTa25xaHlRMXJuWDNoQ0duek5WSzZnZEhEaFVJZXlKTnNPZURnUTA0RjJyNjNwcDVDZW8zLWthR1hMdi1wT044NElzdlNNcXdhWGdzXzQ0aTg10gGSAkFVX3lxTE9MNjJacEhQNTF6YmZ0Y05jSE9Bekd3cEdiSWxRNnhvaU5xTjhLelBuU0VLdTBZVUplWnkyQ3pSSGluNmRnd1BpUE5wOVlid21ZanN2cTZBWkRDdE1MWFVFakRGMmdUWnpPczd4NWVQLWhKRWZJTVJfUXdhVTd1QWxZbFdSdEJDbkVuYjVKMGQxS2RFTXZlRXJycTZudUFseFcxbUZTMjJYVUg2UC15Y1BlMDRLd0tZNzV6ZERuRkhNSVhDRHB2bGFmQWJMamplOElINERYRVMzQXNFVzZVVEJaQVgzaXJLNFhYTGVHa2l3SFpZMlc0bUpCbl9RSWdHdm5JVkhZd3REbF9kekQ3VERsQmc?oc=5",
       "credibility": "confirmed",
@@ -4918,62 +5140,28 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-21",
       "prs_item": "2026-10:3"
-     },
-     {
-      "label": "UPI Transactions Fall 2.9% MoM To 24.72 Bn In November",
-      "url": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Inc42",
-       "The Hindu"
-      ],
-      "platforms": [
-       "mastodon",
-       "rss"
-      ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-15",
-      "prs_item": "2026-09:1"
-     },
-     {
-      "label": "RBI invites public comments on draft NBFC shareholding and control norms",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdk5acVkwVjEyZXo0SXdRNFR1QnVlYjBBLVBZQU5vUVlqSy1mbmVWNzhoZkdZcGRqUjFyYUhmSEE0SEZRekRnV2doQ0VoTDVQTjFmTnhrTU9VeXdaWGxMWF9wSHFMNE9FQzdrbGtNYWs5NHlUX2xTNkMwNUtHX2JMU0ZmODRZR3phUHRTb1E5eVFMaWJ2eUlmNVZUWlNsQW1ZcklzeUpXeTJOZWtzYkF5MkR4dnFnbU3SAbsBQVVfeXFMTzU4aDZFVEcxNEQxTW95czVCSUdPVG9UWXNlX0ZxUlFTalRVRjdlVXV3QURVWlFESWI2cUNWNG9rRklieTZRZ0VLalFkNHI3aWRDMXFuT2N0Yk15azdkdTdwdGViUXZjNjBmakpjeW5zRlQyUFE1OXo4THNJMlZMcUIwZXUzdUFDc0hsTWpBdktTVzVIZGdvS3RMUDhIZUdQaWdwbEtoWDNQclFLV1h0TzM4S2xnZjAxdTdNaw?oc=5",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "ANI",
-       "The Tribune"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-15",
-      "prs_item": "2026-09:4"
      }
     ]
    },
    "education": {
     "counts": {
      "confirmed": 20,
-     "reported": 18,
+     "reported": 22,
      "community": 0
     },
-    "running_ahead_of_prs": 36,
-    "hidden": 376,
+    "running_ahead_of_prs": 40,
+    "hidden": 369,
     "conversations": [
      {
-      "label": "NEET PG Counselling 2026: Round 3 Registration Begins; Apply by December 1, Check Schedule",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNm5PTnMybjdkazUtbjBDcTdUOWNNell5aVNjMUFJeV84MHdsc1BqUkdHVVNwU3czMkN5VnlDcHM4bzhzWjhSakV2WlQtR2s4NlliY2VSOG5sMXk0YnYtakd6bEVaS0pYWHB6Z1N4MmRWWndpUTFJWEgtczdKYmVvaFBoRlJkQ3dQVFNuSGpaVHRYOFhoQ05wOTVjaXNJeG5IaloxYVZxSlp3M05rRE0wcnRxN3cxMjJoNFQyVHFZLXl0MDlGd0lvT3hqYzQ5UFU4RzVqOTRVTDYyNWZx0gHiAUFVX3lxTE5Wbm5vR3ozY2JfbmFza0RkZXFhRjNSX09YQ2N1SlBWMTZJcUZEbkg4Q2diVWF3eHFSNk10SUtSclIzTmY3UlVoMzFzMGN6UHVoSW1sUlhENGdaNUJUX3dDOTF3QWtPb1g3WkhhLU9VbUtPTmU2dDBuUlhkczZKd1JXQk9pNjZzVFFwaGpULXlsZmxBYjVuZFhmZDNSY3IyUXN2RV9NM2tSWVlHREhwODFmU3BPZGFfMzQwYV9udmV0RVhWR0diTjN5UVJVZFZfeWVZanFweWhLenNqVkVtdEhXQ1E?oc=5",
+      "label": "MCC NEET PG counselling 2026: 11 new MD, MS seats added to round 3 seat matrix; check details",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLW1PSGtUSmQ5bThUU0pvaW1sMjlVZ0FmaHJ5WUw5SmpiLThRbzhKZ202YmtCTjA1dkdfaTRxbkNaT1BCQTdYZ0k4YnFWZWd1WlllX3NqQks2RXBNSm9mZUpERC1IVU9oTVhDaTJkUkxWTnRMYmVZZEkzemY2aUtKWnZqd1MweHhTaU9hWmdMUmxjcmVRb3lIZjZ0VGYyMG5fZmdabnFJZ0RwMjVLcTRVeFY0SWNjNXJGbHd0akFJZHk5aDRGVWVhRGI5NlQtekJmWlJCNGVjd1J1V1JaNl9RYmZyOHVHRzM3aUg5cFFjb2xaYk56Tm14M0ZvY9IBgAJBVV95cUxNREtOT3hFM0R0ZU9lZGhYVWRfb2s1TkhfRmR4VEhVX09PemROSnNqOWJxa2JJWmROR3g5M1loOFdsRXBabGVrR1FvOFhwOXExMDdjUnNfZGc2VUVLQXRQa2VtUTduVkUtOVd2MHVCNFpTQ0RoUjJ3WlZ5aEJkOWUwS2twczB5U0ZTdmJyTl9mSWtWSEpVazgxWl9sVW81aWhza1JpVDZTSUhFOTJIcmxaODhobXNYbWduSUdpbFZXZ09qSHlIUXptUDA0UDJJalhvakhGQTQwcnVnWjFOYTJIUTItQnIyLUhhbFp2cEE3dlZQUkhkRkQydmM3TGhOSEwx?oc=5",
       "credibility": "confirmed",
-      "posts": 14,
+      "posts": 11,
       "outlets": [
        "Business Standard",
        "Economic Times",
+       "India Today",
        "Moneycontrol",
-       "NDTV",
        "The Telegraph",
        "Times of India"
       ],
@@ -4981,25 +5169,8 @@
        "bluesky",
        "gnews"
       ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "prs_item": null
-     },
-     {
-      "label": "NEET PG Counselling 2026: MCC Revises Round 3 Seat Matrix Amid AIQ Resignation Issues",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTEs0LUhnc2ViOWMtTHVDbEF4TDFjWFg1UHJrSGhFVVhpZkNZQ3YzXzNfWjdxUDhuUURFelNoNFlzRUlWZzNSdkM2eGtfaXpwWS1xQTNjRlZ0TFlaYUlTWXJpZHB2enN5bldTYUh3Q0M5eDYtbHV5QktNdUE2UTlhOWVFbWlCQ3F5UVJSS1RZekgzX1lWbVlMZjdiRW1OQVhoYXN5S2tKRk90OXdWcTl3azRWeDA4XzlzbWFDRTBxdFZETDZ2czhFUmxXd0F5NVlYdnNr0gHYAUFVX3lxTE1wNlRLUEN3a0pnRHNFU0k0OUpaYklCM3NqTm5jdzNmd08xcWhwdUtvdVFPeENmNHh3NGRhOG5BVVNqY2RqMlN3Z3lvUmFaQXJmQWdEbmcyaUNLM3U0dWxacVJkX25reU9kSkFmVXVHbW4zVm9abERuWGpnTjRXdU15OHc1dTZKejlmaC12dm83NmsyM2MycUlxRVpTTlh3UkpxN2ZnZ0xQNnFlYWhEUDFuY1lIUkdmbWdiNk9FUmpQVzdvLVo3ZDktRktKamRWenhrZnhYMUJiTg?oc=5",
-      "credibility": "confirmed",
-      "posts": 6,
-      "outlets": [
-       "India Today",
-       "The Telegraph"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
       "prs_item": null
      },
      {
@@ -5086,6 +5257,23 @@
       "prs_item": null
      },
      {
+      "label": "NEET PG counselling 2026 round 3 dates revised after Madras High Court order; check new schedule",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN2lncldHZm9MTlFHZHBURDRscEpBX0lSNzBqdDRqZ3d1cnZhekhmbFI3Z1JJdXRrZWRZZGhDcWh2Y1Q0TkJMWVpZNl9YSzVvQ2ZfYmsxU3JZYXhFeHRPeWpKdXRLU2locW41NlJ3UVN5bTlUU2xkQ3FGbGpXS0FDeW1MNWVZNVRpaFpqUHM1SjNPN084eGNlRHNTLWRoUE9CMnJyNGNGLUtVdlhkaDRjalA3Sm1saGZTT0RjdVV2TGRDVXFZYVc2bzlRbjlvZGYwNXZGZ3RoMzREOTA0NUFrNlVfWE9WSjlaYXFJQVI2Mjk0TGx2c1h4dmhsazVKVlBzQlHSAYcCQVVfeXFMUDgwUThvME4wckw1dzV2a1pTRkdLaG0zZ052UlE1N2Rxb09tWHZKOVlNOGk1M0U4WjRxT2ZuRlVEMGt4cFlobFM2TzFFbWZhNjJkZnAwREdWUXBTdEJ3UmFzdDZoUHBWdEpaRzJBMlpsbXZaU2ZONEc2T3I0MlhaamdzNGpIaXotVXZhaVBxd0FZa1p0MmNVNklqTmoyamctWW50ZmlMVk5QR3pvTHM0Z2JWaHpjUWo2VTNLYTREQjQtaHlBLXpXNjJ4eHNrM2FpMTA4MENCSlVXMF90TG80cWcwQ2tLXy0zMnUzTzdlNkRuMERLSmRxeW4wcHkyaGlXWjU2WmFQMUE?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Moneycontrol",
+       "NDTV",
+       "Times of India"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "prs_item": null
+     },
+     {
       "label": "Gujarat Police Book Comedian Bhuvan Bam Over Alleged Obscenity At University Show",
       "url": "https://inc42.com/buzz/gujarat-police-book-comedian-bhuvan-bam-over-alleged-obscenity-at-university-show",
       "credibility": "confirmed",
@@ -5107,34 +5295,13 @@
    },
    "justice": {
     "counts": {
-     "confirmed": 32,
-     "reported": 8,
+     "confirmed": 33,
+     "reported": 9,
      "community": 0
     },
-    "running_ahead_of_prs": 40,
-    "hidden": 499,
+    "running_ahead_of_prs": 42,
+    "hidden": 505,
     "conversations": [
-     {
-      "label": "Supreme Court grants bail to AAP's Naresh Balyan in MCOCA case",
-      "url": "https://barandbench.com/news/litigation/supreme-court-grants-bail-to-aaps-naresh-balyan-in-mcoca-case",
-      "credibility": "confirmed",
-      "posts": 23,
-      "outlets": [
-       "Bar & Bench",
-       "Deccan Herald",
-       "Hindustan Times",
-       "Law Beat",
-       "The Hindu"
-      ],
-      "platforms": [
-       "gnews",
-       "mastodon",
-       "rss"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-20",
-      "prs_item": null
-     },
      {
       "label": "Delhi court orders FIR against Sonia Gandhi over alleged inclusion in voter list 3 years before citizenship",
       "url": "https://hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html",
@@ -5158,7 +5325,7 @@
       "label": "Delhi riots: SC Special Bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
       "url": "https://thehindu.com/news/national/delhi-riots-sc-special-bench-to-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-december-16/article71808744.ece",
       "credibility": "confirmed",
-      "posts": 5,
+      "posts": 6,
       "outlets": [
        "Bar & Bench",
        "Hindustan Times",
@@ -5170,7 +5337,7 @@
        "rss"
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "prs_item": null
      },
      {
@@ -5258,17 +5425,34 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-21",
       "prs_item": null
+     },
+     {
+      "label": "Madras High Court grants bail to TVK MLA C Arul Vignesh accused of sexual harassment",
+      "url": "https://barandbench.com/news/madras-high-court-grants-bail-to-tvk-mla-c-arul-vignesh-accused-of-sexual-harassment",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Bar & Bench",
+       "Hindustan Times",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "prs_item": null
      }
     ]
    },
    "health": {
     "counts": {
      "confirmed": 11,
-     "reported": 8,
+     "reported": 9,
      "community": 0
     },
-    "running_ahead_of_prs": 19,
-    "hidden": 192,
+    "running_ahead_of_prs": 20,
+    "hidden": 191,
     "conversations": [
      {
       "label": "Day after anti-ragging Bill, 7 held over alleged ragging at Kochi medical college",
@@ -5403,12 +5587,12 @@
    },
    "business": {
     "counts": {
-     "confirmed": 23,
+     "confirmed": 24,
      "reported": 12,
      "community": 0
     },
-    "running_ahead_of_prs": 26,
-    "hidden": 327,
+    "running_ahead_of_prs": 28,
+    "hidden": 333,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
@@ -5485,23 +5669,6 @@
       "prs_item": null
      },
      {
-      "label": "US trade deal close, final path emerging: Piyush Goyal after new US tariff plan",
-      "url": "https://indianexpress.com/article/business/us-trade-deal-path-piyush-goyal-us-tariff-10980874",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Hindustan Times",
-       "Indian Express",
-       "Mint"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-19",
-      "prs_item": "2026-08:10"
-     },
-     {
       "label": "GST officers to lose arrest powers, says Nirmala Sitharaman; cites ease of doing business",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSWxTMThuOWhlbXNBYVJuWkpIZ0ZqX0ZHbFE5VlpaUEpZVktxNEVvTklNNlJLT0dxWC1SNUU0Rm5Ccmt2clUtcmM3YV9YRjFOeXpqQngtQ3pkV1JmbXAtQUg0bC1DNXFBamdHUXBVWjlIM2lKbGJQR05qekI2eDlONElYOHZiTHctNm9vaVE2eFU4YXdzTjFvSEkybEhNMGZ4eGpLTXYzdUw1WExub25uVk9jNHBEVmptSnB4aTJOU19MTU9PanBjR2ZXSzBLeWo1Z1cwYW9TRlBhc0NZbGxnZkhPRHZJbnJmalNtNnZDRGlqbnPSAfgBQVVfeXFMTTlyUGtwZldYUHkwN3RkblVxLURIYlVOX3doZGlVSy1YVjlNYk1NSk5CVzN5RHU1NEx1RUY0TDV4SXpSMHFDX3J0aHhDVnBRUy1POVlNR1hiOXZXaVl2amtsdGJ5Y3B1TjRZX2RORklnaTl2RVQ0M29ZV1YtZ05WaWNBbTliS1piOHFXNU41bjl3MEx4YkFHdnZzUjBlV2Q4MWlZV0JYa015dllpdjdFZ0dCS1gyb0duaTVENkdDQUFXTF94VW5MNnB1VzloQ0FsbmFlSWFmcERUa1FpV3FJNnJmeVMtWjh1alFiVVBkeUIxb1BoUDFGdlM?oc=5",
       "credibility": "confirmed",
@@ -5554,17 +5721,35 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-22",
       "prs_item": null
+     },
+     {
+      "label": "Parliament Winter Session: 3 GST bills and Corporate Laws Bill set for Lok Sabha on December 21",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcjhmbWdMMHFjbW9BcDJSRWhxYy1hdHFkOXV6UDhaeXhyZzkwdVJWMkdRbVQ4eWt6MHlJWEJzMDJ4cGY0Qm5xa21TTW13aEdFYmgyNnVjUTlsNkZDcS1kQ3pkTTZtLXNTV1g4cXpKZzdrTzlDQUhuWTlpQjRNclMtSFlXbWRzbG93TF9IQ3FlZDNxNzlZSG82ZjV4ZUUwTnhaNkRZX25BV3p3bVphalpvRVdoYTNOcm1WRUVTa25xaHlRMXJuWDNoQ0duek5WSzZnZEhEaFVJZXlKTnNPZURnUTA0RjJyNjNwcDVDZW8zLWthR1hMdi1wT044NElzdlNNcXdhWGdzXzQ0aTg10gGSAkFVX3lxTE9MNjJacEhQNTF6YmZ0Y05jSE9Bekd3cEdiSWxRNnhvaU5xTjhLelBuU0VLdTBZVUplWnkyQ3pSSGluNmRnd1BpUE5wOVlid21ZanN2cTZBWkRDdE1MWFVFakRGMmdUWnpPczd4NWVQLWhKRWZJTVJfUXdhVTd1QWxZbFdSdEJDbkVuYjVKMGQxS2RFTXZlRXJycTZudUFseFcxbUZTMjJYVUg2UC15Y1BlMDRLd0tZNzV6ZERuRkhNSVhDRHB2bGFmQWJMamplOElINERYRVMzQXNFVzZVVEJaQVgzaXJLNFhYTGVHa2l3SFpZMlc0bUpCbl9RSWdHdm5JVkhZd3REbF9kekQ3VERsQmc?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Economic Times",
+       "Mint",
+       "Times of India"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "prs_item": "2026-08:7"
      }
     ]
    },
    "energy-environment": {
     "counts": {
-     "confirmed": 25,
-     "reported": 6,
+     "confirmed": 24,
+     "reported": 5,
      "community": 0
     },
-    "running_ahead_of_prs": 23,
-    "hidden": 304,
+    "running_ahead_of_prs": 21,
+    "hidden": 310,
     "conversations": [
      {
       "label": "Govt to push for 10% green hydrogen use by oil refineries: MNRE secretary",
@@ -5637,6 +5822,23 @@
       "prs_item": null
      },
      {
+      "label": "Andhra Pradesh Will Be Indias Leading Green Hydrogen Partner: CM at Green Hydrogen Summit 2026, SRM AP",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaE9HUTJiZHhqY184ajVqSzNCUGs3aGVobGNncy1fd2RENzI1MkEyanZ2dDVaVTFidVhTV0NpT0NhMHltWlRsazN6TUtEV3ZNT1BFSGZXd1ZIaHhWMS0wdGhNbDctSjdOTkphYVVlZjE4MzJPRGY4WXUtMUh3UEF2MmpyLXZ2YlYtRmx0cHRRSkw3SlBrbHo3eW80akI2VzM5RUxzeHhkb0JBOFBBaTUyekdTTUVPRzRZY2ExUUZoY1FKMldSTl9EbnJEYmpqNnNaUFBVaURVb1lQaEt10gHgAUFVX3lxTE5FZmlyMVhRLWxJQUVzMHd5UFN3c0FjMUxxRTJialBwdl9kMWtPUDV1WU8xWDJwWWhyeTczTFJ4em1fYWpFU0dmaUxURnVGNmU4c192bWxpdjRaQ253RmR3QldCNFNxNnNPcFJMUW5zaG94em5qbnFKeFVfbGdPMDhkM1ZuTVd6VWhFckUyNkVRbnhWWTQxM01XNEVJR2U1Nnp1dXktMkdvTjJMWDZ6d1ZJUHZOcGotN3ZGd1BrODNNRExtMGtmQ1N5OWZpRG1iYjUtaHp5c2ZFOEl2QWNNZS1q?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "PTI",
+       "Republic",
+       "The Tribune"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "prs_item": null
+     },
+     {
       "label": "Two dead, several trapped after explosion in a coal mine at Asansol",
       "url": "https://thehindu.com/news/national/west-bengal/bengal-coal-mine-explosion-workers-trapped-updates/article71811647.ece",
       "credibility": "confirmed",
@@ -5686,23 +5888,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-26",
       "prs_item": null
-     },
-     {
-      "label": "Several feared trapped in ‘illegal’ rat-hole coal mine in Meghalaya’s East Jaintia Hills",
-      "url": "https://thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Mint",
-       "The Hindu"
-      ],
-      "platforms": [
-       "mastodon",
-       "rss"
-      ],
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "prs_item": "2026-11:17"
      }
     ]
    }
