@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "topics": [
   {
    "slug": "money",
@@ -755,7 +755,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "closed",
-   "days_left": -7,
+   "days_left": -8,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -768,7 +768,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "closed",
-   "days_left": -14,
+   "days_left": -15,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -778,7 +778,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -22,
+   "days_left": -23,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -788,7 +788,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -24,
+   "days_left": -25,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -798,7 +798,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -31,
+   "days_left": -32,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -808,7 +808,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -46,
+   "days_left": -47,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -818,7 +818,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -47,
+   "days_left": -48,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -828,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -84,
+   "days_left": -85,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -841,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -91,
+   "days_left": -92,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -854,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -94,
+   "days_left": -95,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -867,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -115,
+   "days_left": -116,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4671,11 +4671,11 @@
    "digital-and-ai": {
     "counts": {
      "confirmed": 26,
-     "reported": 23,
+     "reported": 22,
      "community": 0
     },
     "running_ahead_of_prs": 45,
-    "hidden": 398,
+    "hidden": 415,
     "conversations": [
      {
       "label": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI",
@@ -4786,23 +4786,6 @@
       "prs_item": null
      },
      {
-      "label": "Delhi High Court bars Bajaj Finance from using AI-facial recognition cameras to profile visitors without consent",
-      "url": "https://barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Bar & Bench",
-       "Hindustan Times"
-      ],
-      "platforms": [
-       "mastodon",
-       "rss"
-      ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
-      "prs_item": null
-     },
-     {
       "label": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BTFZGVm9qWWU0NXRseE14TFI2N2JLMFpqUDBlT0s5X0xaLVZBV08ybmxHWDFrWUs5NmJpbzFTMThINUg0bHk4aDZwY3U1YzR3WVRTczYzeVNpQXByZXVfX2s2UFFhTHZkOFNDZFpGVXFPZERtNENoa3I2TQ?oc=5",
       "credibility": "confirmed",
@@ -4816,43 +4799,40 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-09",
       "prs_item": null
+     },
+     {
+      "label": "Lenskart Backs AI Customer Engagement Startup Comify",
+      "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Inc42",
+       "Medianama"
+      ],
+      "platforms": [
+       "mastodon",
+       "rss"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
+      "prs_item": null
      }
     ]
    },
    "work": {
     "counts": {
      "confirmed": 9,
-     "reported": 6,
+     "reported": 7,
      "community": 1
     },
-    "running_ahead_of_prs": 16,
-    "hidden": 170,
+    "running_ahead_of_prs": 17,
+    "hidden": 173,
     "conversations": [
-     {
-      "label": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bGJpY2VubnlFSGVERlVSeFdReTlVODBNLXlLaXQxTVdENDE2aW94a1pOcjE4ZU9oY3BReEZvVGlKTXp2dFJZSW9qWnJkU0czOUp4Z2dqRnlGVnFmLU41WmY2eFZxVGIz?oc=5",
-      "credibility": "confirmed",
-      "posts": 26,
-      "outlets": [
-       "ANI",
-       "BusinessLine",
-       "Economic Times",
-       "News On AIR",
-       "PIB",
-       "The Tribune"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-23",
-      "prs_item": null
-     },
      {
       "label": "Shram Samvad: Bhandara District Level Capacity-Building and Awareness Programme on Labour Codes",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5raXJjWWhhQ01qaTdnb0k0MTZRWEpOYVJkOFVFQ1UtN1JGdW16Z2lHYXpwNXRKYTZpajBHNkVkWXVaQ3BVa01vR3liRXRUQVgxQ09SVHpNSzk2SmlxbDk0SFhXRUswX1RoSVBZ?oc=5",
       "credibility": "confirmed",
-      "posts": 16,
+      "posts": 17,
       "outlets": [
        "PIB"
       ],
@@ -4860,6 +4840,23 @@
        "gnews"
       ],
       "first_seen": "2026-12-01",
+      "last_seen": "2026-12-23",
+      "prs_item": null
+     },
+     {
+      "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
+      "credibility": "confirmed",
+      "posts": 16,
+      "outlets": [
+       "Economic Times",
+       "News On AIR",
+       "PIB"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-02",
       "last_seen": "2026-12-23",
       "prs_item": null
      },
@@ -4975,13 +4972,13 @@
      "community": 0
     },
     "running_ahead_of_prs": 36,
-    "hidden": 420,
+    "hidden": 419,
     "conversations": [
      {
       "label": "End of GST arrest powers? Sitharaman to introduce 3 amendment bills in Lok Sabha on Dec 21",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVVQWFZFNW5jN2JCWmZVOGJNbmlQMlEtZ2xoQWZhVnQxWF9FeVVQcWcwd2lwaTRFNXJucEZkeV8yMzluS0RkVVowdnpEUG9jYlpSWXpoRldkdndESkdSWk00N2NXU1ZoVzA4WGRENDRpZl9lQTBsQ1o0OGc2ZWJmYWc3UDVuMjVFVE1IWkZvNjJweGNPR0toLThiSmdtdXhUSHZidG5zMk1TQ1U4REp0RzFiVlJMVTFPRUQ0dnRqekI5MnRVT1RaSjlIODlCc01DYVZab0hOcXE0T3VGN0HSAeMBQVVfeXFMTWFHV2hNSEdTejJTaW5YbWpmNHRBREJ0dlA2S3E1aGhoaWdTZENCdTVNQ3c0YWdTWi1lWHVYXy1ac2JWVWlBQ0RCM0J4YmRKaXJBbWZZQmV0N1pBREtoNkk0WmFzbmZwYXRva3UtUzQ3ODhkSWNwOHRJQ19MUUlqckdkOHBMWW8zbVZ1WU9YWldKZDQ5el9ud183RnlQUTFoQVBwdkZvckl4WF9uUjg0LUJMQ2tsdGVpWXQ2clRXUGFncW5UeHhSdUJ6Qkt4OG1vR2V3Rno1alRpV1JsbzlRNlc2aXc?oc=5",
       "credibility": "confirmed",
-      "posts": 20,
+      "posts": 22,
       "outlets": [
        "Business Standard",
        "Business Today",
@@ -5000,7 +4997,7 @@
        "rss"
       ],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "prs_item": "2026-10:3"
      },
      {
@@ -5149,7 +5146,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 40,
-    "hidden": 370,
+    "hidden": 372,
     "conversations": [
      {
       "label": "MCC NEET PG counselling 2026: 11 new MD, MS seats added to round 3 seat matrix; check details",
@@ -5294,18 +5291,18 @@
    },
    "justice": {
     "counts": {
-     "confirmed": 33,
+     "confirmed": 32,
      "reported": 9,
      "community": 0
     },
-    "running_ahead_of_prs": 42,
-    "hidden": 505,
+    "running_ahead_of_prs": 41,
+    "hidden": 503,
     "conversations": [
      {
       "label": "Delhi court orders FIR against Sonia Gandhi over alleged inclusion in voter list 3 years before citizenship",
       "url": "https://hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html",
       "credibility": "confirmed",
-      "posts": 7,
+      "posts": 8,
       "outlets": [
        "Hindustan Times",
        "Indian Express",
@@ -5340,20 +5337,19 @@
       "prs_item": null
      },
      {
-      "label": "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi Police tells Delhi court",
-      "url": "https://barandbench.com/news/sonia-gandhis-name-was-included-in-voters-list-before-she-became-indian-citizen-delhi-police-tells-delhi-court",
+      "label": "Delhi High Court grants 15 days interim bail to Shahrukh Pathan in Delhi riots case",
+      "url": "https://barandbench.com/news/litigation/delhi-high-court-grants-15-days-interim-bail-to-shahrukh-pathan-in-delhi-riots-case",
       "credibility": "confirmed",
-      "posts": 5,
+      "posts": 4,
       "outlets": [
        "Bar & Bench",
-       "Hindustan Times",
        "The Hindu"
       ],
       "platforms": [
        "rss"
       ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-23",
       "prs_item": null
      },
      {
@@ -5426,20 +5422,20 @@
       "prs_item": null
      },
      {
-      "label": "Madras High Court grants bail to TVK MLA C Arul Vignesh accused of sexual harassment",
-      "url": "https://barandbench.com/news/madras-high-court-grants-bail-to-tvk-mla-c-arul-vignesh-accused-of-sexual-harassment",
+      "label": "'If there’s an offence, why haven’t you filed FIR?' Court to Delhi Police in Sonia Gandhi poll roll case",
+      "url": "https://hindustantimes.com/india-news/sonia-gandhi-voter-list-1980-citizenship-documents-delhi-court-news-101797312565129.html",
       "credibility": "confirmed",
       "posts": 3,
       "outlets": [
        "Bar & Bench",
        "Hindustan Times",
-       "The Hindu"
+       "Indian Express"
       ],
       "platforms": [
        "rss"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "prs_item": null
      }
     ]
@@ -5591,7 +5587,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 28,
-    "hidden": 334,
+    "hidden": 340,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
@@ -5686,24 +5682,6 @@
       "prs_item": null
      },
      {
-      "label": "Over 2.65 lakh startups recognised under Startup India initiative: Government",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGJCQWxhTFQyM0ZzU19tX2hvUVFmX1RwVjZwWmtmY0otQzJtRFBjT19iZDNSaVZlV3pCWWpkbmg5S2NqWEg1N0doUVhXSXBnVE1ZSDZJdG1uRmpRYmN5b2JwZVVSUVdHdlFvSG1MLVJ1bHJVWWx4OWljVjMwbnVsRllfVjZ5TVpYN0JZS09LaFp5OUJ5RmxQNEdMYkU5eThSeF9Ueg?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "BusinessLine",
-       "DD News",
-       "Mint"
-      ],
-      "platforms": [
-       "gnews",
-       "rss"
-      ],
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-23",
-      "prs_item": null
-     },
-     {
       "label": "OPINION | India’s Trade Deals: Can The Country Put Its House In Order?",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdG5sQ3R6cDhmX2dvREdFZ2tzb3Z0RkQycUVwTkVJWTZsamc5VkUwZmZNekFjbTI5ak1ZRjc0UjZaYXJlSXhDYzcyUVAxaVlqbjVHYzlmaDNTSjFTc0gzQklRTC1yR1V5NXNmVlB6MTNqbUxOdjVmTFNhbXo5Z3J2bHdfXy1mZ080RC0zRDFqNWFvS3huMzRpYnhoRHhwX0FZTzNTQXNyTdIBrAFBVV95cUxOd3JDZ282QkZQVzlCcEg3M3U2VjJKSUlDRnpUcTU5b0xhNGFOT21Xc1QtZERaVGw0empFTExLSTFTdXZvTFVlWkZUSXJxenZrSEQ2dTVyQ0dkOFlPdGE0OGhURlZ5LWtsclgwem1Mck1lbGdkdEVoUVVHZUNUNUc3VV9lQ3VORXU5ejdwVGQwRno2bDY2eUVIa1RhLVg3ZVhRbTVPRlZQaUI5RXNM?oc=5",
       "credibility": "confirmed",
@@ -5738,17 +5716,33 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
       "prs_item": "2026-08:7"
+     },
+     {
+      "label": "Parliament winter session LIVE updates: Three trade deals to open access to $60 trillion market, says Piyush Goyal in RS",
+      "url": "https://hindustantimes.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-gst-corporate-laws-bill-sir-rahul-pm-modi-sitharaman-101797819077514.html",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Hindustan Times",
+       "Indian Express"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "prs_item": null
      }
     ]
    },
    "energy-environment": {
     "counts": {
      "confirmed": 24,
-     "reported": 5,
+     "reported": 6,
      "community": 0
     },
-    "running_ahead_of_prs": 21,
-    "hidden": 310,
+    "running_ahead_of_prs": 22,
+    "hidden": 308,
     "conversations": [
      {
       "label": "Govt to push for 10% green hydrogen use by oil refineries: MNRE secretary",
