@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "topics": [
   {
    "slug": "money",
@@ -755,7 +755,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "closed",
-   "days_left": -8,
+   "days_left": -9,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -768,7 +768,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "closed",
-   "days_left": -15,
+   "days_left": -16,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -778,7 +778,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -23,
+   "days_left": -24,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -788,7 +788,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -25,
+   "days_left": -26,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -798,7 +798,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -32,
+   "days_left": -33,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -808,7 +808,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -47,
+   "days_left": -48,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -818,7 +818,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -48,
+   "days_left": -49,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -828,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -85,
+   "days_left": -86,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -841,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -92,
+   "days_left": -93,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -854,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -95,
+   "days_left": -96,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -867,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -116,
+   "days_left": -117,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4671,11 +4671,11 @@
    "digital-and-ai": {
     "counts": {
      "confirmed": 26,
-     "reported": 22,
+     "reported": 25,
      "community": 0
     },
-    "running_ahead_of_prs": 45,
-    "hidden": 415,
+    "running_ahead_of_prs": 48,
+    "hidden": 429,
     "conversations": [
      {
       "label": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI",
@@ -4755,7 +4755,7 @@
       "label": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
       "url": "https://barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
       "credibility": "confirmed",
-      "posts": 3,
+      "posts": 4,
       "outlets": [
        "Bar & Bench",
        "Hindustan Times",
@@ -4765,7 +4765,7 @@
        "rss"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-30",
       "prs_item": "2026-10:25"
      },
      {
@@ -4822,11 +4822,11 @@
    "work": {
     "counts": {
      "confirmed": 9,
-     "reported": 7,
+     "reported": 6,
      "community": 1
     },
-    "running_ahead_of_prs": 17,
-    "hidden": 173,
+    "running_ahead_of_prs": 16,
+    "hidden": 175,
     "conversations": [
      {
       "label": "Shram Samvad: Bhandara District Level Capacity-Building and Awareness Programme on Labour Codes",
@@ -4968,11 +4968,11 @@
    "money": {
     "counts": {
      "confirmed": 39,
-     "reported": 23,
+     "reported": 25,
      "community": 0
     },
     "running_ahead_of_prs": 36,
-    "hidden": 419,
+    "hidden": 425,
     "conversations": [
      {
       "label": "End of GST arrest powers? Sitharaman to introduce 3 amendment bills in Lok Sabha on Dec 21",
@@ -5084,6 +5084,24 @@
       "prs_item": "2026-10:3"
      },
      {
+      "label": "RBI invites public comments on draft NBFC shareholding and control norms",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdk5acVkwVjEyZXo0SXdRNFR1QnVlYjBBLVBZQU5vUVlqSy1mbmVWNzhoZkdZcGRqUjFyYUhmSEE0SEZRekRnV2doQ0VoTDVQTjFmTnhrTU9VeXdaWGxMWF9wSHFMNE9FQzdrbGtNYWs5NHlUX2xTNkMwNUtHX2JMU0ZmODRZR3phUHRTb1E5eVFMaWJ2eUlmNVZUWlNsQW1ZcklzeUpXeTJOZWtzYkF5MkR4dnFnbU3SAbsBQVVfeXFMTzU4aDZFVEcxNEQxTW95czVCSUdPVG9UWXNlX0ZxUlFTalRVRjdlVXV3QURVWlFESWI2cUNWNG9rRklieTZRZ0VLalFkNHI3aWRDMXFuT2N0Yk15azdkdTdwdGViUXZjNjBmakpjeW5zRlQyUFE1OXo4THNJMlZMcUIwZXUzdUFDc0hsTWpBdktTVzVIZGdvS3RMUDhIZUdQaWdwbEtoWDNQclFLV1h0TzM4S2xnZjAxdTdNaw?oc=5",
+      "credibility": "confirmed",
+      "posts": 5,
+      "outlets": [
+       "ANI",
+       "The Tribune"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews",
+       "mastodon"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-29",
+      "prs_item": "2026-09:4"
+     },
+     {
       "label": "UPI Transactions Fall 2.9% MoM To 24.72 Bn In November",
       "url": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november",
       "credibility": "confirmed",
@@ -5118,35 +5136,17 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-28",
       "prs_item": null
-     },
-     {
-      "label": "RBI Ombudsman report flags rising customer complaints",
-      "url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "Economic Times",
-       "Hindustan Times",
-       "Inc42",
-       "Indian Express"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-28",
-      "prs_item": null
      }
     ]
    },
    "education": {
     "counts": {
      "confirmed": 20,
-     "reported": 22,
+     "reported": 23,
      "community": 0
     },
-    "running_ahead_of_prs": 40,
-    "hidden": 372,
+    "running_ahead_of_prs": 41,
+    "hidden": 373,
     "conversations": [
      {
       "label": "MCC NEET PG counselling 2026: 11 new MD, MS seats added to round 3 seat matrix; check details",
@@ -5292,11 +5292,11 @@
    "justice": {
     "counts": {
      "confirmed": 32,
-     "reported": 9,
+     "reported": 10,
      "community": 0
     },
-    "running_ahead_of_prs": 41,
-    "hidden": 503,
+    "running_ahead_of_prs": 42,
+    "hidden": 508,
     "conversations": [
      {
       "label": "Delhi court orders FIR against Sonia Gandhi over alleged inclusion in voter list 3 years before citizenship",
@@ -5442,12 +5442,12 @@
    },
    "health": {
     "counts": {
-     "confirmed": 11,
-     "reported": 9,
+     "confirmed": 10,
+     "reported": 8,
      "community": 0
     },
-    "running_ahead_of_prs": 20,
-    "hidden": 191,
+    "running_ahead_of_prs": 18,
+    "hidden": 184,
     "conversations": [
      {
       "label": "Day after anti-ragging Bill, 7 held over alleged ragging at Kochi medical college",
@@ -5582,12 +5582,12 @@
    },
    "business": {
     "counts": {
-     "confirmed": 24,
+     "confirmed": 23,
      "reported": 12,
      "community": 0
     },
-    "running_ahead_of_prs": 28,
-    "hidden": 340,
+    "running_ahead_of_prs": 27,
+    "hidden": 344,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
@@ -5742,7 +5742,7 @@
      "community": 0
     },
     "running_ahead_of_prs": 22,
-    "hidden": 308,
+    "hidden": 314,
     "conversations": [
      {
       "label": "Govt to push for 10% green hydrogen use by oil refineries: MNRE secretary",
