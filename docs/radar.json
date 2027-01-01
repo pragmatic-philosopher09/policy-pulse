@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "topics": [
   {
    "slug": "money",
@@ -755,7 +755,7 @@
    "sector": "Parliament",
    "deadline": "2026-12-21",
    "status": "closed",
-   "days_left": -10,
+   "days_left": -11,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://wcd.gov.in/images/uploaded/1796212965_cxxURWytmh.pdf",
@@ -768,7 +768,7 @@
    "sector": "Finance",
    "deadline": "2026-12-14",
    "status": "closed",
-   "days_left": -17,
+   "days_left": -18,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "RBI"
@@ -778,7 +778,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-06",
    "status": "closed",
-   "days_left": -25,
+   "days_left": -26,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": null
@@ -788,7 +788,7 @@
    "sector": "Health and Family Welfare",
    "deadline": "2026-12-04",
    "status": "closed",
-   "days_left": -27,
+   "days_left": -28,
    "source": "https://prsindia.org/policy/monthly-policy-review/november-2026",
    "links": [],
    "respond_via": "Ministry of Health and Family Welfare published draft amendments to the Drugs Rules"
@@ -798,7 +798,7 @@
    "sector": "Communications",
    "deadline": "2026-11-27",
    "status": "closed",
-   "days_left": -34,
+   "days_left": -35,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "TRAI"
@@ -808,7 +808,7 @@
    "sector": "Energy",
    "deadline": "2026-11-12",
    "status": "closed",
-   "days_left": -49,
+   "days_left": -50,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": null
@@ -818,7 +818,7 @@
    "sector": "Transport",
    "deadline": "2026-11-11",
    "status": "closed",
-   "days_left": -50,
+   "days_left": -51,
    "source": "https://prsindia.org/policy/monthly-policy-review/october-2026",
    "links": [],
    "respond_via": "Ministry of Road Transport and Highways"
@@ -828,7 +828,7 @@
    "sector": "Parliament",
    "deadline": "2026-10-05",
    "status": "closed",
-   "days_left": -87,
+   "days_left": -88,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-10-05/FCRA Press Release.pdf",
@@ -841,7 +841,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-28",
    "status": "closed",
-   "days_left": -94,
+   "days_left": -95,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-28/Press release for ISI Bill, 2026.pdf",
@@ -854,7 +854,7 @@
    "sector": "Parliament",
    "deadline": "2026-09-25",
    "status": "closed",
-   "days_left": -97,
+   "days_left": -98,
    "source": "https://prsindia.org/announcements",
    "links": [
     "https://prsindia.org/files/parliamentry-announcement/2026-09-25/FCRA_press release.pdf",
@@ -867,7 +867,7 @@
    "sector": "Energy",
    "deadline": "2026-09-04",
    "status": "closed",
-   "days_left": -118,
+   "days_left": -119,
    "source": "https://prsindia.org/policy/monthly-policy-review/august-2026",
    "links": [
     "https://dae.gov.in/public-consultation-on-draft-shanti-rules-and-draft-shanti-regulations/",
@@ -4670,35 +4670,13 @@
   "topics": {
    "digital-and-ai": {
     "counts": {
-     "confirmed": 28,
-     "reported": 21,
+     "confirmed": 26,
+     "reported": 22,
      "community": 0
     },
-    "running_ahead_of_prs": 46,
-    "hidden": 438,
+    "running_ahead_of_prs": 45,
+    "hidden": 430,
     "conversations": [
-     {
-      "label": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamRCMmZlU2VjUXZiWlBGakEwR01wVmN0cVdVdnp3X0FId24xc2xNdEJOVVNiNkNUV1FXaHB4WXQ0TmNoWG1nNVNZb1plOEhxSnN1Z1ltZmhBb0plRjZ0X18xM2MtMld5a1NNdE1XSmNuZ2hXclNFYXRFTHBTWEtQb09sLXE2d0pnODV0M09nU2g5a3JRWFVXY0NUNDNtSzZJYnZCOGN5R2tIYmpJaFUzbDFYWS1rbjVucFJsaWZTQ1pRWjk3NWlfanF0dUQ0S21qUlZ6MFNtWkMyVHA2TEHSAeMBQVVfeXFMUDhzTkFHVmtIQ2tHZ0UxZGJfWDREdHlmempISnFlTjczRXYzZUpoWWdnLVhES3VhX1FQOTVGRHFMdU9yVzFBcVZzLS10eWl4RTdhMVhlcGJxVV9QblNOcHdWc2wtU1J5aFNNLUMyNkthTTl3RTFRMHAzOUF1T3lPYU5LQ0hqd29QQWVCdlZhWGJpQlh6RzFGQVM4M1VxM09OemNBbk1oZmQwcFJidkZ5anpyRUp4WjdFaFNMZ0t2SGU2UXhtYk95Q0NHUk5WLWxObGtrVzRHd0ZLTkFkQWxYbWZkRms?oc=5",
-      "credibility": "confirmed",
-      "posts": 12,
-      "outlets": [
-       "Business Standard",
-       "BusinessLine",
-       "Economic Times",
-       "Mint",
-       "The Wire",
-       "ThePrint"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "mastodon"
-      ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-15",
-      "prs_item": null
-     },
      {
       "label": "Digital Personal Data Protection Act 2023 FAQs",
       "url": "https://barandbench.com/law-firms/view-point/digital-personal-data-protection-act-2023-faqs",
@@ -4785,6 +4763,21 @@
       "prs_item": null
      },
      {
+      "label": "IndiaAI Mission and IIT Delhi Host Special Address by Dr. Vishal Sikka on “Building Trusted and Purposeful AI for a Billion Entrepreneurs”",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMkp4dGNlOV9xUTVnU1dValYtM09nanp0OUtTWEtTZk1WQy1qRFUtNFEwcmpQeWhxc2YwTTZBUGxYV2gyVHQ3N2JwRXcwQUFXQlhaMk1kb2hndk5Db3VNOHFVZEZLTWlOV1VlRzN5UVJ4b053YTllYldQZw?oc=5",
+      "credibility": "confirmed",
+      "posts": 4,
+      "outlets": [
+       "PIB"
+      ],
+      "platforms": [
+       "gnews"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "prs_item": null
+     },
+     {
       "label": "India’s 2027 jobs test: Can labour codes protect workers as AI reshapes work?",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb3U5ZXdBTkxwNkVvNlgxb3FwUHJ5anp2bU5mdl85XzZaV2pmcFVRLUJmYmpPb0xtOTF6QzBYTHZOQzM4V0pjejk1VmRDM0FlWUt3MXNIbV9BX1pxcUtJYUZjdTBFRUotSjdjTjlsbURqc0YydUpPRk1lOGd3dEFIQ2VBOGpicF9hdnJaZml1TDNkZFplQ3FyRkpfVGdsWWMzU1I3blRwZmtPSm80VWU2STVYU19IX1R5c19pVXJFVHdmbzA2dklzSnBIZzBxM2dhOEZwRi13RDBjbEVUS0xERXJ1WHV5SEHSAewBQVVfeXFMT1dpeUx5dTlfdjN6Q3VMRElUclp1aHhRc1NjZVQwQUZFMDkyMzB0d3Z2VHRSeGxNcTdQYzBLT3ljaHRIZ1k5NDByZllXV21FOVgtOWhtc0xDcTVfQkdoaGdmSFVtbWZaOGtGM3NJeFhoYWg1amV0MXYxSDJQVVQ1SFAzT1hmV0IzTzdxdTY1eU9KYVZGajcteERQOVNOLTFUT1N6Sk9heXhja0I3Nk95R21mVzZodEFzNHRIcTdXSUxVUDFHVUtPeExwS3FxTTFHUXdiU0M1WG1udkxoM0x2aENKTUhqYndMNDU4SkM?oc=5",
       "credibility": "confirmed",
@@ -4823,24 +4816,24 @@
    "work": {
     "counts": {
      "confirmed": 11,
-     "reported": 8,
+     "reported": 9,
      "community": 1
     },
-    "running_ahead_of_prs": 20,
-    "hidden": 176,
+    "running_ahead_of_prs": 21,
+    "hidden": 177,
     "conversations": [
      {
-      "label": "Shram Samvad: Bhandara District Level Capacity-Building and Awareness Programme on Labour Codes",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5raXJjWWhhQ01qaTdnb0k0MTZRWEpOYVJkOFVFQ1UtN1JGdW16Z2lHYXpwNXRKYTZpajBHNkVkWXVaQ3BVa01vR3liRXRUQVgxQ09SVHpNSzk2SmlxbDk0SFhXRUswX1RoSVBZ?oc=5",
+      "label": "Shram Samvad: Nagpur District Level Capacity-Building and Awareness Programme on Labour Codes",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nUG1tb2R2WjhCSnFBb2hNU2p2eUJCWTFjWUtQdm5RNmtPYTFuaGpzc2MzNnVNSjl5cEl3bEl1Rm5jcFk3S21LSFlGQTFNSi1URGVIWjlKbFdpQXhLRzdoYTByQXE5eUZN?oc=5",
       "credibility": "confirmed",
-      "posts": 20,
+      "posts": 18,
       "outlets": [
        "PIB"
       ],
       "platforms": [
        "gnews"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-02",
       "last_seen": "2026-12-30",
       "prs_item": null
      },
@@ -4848,7 +4841,7 @@
       "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
       "credibility": "confirmed",
-      "posts": 17,
+      "posts": 18,
       "outlets": [
        "Economic Times",
        "News On AIR",
@@ -4859,28 +4852,6 @@
       ],
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-23",
-      "prs_item": null
-     },
-     {
-      "label": "Thousands of workers converge at Delhi’s Ramlila Maidan to demand repeal of labour codes, minimum wage",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTGxiMGl6UGtLM1dFUHVWY3gzT3JYN1dvUXkxLU1OVmVJSVg4eG1icEZNV0tVTmxMUEo4a0VFYmJtWVVwSzZ3ZVlxc1FJQjJTenNPQVVPeFZ0U3R6VkliQVRxLWh0ZEJEdTZEenprcmo3Z1VjbVVLNVFlVGtBZTBqcUJMc0RzNkp5Mkk3Z0NnaGkwS1A2dmptYkZpX0pTMnFtU0EwQzRPVDBYS0JyY3Joc014R0t0VGVqQ2M4VEU2ak5HSzJINjR6NGpncVBKMkZX0gHWAUFVX3lxTE50aDZENE9hNHlkblgxSEZfWmFYQW82QmpuakpmTHA1eU4yckNDZzRhdjRFanI2djN1eHB4M0tFdVRnQTlRZkZoSUhOdV9iTnF0ai1Gbm41YzZnR0tiQlZBNnltYmdwYWtqS3Y4aDZpQUxGd0hkYnBCUjhwREJtQ2p4eElVUjQtXzQtUmhJbTRaaF8wTnZMRGg4QnE3S3FkQWR6YjF4czVvUHliMlNXQjI4V3NWSElvVDkyWDBIZ0F5YXY4bEdxWm1kaVRQNEQySWxJR3hMMnc?oc=5",
-      "credibility": "confirmed",
-      "posts": 12,
-      "outlets": [
-       "CNBC-TV18",
-       "PTI",
-       "The Hindu",
-       "The Telegraph",
-       "ThePrint"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews",
-       "mastodon",
-       "rss"
-      ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-26",
       "prs_item": null
      },
      {
@@ -4898,6 +4869,24 @@
       ],
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-26",
+      "prs_item": null
+     },
+     {
+      "label": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55cFVQLU5wSHVwbUZBQ0VHUklIYkhrcl83WXZZdHRzNTJtV3NXQTNGUHBzdkNxT1ZYRXNqRHZIYUlPeHNEdUVsc1dOLUdUVXFpMUpOcm8tOHJFM0FVOHloem9FY09kVU9hMjZBZExZaUNKbWpkWi01Y1pTaw?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Hindustan Times",
+       "Mint",
+       "PIB"
+      ],
+      "platforms": [
+       "gnews",
+       "rss"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "prs_item": null
      },
      {
@@ -4934,18 +4923,18 @@
       "prs_item": null
      },
      {
-      "label": "Over 500 candidates secure employment at Samagra Shiksha job mela",
-      "url": "https://thehindu.com/news/national/telangana/over-500-candidates-secure-employment-at-samagra-shiksha-job-mela/article71811030.ece",
+      "label": "Year Ender: Labour Ministry rolls out four Labour Codes, expands social security and employment initiatives in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaUd4Ynd0QnRRMUZ4TUU5QjVvMGR3WTdxS3g1V1FyeXVEYUhqYkhzSFNBR0RCVlh0djNpaHFqODJ5Zkd1TFUtQUdvZGlLQTh1bXZMOFA4NzVKQWp1c2s0ZGM1QWFQdFpCYnp1a2Z5dWhuYUpNR2t5ZkxmMkpNMm1zQnM1elYzdmpxZnRyNExHU3dsbzUydzg0cElSbDVEUDV6QjVPVVVNOEJvMVdXM3h2M1NMalBoa3RGLWlReWtxQnMwTGNDMGZVVjBSY0VHT2RoUlJaMlVn?oc=5",
       "credibility": "confirmed",
       "posts": 2,
       "outlets": [
-       "Hindustan Times",
-       "The Hindu"
+       "DD News",
+       "The Telegraph"
       ],
       "platforms": [
-       "rss"
+       "gnews"
       ],
-      "first_seen": "2026-12-13",
+      "first_seen": "2026-12-26",
       "last_seen": "2026-12-31",
       "prs_item": null
      },
@@ -4968,18 +4957,18 @@
    },
    "money": {
     "counts": {
-     "confirmed": 40,
+     "confirmed": 39,
      "reported": 21,
      "community": 0
     },
-    "running_ahead_of_prs": 34,
-    "hidden": 407,
+    "running_ahead_of_prs": 35,
+    "hidden": 400,
     "conversations": [
      {
       "label": "End of GST arrest powers? Sitharaman to introduce 3 amendment bills in Lok Sabha on Dec 21",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVVQWFZFNW5jN2JCWmZVOGJNbmlQMlEtZ2xoQWZhVnQxWF9FeVVQcWcwd2lwaTRFNXJucEZkeV8yMzluS0RkVVowdnpEUG9jYlpSWXpoRldkdndESkdSWk00N2NXU1ZoVzA4WGRENDRpZl9lQTBsQ1o0OGc2ZWJmYWc3UDVuMjVFVE1IWkZvNjJweGNPR0toLThiSmdtdXhUSHZidG5zMk1TQ1U4REp0RzFiVlJMVTFPRUQ0dnRqekI5MnRVT1RaSjlIODlCc01DYVZab0hOcXE0T3VGN0HSAeMBQVVfeXFMTWFHV2hNSEdTejJTaW5YbWpmNHRBREJ0dlA2S3E1aGhoaWdTZENCdTVNQ3c0YWdTWi1lWHVYXy1ac2JWVWlBQ0RCM0J4YmRKaXJBbWZZQmV0N1pBREtoNkk0WmFzbmZwYXRva3UtUzQ3ODhkSWNwOHRJQ19MUUlqckdkOHBMWW8zbVZ1WU9YWldKZDQ5el9ud183RnlQUTFoQVBwdkZvckl4WF9uUjg0LUJMQ2tsdGVpWXQ2clRXUGFncW5UeHhSdUJ6Qkt4OG1vR2V3Rno1alRpV1JsbzlRNlc2aXc?oc=5",
       "credibility": "confirmed",
-      "posts": 28,
+      "posts": 29,
       "outlets": [
        "ANI",
        "Business Standard",
@@ -4990,6 +4979,7 @@
        "Hindustan Times",
        "Mint",
        "Moneycontrol",
+       "New Indian Express",
        "News18",
        "The Hindu",
        "ThePrint",
@@ -5001,7 +4991,7 @@
        "rss"
       ],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "prs_item": "2026-10:3"
      },
      {
@@ -5125,53 +5115,51 @@
       "prs_item": "2026-09:4"
      },
      {
-      "label": "UPI Transactions Fall 2.9% MoM To 24.72 Bn In November",
-      "url": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november",
+      "label": "CGST Goa Organises Second ‘Sahaj Kar Samvaad’ Outreach Seminar on Decisions of the 57th GST Council Meeting",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiLVlsaEpGY3NIWDE5SkoxUDFtZXl4RW1QcFk5M2E4QXNoX1JzZTVSUVlPZUZVX2pISnUyaWpKLW0tdzY2eWJobWdxZW1WMWlXM0JvZkUwSjhKTnd6V2JIem13a0J4b3RUT19QTnRsUzFOZw?oc=5",
       "credibility": "confirmed",
       "posts": 5,
       "outlets": [
-       "Inc42",
-       "Medianama",
-       "The Hindu"
+       "Business Standard",
+       "PIB"
       ],
       "platforms": [
-       "mastodon",
-       "rss"
+       "gnews"
       ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-28",
-      "prs_item": "2026-09:1"
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-21",
+      "prs_item": "2026-10:3"
      }
     ]
    },
    "education": {
     "counts": {
-     "confirmed": 19,
-     "reported": 25,
+     "confirmed": 20,
+     "reported": 27,
      "community": 0
     },
-    "running_ahead_of_prs": 42,
-    "hidden": 371,
+    "running_ahead_of_prs": 45,
+    "hidden": 364,
     "conversations": [
      {
-      "label": "MCC NEET PG counselling 2026: 11 new MD, MS seats added to round 3 seat matrix; check details",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLW1PSGtUSmQ5bThUU0pvaW1sMjlVZ0FmaHJ5WUw5SmpiLThRbzhKZ202YmtCTjA1dkdfaTRxbkNaT1BCQTdYZ0k4YnFWZWd1WlllX3NqQks2RXBNSm9mZUpERC1IVU9oTVhDaTJkUkxWTnRMYmVZZEkzemY2aUtKWnZqd1MweHhTaU9hWmdMUmxjcmVRb3lIZjZ0VGYyMG5fZmdabnFJZ0RwMjVLcTRVeFY0SWNjNXJGbHd0akFJZHk5aDRGVWVhRGI5NlQtekJmWlJCNGVjd1J1V1JaNl9RYmZyOHVHRzM3aUg5cFFjb2xaYk56Tm14M0ZvY9IBgAJBVV95cUxNREtOT3hFM0R0ZU9lZGhYVWRfb2s1TkhfRmR4VEhVX09PemROSnNqOWJxa2JJWmROR3g5M1loOFdsRXBabGVrR1FvOFhwOXExMDdjUnNfZGc2VUVLQXRQa2VtUTduVkUtOVd2MHVCNFpTQ0RoUjJ3WlZ5aEJkOWUwS2twczB5U0ZTdmJyTl9mSWtWSEpVazgxWl9sVW81aWhza1JpVDZTSUhFOTJIcmxaODhobXNYbWduSUdpbFZXZ09qSHlIUXptUDA0UDJJalhvakhGQTQwcnVnWjFOYTJIUTItQnIyLUhhbFp2cEE3dlZQUkhkRkQydmM3TGhOSEwx?oc=5",
+      "label": "NEET PG Counselling 2026 Round 3 revised schedule released: Check choice filling, seat allotment result...",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaGNaVlRsb3lseEs0RmZEem9yVlREQTkyaU5DTENLWnJwQU9OcmpUWTJpUl9hRl9SZmdBaVlleEpJUjNISDJlb2VfbFE4dkUyWDd0WTVhRzFwNWRXY1lxejdWU2pSVk5RUG5YSnZVQV9NcHBfYkFzeUJHME8wZ1U0d1ZNbmhtbXRWVk9nVzB4OVRidUVtSEJtT19xVmtKRHZGZ1EyQVVQODg2VlpNdkFPWDh2QlVYTmtMMUJPdEZZQzJxX3FleGFITk1nTGdOeU8zZzVsS2RiX0JRNFJMM0JKYjZUMWR0TF8wbFBpbTFMTjZfOGlacjczbjVJZFNIZkN6ZVdubzdmNlZZNmNGQUZB0gGUAkFVX3lxTE5fbzVrbEpKazRiNHpKSGFIX1VYc2FOenBzZXFuc2pIcFhoTVN2aXdGZ2w4R1UyZldEQ19OQ2tPamV1R0l6RUVlb0Z6TF84dDFyb3NCVFNJYTBCR1pNWG53UHRIU0d1aVN4NE5hek5yU21TZllyNElQSEVPejRuWjdqNEZ2TC1GYldtRll6ZUZzQTNxVDgwSGFtUEh5QTg4clVfOTNCZ2g0Rkd1M0lhSkMzaVlkeTdXRXk4am1wZGwzZnUwb25iS0lKRXkzNzdaNDU4WTZaSlpnOXU0b2FYSFByaUhYYTgwcjBPNGZHOVc5TVJ4blVKWVpoNkJkQXhBX1B5LVlPaE8zSGN3YnM1SmpzZVJnWA?oc=5",
       "credibility": "confirmed",
-      "posts": 12,
+      "posts": 10,
       "outlets": [
        "Business Standard",
        "Economic Times",
        "India Today",
        "Moneycontrol",
-       "The Telegraph",
-       "Times of India"
+       "NDTV",
+       "The Telegraph"
       ],
       "platforms": [
        "bluesky",
        "gnews"
       ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-28",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-14",
       "prs_item": null
      },
      {
@@ -5226,6 +5214,39 @@
       "prs_item": "2026-10:27"
      },
      {
+      "label": "Govt. school students get AI access",
+      "url": "https://thehindu.com/news/national/telangana/govt-school-students-get-ai-access/article71815416.ece",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "NDTV",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2027-01-01",
+      "prs_item": null
+     },
+     {
+      "label": "NEET PG 2026 Round 3 Dates Revised! MCC Restores Sri Venkateshwaraa Medical College Seats",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb3JIdzh2X2hZOUFLZ0cwNjFmN0M3dzBEQm1wZXlsVVlCbTAzR0hsT3pfMTEzU1lPaTZjUkx0WHM4bjNnTExuR05GZkZ0NE96VDhwZXJ0X2N2ZjdLX1hfWFRiVDNwNVZvUzFraThVR3FWbGVNQTZwenlyVE1mU0o2OGtRX0lOR0Z6VnY1U2x4Rm5GNFRqSzV5THFoWVdCVlowRTVLRmhtLVdZQzA5Y3JhT19fdFpYRXJkUUFPbW10cFVjdWZnS1NzeFpfM3FfbGpzY1h0NWR30gHbAUFVX3lxTE5CWmFBUTc2ZTRoTGRONlJyU01adUcwdFRha3N1eUJWczBONWY2LTdfM0hRQm96VWZlcV9VRVZZNW03WUJNS3p4THIxalhXY3JfenVIRF9FZ1VmX1dZN0FYVExKcnNpcGJab3lqVWtUNWtzYmpBQURmaWVIanBkZ1o4TmF6VGlqUXlhc2dGQy03TUxvZXJuU1o5WkM4bW5iLVBLME9NdDBLaUQ1WS1ubms0WGxydzJKdnd2cGVEYVN1eUdvMTJUOGJrNlBhcXlhY0lwOHBRVVBCTGJaZw?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "The Telegraph",
+       "Times of India"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-31",
+      "prs_item": null
+     },
+     {
       "label": "JNU student's roommate held for killing him with dumbbells: Police",
       "url": "https://hindustantimes.com/india-news/jnu-murder-case-engineering-student-killed-by-roommate-over-mental-harassment-police-barak-hostel-latest-news-101798685904178.html",
       "credibility": "confirmed",
@@ -5257,49 +5278,17 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-12",
       "prs_item": null
-     },
-     {
-      "label": "IndiaAI Mission Organises AIKosh University Engagement Programme at National Institute of Technology (NIT) Srinagar to Strengthen India's AI Talent Ecosystem",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91V1RnMWtVSjFfZmZJbjVHX1p5U1JwMXMydHFSN3NpOG9FU2xtT0FHSnpSUVIzMl9hT2VmU1lNaHNPeXFTYTFhaHBJa2hTQnBVc0lPNm5WaDZoYUdndEZSY0RwWEIzQ2ZNa01oTDFsUEFCRVhKYTZlS01SZw?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
-      "prs_item": null
-     },
-     {
-      "label": "NEET PG counselling 2026 round 3 dates revised after Madras High Court order; check new schedule",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN2lncldHZm9MTlFHZHBURDRscEpBX0lSNzBqdDRqZ3d1cnZhekhmbFI3Z1JJdXRrZWRZZGhDcWh2Y1Q0TkJMWVpZNl9YSzVvQ2ZfYmsxU3JZYXhFeHRPeWpKdXRLU2locW41NlJ3UVN5bTlUU2xkQ3FGbGpXS0FDeW1MNWVZNVRpaFpqUHM1SjNPN084eGNlRHNTLWRoUE9CMnJyNGNGLUtVdlhkaDRjalA3Sm1saGZTT0RjdVV2TGRDVXFZYVc2bzlRbjlvZGYwNXZGZ3RoMzREOTA0NUFrNlVfWE9WSjlaYXFJQVI2Mjk0TGx2c1h4dmhsazVKVlBzQlHSAYcCQVVfeXFMUDgwUThvME4wckw1dzV2a1pTRkdLaG0zZ052UlE1N2Rxb09tWHZKOVlNOGk1M0U4WjRxT2ZuRlVEMGt4cFlobFM2TzFFbWZhNjJkZnAwREdWUXBTdEJ3UmFzdDZoUHBWdEpaRzJBMlpsbXZaU2ZONEc2T3I0MlhaamdzNGpIaXotVXZhaVBxd0FZa1p0MmNVNklqTmoyamctWW50ZmlMVk5QR3pvTHM0Z2JWaHpjUWo2VTNLYTREQjQtaHlBLXpXNjJ4eHNrM2FpMTA4MENCSlVXMF90TG80cWcwQ2tLXy0zMnUzTzdlNkRuMERLSmRxeW4wcHkyaGlXWjU2WmFQMUE?oc=5",
-      "credibility": "confirmed",
-      "posts": 3,
-      "outlets": [
-       "Moneycontrol",
-       "NDTV",
-       "Times of India"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "prs_item": null
      }
     ]
    },
    "justice": {
     "counts": {
-     "confirmed": 30,
+     "confirmed": 29,
      "reported": 12,
      "community": 0
     },
-    "running_ahead_of_prs": 42,
-    "hidden": 505,
+    "running_ahead_of_prs": 41,
+    "hidden": 508,
     "conversations": [
      {
       "label": "Delhi court orders FIR against Sonia Gandhi over alleged inclusion in voter list 3 years before citizenship",
@@ -5446,12 +5435,12 @@
    },
    "health": {
     "counts": {
-     "confirmed": 10,
+     "confirmed": 11,
      "reported": 7,
      "community": 0
     },
-    "running_ahead_of_prs": 17,
-    "hidden": 184,
+    "running_ahead_of_prs": 18,
+    "hidden": 182,
     "conversations": [
      {
       "label": "National medical commission proposes raises faculty age limit to 75 years",
@@ -5469,6 +5458,23 @@
       ],
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
+      "prs_item": null
+     },
+     {
+      "label": "NEET PG 2026 Round 3 Dates Revised! MCC Restores Sri Venkateshwaraa Medical College Seats",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb3JIdzh2X2hZOUFLZ0cwNjFmN0M3dzBEQm1wZXlsVVlCbTAzR0hsT3pfMTEzU1lPaTZjUkx0WHM4bjNnTExuR05GZkZ0NE96VDhwZXJ0X2N2ZjdLX1hfWFRiVDNwNVZvUzFraThVR3FWbGVNQTZwenlyVE1mU0o2OGtRX0lOR0Z6VnY1U2x4Rm5GNFRqSzV5THFoWVdCVlowRTVLRmhtLVdZQzA5Y3JhT19fdFpYRXJkUUFPbW10cFVjdWZnS1NzeFpfM3FfbGpzY1h0NWR30gHbAUFVX3lxTE5CWmFBUTc2ZTRoTGRONlJyU01adUcwdFRha3N1eUJWczBONWY2LTdfM0hRQm96VWZlcV9VRVZZNW03WUJNS3p4THIxalhXY3JfenVIRF9FZ1VmX1dZN0FYVExKcnNpcGJab3lqVWtUNWtzYmpBQURmaWVIanBkZ1o4TmF6VGlqUXlhc2dGQy03TUxvZXJuU1o5WkM4bW5iLVBLME9NdDBLaUQ1WS1ubms0WGxydzJKdnd2cGVEYVN1eUdvMTJUOGJrNlBhcXlhY0lwOHBRVVBCTGJaZw?oc=5",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Business Standard",
+       "The Telegraph"
+      ],
+      "platforms": [
+       "bluesky",
+       "gnews"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-28",
       "prs_item": null
      },
      {
@@ -5567,33 +5573,17 @@
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "prs_item": null
-     },
-     {
-      "label": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
-      "url": "https://thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
-      "credibility": "confirmed",
-      "posts": 2,
-      "outlets": [
-       "Hindustan Times",
-       "The Hindu"
-      ],
-      "platforms": [
-       "rss"
-      ],
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
-      "prs_item": null
      }
     ]
    },
    "business": {
     "counts": {
-     "confirmed": 24,
-     "reported": 12,
+     "confirmed": 23,
+     "reported": 14,
      "community": 0
     },
-    "running_ahead_of_prs": 28,
-    "hidden": 348,
+    "running_ahead_of_prs": 29,
+    "hidden": 343,
     "conversations": [
      {
       "label": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
@@ -5650,24 +5640,6 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-16",
       "prs_item": "2026-08:10"
-     },
-     {
-      "label": "Capria Ventures’ ₹800-crore India Fund III gets anchor commitment from Startup India FoF 2.0",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSFIybFRfdXYyLVlQcFZJaWhDV0RVVXU4akVXVV9MNFRzTkRBRlNYZEhDZ19jSzdOdE9qVXZsLUVBc3FQbnVlN1RHcEk4VGpJa2M0cGtWdExPOWdRTUVPNlJaakZZLWNuV0ZrYllMZ1d0WE9waXpodHg1cnRKWVREZWpsYzZMdko1LW1uUUJZdjFFdkpsRVcwdEVYV0wtRTViVTBNOTY4ak5Db1B5dTlFZl93V1JZQ0dtMXFnZnIyWWg5Z1RZckhSYzBfaUFOcUJWZ28wR2ZGUkFHRUtkYlNGb2YyVHZnZm1mQ1FhUNIB8wFBVV95cUxOQUFEVTQ0bTVGdXBhYzFMX1RQZHg3bGM4YS1pdXBaLWNsQjU2RHpoanFqdEtGdG1PNXExTXhfTXpzd0lkcGRKX19QSzhTVHNfaE1XdnRlVGJCdHAtajljV0tRR3ZNd3hKa3hOTUwtemx0VVlJQ0M5U1lVR0lFQnNDNTZBOW51MDU5b3dkbVhzNUkzSGhBeUZnMkJLLXlzblNpYk1zWXN2T1dCSjlJeE9vaFp0azdDS0FkUTZRenkxSFJQTUVwb1FBTlNoNk9JTktjNkZYM29qMG5mdE8tNTY5MUlZXzBHM1lzd3RXcnlLeDhtM0E?oc=5",
-      "credibility": "confirmed",
-      "posts": 4,
-      "outlets": [
-       "BusinessLine",
-       "The Tribune",
-       "The Wire"
-      ],
-      "platforms": [
-       "bluesky",
-       "gnews"
-      ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "prs_item": null
      },
      {
       "label": "GST officers to lose arrest powers, says Nirmala Sitharaman; cites ease of doing business",
@@ -5738,36 +5710,47 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "prs_item": null
+     },
+     {
+      "label": "‘Golden chapter’: PM Modi lauds India-European Union trade deal",
+      "url": "https://indianexpress.com/article/india/golden-chapter-pm-modi-lauds-india-european-union-trade-deal-11008959",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Hindustan Times",
+       "Indian Express"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "prs_item": null
      }
     ]
    },
    "energy-environment": {
     "counts": {
      "confirmed": 24,
-     "reported": 4,
+     "reported": 3,
      "community": 0
     },
-    "running_ahead_of_prs": 20,
-    "hidden": 308,
+    "running_ahead_of_prs": 19,
+    "hidden": 307,
     "conversations": [
      {
-      "label": "Govt to push for 10% green hydrogen use by oil refineries: MNRE secretary",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX09FV3VDYmdLZXRzdnVocjBrRUhpWW9rak1nbVBuZDBMUmctVXlFRm5veHRZV2JIMzR2U1BTZEpEMEFoX0hUS3BCa2ZBdHp6dTlDYnROUTFLTGRZQ2VreTd5ZXkwNFY0RjVZSERncU1HN25pdWQ5bTd3ODZYVi1Ia1hBR0twN1BhU2tqVW5fTHJRU3U1cjE0VXluaGNzcHp2RWxPWHYyYmNmQjVKa3UxVGRpWFdxUXQ3b3BFTzlmVjRGNW45SFZXZUs1RTJMWWxjeHBmeFNR0gHbAUFVX3lxTFBmNlRCbmtyT19Fdngzck56SXN3cEpXZWdib0EycXFZLUpiQlpKLUl2bkdSMmQ3N0FqNWJEaDBLVzJmQmxxaDRrV2hpLUVNQTZMVlRKRndWekZLaVN3eW5wOGRHZDRzQ2IxS0ZXc3VGaFBSLVE1QktFZEtsYTVKZEJ2TDdKeThNbkdrN200eXVlcXRWeElDalpZOEtvSkRfMk1zSGNIQTZSQk1NaHhQeDd1MU53eGRJWVhsVFBDeWlnQ2l4Wl84NmxTT1BGcEZMdHk1YW54S0JPcmpJcw?oc=5",
+      "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
       "credibility": "confirmed",
-      "posts": 6,
+      "posts": 7,
       "outlets": [
-       "ANI",
-       "Bar & Bench",
-       "Business Standard",
-       "Economic Times",
-       "Mint",
-       "The Tribune"
+       "PIB"
       ],
       "platforms": [
        "gnews"
       ],
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "prs_item": null
      },
      {
@@ -5804,21 +5787,6 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "prs_item": "2026-09:7"
-     },
-     {
-      "label": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWjRqd1VFb1ZMX1QxeWduWFNSV3FEWE1TckRKNTlrOFBkZHRNTXlIZ2N4ZVROQWR2YkZQOWgxcXdsbjNvNjJxLUZIb002bjBFMHROZ21YemhOd0N2OUx6N2F1Yw?oc=5",
-      "credibility": "confirmed",
-      "posts": 6,
-      "outlets": [
-       "PIB"
-      ],
-      "platforms": [
-       "gnews"
-      ],
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-08",
-      "prs_item": null
      },
      {
       "label": "Andhra Pradesh Will Be Indias Leading Green Hydrogen Partner: CM at Green Hydrogen Summit 2026, SRM AP",
@@ -5870,6 +5838,23 @@
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-23",
       "prs_item": null
+     },
+     {
+      "label": "India News Updates, 16 December 2026 | Chinakuri coal mine blast: 18 bodies recovered, 5 officials absconding",
+      "url": "https://indianexpress.com/article/india/india-news-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710",
+      "credibility": "confirmed",
+      "posts": 3,
+      "outlets": [
+       "Hindustan Times",
+       "Indian Express",
+       "The Hindu"
+      ],
+      "platforms": [
+       "rss"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "prs_item": "2026-11:17"
      },
      {
       "label": "Over a million forest rights claims pending, Centre seeks faster disposal",
